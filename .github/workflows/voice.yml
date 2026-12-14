@@ -10,6 +10,9 @@ on:
         default: ''
   schedule:
     - cron: '17 * * * *'   # يكمل الناقص كل ساعة (حسب langs.txt)
+  push:                    # وأي تعديل على اللغات أو النصوص أو المولّد يشغّله فوراً
+    branches: [main]
+    paths: ['langs.txt', 'texts/**', 'gen.py', '.github/workflows/voice.yml']
 
 concurrency:
   group: voice
