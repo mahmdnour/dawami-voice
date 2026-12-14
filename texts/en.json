@@ -1,0 +1,3009 @@
+{
+ "lang": "en",
+ "voice": "gemini-bodi-1",
+ "topics": [
+  {
+   "id": "account.2fa",
+   "lines": [
+    [
+     "0a206329aaea9466",
+     "Two-step verification."
+    ],
+    [
+     "36bdebbfc5967d03",
+     "Extra protection for administrators: after the password, a changing code from an authenticator app on your phone is required."
+    ],
+    [
+     "7f2814bb0e0cdd1f",
+     "Install an authenticator app."
+    ],
+    [
+     "7462a4ecc04b67b8",
+     "Such as Google Authenticator or Microsoft Authenticator."
+    ],
+    [
+     "1cd447ed565b210b",
+     "Scan the code shown."
+    ],
+    [
+     "96f8e82ebff00da3",
+     "From inside the authenticator app; it then shows a 6-digit code that changes every 30 seconds."
+    ],
+    [
+     "a372c8146884114a",
+     "Enter the code to confirm."
+    ],
+    [
+     "3270d490bff2be07",
+     "From now on this code is required at every sign-in."
+    ],
+    [
+     "f01e2b55436156c0",
+     "Example: You type your password, then the code 731905."
+    ]
+   ]
+  },
+  {
+   "id": "account.appearance",
+   "lines": [
+    [
+     "906de29bc58ddcd9",
+     "Appearance."
+    ],
+    [
+     "c17ce3cbb4af7e3b",
+     "Choose the look of the interface: theme, light or dark mode, accent colour and text size."
+    ],
+    [
+     "ed6f57b024159fff",
+     "Choose the theme."
+    ],
+    [
+     "44e31acc51719ada",
+     "Heritage, Beacon, Order, Mosaic or Easy, with an instant preview."
+    ],
+    [
+     "d3eb8ec41a9c94f8",
+     "Example: Easy, with large buttons, suits people who prefer simplicity."
+    ],
+    [
+     "3795d5dd4aa7d6a3",
+     "Choose the mode and colour."
+    ],
+    [
+     "cfd195cd7dab1097",
+     "Light, dark or automatic، device, , and one of five accent colours."
+    ],
+    [
+     "a6384a84b6fdf738",
+     "Save."
+    ],
+    [
+     "990fa599c0223834",
+     "If the institution unified the appearance for all employees, the options are not shown to you."
+    ]
+   ]
+  },
+  {
+   "id": "account.password",
+   "lines": [
+    [
+     "a54c6a3eaf7a3665",
+     "Changing your password."
+    ],
+    [
+     "2d924cb4cc1bc4bd",
+     "Choose a strong password you share with nobody."
+    ],
+    [
+     "8f7f27d962865f3d",
+     "Changing it signs your account out of other devices."
+    ],
+    [
+     "ab725f34e0426ee7",
+     "Enter your current password."
+    ],
+    [
+     "20019142f601f75f",
+     "To confirm you own the account."
+    ],
+    [
+     "61c836c8b77ad15b",
+     "Enter the new one twice."
+    ],
+    [
+     "c27db66155c19f8c",
+     "At least 8 characters for employees and 12 for administrators, and different from the current one."
+    ],
+    [
+     "f0d89080a6c95e17",
+     "Example: A phrase you remember, such as sun-hasakah-2026."
+    ],
+    [
+     "a6384a84b6fdf738",
+     "Save."
+    ],
+    [
+     "f1f10f93e738915b",
+     "You stay signed in on this device and are signed out everywhere else."
+    ]
+   ]
+  },
+  {
+   "id": "account.profile",
+   "lines": [
+    [
+     "4a8da3f2ab4dccc6",
+     "My account."
+    ],
+    [
+     "3d18dc4748b1d2a5",
+     "Your basic details and links to password, two-step verification, appearance and notifications."
+    ],
+    [
+     "3110a56ad76aca51",
+     "Review your details."
+    ],
+    [
+     "c0e21bf1249e253a",
+     "Name, email, phone, job title and department as recorded by the administration."
+    ],
+    [
+     "020b797a9bf67520",
+     "Change what you are allowed to."
+    ],
+    [
+     "334d49f72f5c94c1",
+     "Such as the language, and your profile photo if the institution allows uploading it."
+    ],
+    [
+     "9fbd71a59c3f1e61",
+     "Go to the other settings."
+    ],
+    [
+     "ff65d0469bcef56b",
+     "Password, appearance, notifications, and two-step verification for administrators."
+    ]
+   ]
+  },
+  {
+   "id": "admin.activity",
+   "lines": [
+    [
+     "7922f6e5dcb8a439",
+     "Activity log."
+    ],
+    [
+     "c5ecb8abec1f7f26",
+     "A timeline of every approval, rejection, change and export inside the institution, and who did it."
+    ],
+    [
+     "1a385db7fce1479f",
+     "Filter."
+    ],
+    [
+     "593b705e1eae8b1a",
+     "By administrator, period and search."
+    ],
+    [
+     "581877d758337344",
+     "Read the log."
+    ],
+    [
+     "3b7ea15fa0fe6d22",
+     "The action, who did it, when, and on what."
+    ],
+    [
+     "533ffb2ebbc1a8e8",
+     "Example: Mohammad Nour approved Yasser Al-Hamoud's leave at 10:14."
+    ],
+    [
+     "bbc01996903a415c",
+     "Export."
+    ],
+    [
+     "3672e34822a439ec",
+     "To Excel when needed."
+    ]
+   ]
+  },
+  {
+   "id": "admin.appearance",
+   "lines": [
+    [
+     "52e1a19d8abba713",
+     "Institution appearance."
+    ],
+    [
+     "293b5483141de1e0",
+     "Choose the institution's theme and colour, and you can unify it for all employees."
+    ],
+    [
+     "6442e1379170952b",
+     "Choose the theme and colour."
+    ],
+    [
+     "94e3bdc6a153509e",
+     "The preview is instant."
+    ],
+    [
+     "036e526dfd4cdc28",
+     "Unify the appearance."
+    ],
+    [
+     "afa880ade99fd59c",
+     "Choosing Lock makes all employees see it without changing it."
+    ]
+   ]
+  },
+  {
+   "id": "admin.attendance",
+   "lines": [
+    [
+     "5120770277b12ae6",
+     "Attendance log."
+    ],
+    [
+     "6de62bc05241c1b6",
+     "Every employee's attendance for a given day with filters, changing the day status for one employee or a group, and exporting."
+    ],
+    [
+     "cc35f66b81928cd1",
+     "Choose the day and filters."
+    ],
+    [
+     "500a262912b64659",
+     "Department, status, work category, or search by name and employee number."
+    ],
+    [
+     "de835e5b39d17d94",
+     "Example: Accounting department, status Late, yesterday."
+    ],
+    [
+     "6c41fa4914a06628",
+     "Read the row."
+    ],
+    [
+     "0343a4b1b53c9777",
+     "Shift, check-in, check-out, lateness, working hours, and badges such as Manual or Review."
+    ],
+    [
+     "c328ce0d2b902009",
+     "Open the employee's day."
+    ],
+    [
+     "e27584aeb5fca8ba",
+     "Tap the name to see all their scans and edit them."
+    ],
+    [
+     "bc4ade8ef830f623",
+     "Change the status of the selected."
+    ],
+    [
+     "6e18d18f968dac91",
+     "Select several employees, then Change status of selected: present, absent, mission or excused, with a mandatory reason."
+    ],
+    [
+     "fc69c876fa9be118",
+     "Example: A delegation of 6 employees on an external mission: select them, choose Mission and write Training workshop in Qamishli."
+    ],
+    [
+     "bbc01996903a415c",
+     "Export."
+    ],
+    [
+     "a0658d38d7ed1fb1",
+     "To Excel or PDF with your institution's template."
+    ]
+   ]
+  },
+  {
+   "id": "admin.balances",
+   "lines": [
+    [
+     "df38f2583775c965",
+     "Leave balances."
+    ],
+    [
+     "5c63f4a03e43c83b",
+     "Each employee's yearly balance for every type: entitled, used and remaining."
+    ],
+    [
+     "c6889d4089e1a124",
+     "Choose the year."
+    ],
+    [
+     "6f9128f53a5e6772",
+     "The current year by default."
+    ],
+    [
+     "502e47ec4d1fd148",
+     "Read the table."
+    ],
+    [
+     "1cba8996974360ef",
+     "Used days are counted from approved leave only."
+    ],
+    [
+     "d833a24a4cb2dfc0",
+     "Example: Annual: 15 entitled, 4 used, 11 remaining."
+    ],
+    [
+     "bbc01996903a415c",
+     "Export."
+    ],
+    [
+     "2cb79500e2845b08",
+     "To Excel for review."
+    ]
+   ]
+  },
+  {
+   "id": "admin.cards",
+   "lines": [
+    [
+     "fc9ef8750bb4d30a",
+     "ID cards."
+    ],
+    [
+     "11614581cba36b76",
+     "Printing employee ID cards with a verification code, ten cards per A4 page with cutting marks."
+    ],
+    [
+     "7e8976f66197a048",
+     "Select the employees."
+    ],
+    [
+     "a431be0da9546d1e",
+     "By department or manually، up to 200, ."
+    ],
+    [
+     "4708eee320fc1055",
+     "Print."
+    ],
+    [
+     "537ce87e4ed4e1f0",
+     "On card stock, then cut out the cards."
+    ]
+   ]
+  },
+  {
+   "id": "admin.categories",
+   "lines": [
+    [
+     "40d7a91033893f5f",
+     "Work categories."
+    ],
+    [
+     "0d8f67dafe927699",
+     "Groups of employees with special hours: a shift, late grace, working days, working on holidays, or rotation."
+    ],
+    [
+     "5f74102e1f19e8ca",
+     "Create a category."
+    ],
+    [
+     "e170e0656540ad1b",
+     "With a clear name."
+    ],
+    [
+     "f87dbc1bd617b540",
+     "Example: Village residents with a 20-minute late grace, or Guards who work on holidays."
+    ],
+    [
+     "7e71a785b94ab993",
+     "Set its rules."
+    ],
+    [
+     "62940c05d816a7dd",
+     "Shift, grace period, days, and whether it works on public holidays."
+    ],
+    [
+     "f17e681b5863a7c0",
+     "Rotation."
+    ],
+    [
+     "00de6a88e497a329",
+     "Up to 4 shifts that alternate every number of days from a start date."
+    ],
+    [
+     "7f9fed636d6b004f",
+     "Example: Morning, then evening, then night, every two days."
+    ],
+    [
+     "fb826fd89e990023",
+     "Add the members."
+    ],
+    [
+     "2a1b04ad0846c9d3",
+     "From the selection list."
+    ]
+   ]
+  },
+  {
+   "id": "admin.channels",
+   "lines": [
+    [
+     "a0622bd55a96b14c",
+     "Telegram and WhatsApp for the institution."
+    ],
+    [
+     "5d2c9f6db31fa52a",
+     "Link the institution's Telegram group to receive new requests and the daily summary, and choose the events."
+    ],
+    [
+     "4d940760e6345da7",
+     "Link the group."
+    ],
+    [
+     "234d1de61dd19c41",
+     "Tap the button to open Telegram and add the platform bot to the management group."
+    ],
+    [
+     "e0651288f046eacd",
+     "Choose the events."
+    ],
+    [
+     "b4cf4b2fa1b61721",
+     "Leave, corrections, devices, faces, subscription."
+    ],
+    [
+     "84c61dcb92b68577",
+     "Daily summary time."
+    ],
+    [
+     "7d6411aa13eb9152",
+     "A message with the attendance figures on working days."
+    ],
+    [
+     "b203e8a6b9d5ce09",
+     "Example: At 09:30."
+    ]
+   ]
+  },
+  {
+   "id": "admin.corrections",
+   "lines": [
+    [
+     "97f745e8d7a39660",
+     "Attendance correction requests."
+    ],
+    [
+     "9b0bb9bc05ac8161",
+     "Employees' requests to add a check-in or check-out they forgot."
+    ],
+    [
+     "0da7ed54bd434c4f",
+     "Approving adds the time and recalculates the day."
+    ],
+    [
+     "af282a81c042c056",
+     "Open the request."
+    ],
+    [
+     "d89dc596b17e6af0",
+     "You see the day, the requested time and the reason."
+    ],
+    [
+     "1d42745149dd9007",
+     "Example: Lina Al-Hassan: Thursday 11 December, check-in 08:05, I forgot to scan because of the crowd."
+    ],
+    [
+     "88e3d267f5ab70ef",
+     "Approve or reject."
+    ],
+    [
+     "1f79144a030ac1ae",
+     "With a note that the employee sees."
+    ]
+   ]
+  },
+  {
+   "id": "admin.dashboard",
+   "lines": [
+    [
+     "1bec706d5f6bebd0",
+     "Dashboard."
+    ],
+    [
+     "3941f08716fe8b20",
+     "A live picture of the day: attendance rate, late and absent employees, requests waiting for your decision, and the tablets' status."
+    ],
+    [
+     "329dbf94f7df12d7",
+     "Today's figures."
+    ],
+    [
+     "74a89e93e657918c",
+     "Present, late, absent and not checked in yet."
+    ],
+    [
+     "e0c83626c4ec9d65",
+     "Tap any number to see the names."
+    ],
+    [
+     "16956f1b749f67fa",
+     "Example: 40 present out of 52, and 5 late."
+    ],
+    [
+     "cc756cc2fa41c338",
+     "Waiting for your decision."
+    ],
+    [
+     "ba26d0f802e7df3f",
+     "Face reviews, leave, attendance corrections, devices and task proofs."
+    ],
+    [
+     "caddd33793364d6c",
+     "Start your day here."
+    ],
+    [
+     "377501fb8760fd33",
+     "Tablets."
+    ],
+    [
+     "12e507dcc5b8706b",
+     "How many tablets are working now; from here you open a tablet's page if one has stopped."
+    ],
+    [
+     "4b5b802fb134652e",
+     "Latest scans."
+    ],
+    [
+     "d0c8745fb18491b7",
+     "Who just checked in, when, and with what status."
+    ]
+   ]
+  },
+  {
+   "id": "admin.day",
+   "lines": [
+    [
+     "eb0294e0a29f0cee",
+     "Employee's day."
+    ],
+    [
+     "c24934086872034a",
+     "The details of one day for an employee: their shift, every scan with its photo and badges, and manual changes."
+    ],
+    [
+     "9a0f47bd464fe479",
+     "Review the scans."
+    ],
+    [
+     "85760bc1a6fd8c95",
+     "Each scan has its time, source، tablet or phone, , face photo, and match and location badges."
+    ],
+    [
+     "6290d6e244224711",
+     "Add a manual event."
+    ],
+    [
+     "0dcdbc2367b46393",
+     "A check-in or check-out at a specific time with a reason, for a fault or a recording mistake."
+    ],
+    [
+     "84cf6b979b9f0de6",
+     "Example: Check-out 15:00, reason The tablet was down at check-out time."
+    ],
+    [
+     "e23822630af1c64f",
+     "Change the day's status."
+    ],
+    [
+     "f47316c92252959a",
+     "Present, absent, mission or excused; the day is then counted with the chosen status instead of the scans."
+    ],
+    [
+     "0ac74c26ab7b2e97",
+     "Automatic cancels the change."
+    ]
+   ]
+  },
+  {
+   "id": "admin.desks",
+   "lines": [
+    [
+     "c2ff1a2fc1aad9a5",
+     "Units."
+    ],
+    [
+     "c7f797c35f46cd3c",
+     "Units receive requests، finance, warehouse, human resources, registry., , and their members come automatically from their job titles or departments."
+    ],
+    [
+     "8fa68a1ee71036d7",
+     "Review the default units."
+    ],
+    [
+     "84668c75bfff678f",
+     "Eight ready-made units that you can edit or delete."
+    ],
+    [
+     "e303e72a231f106a",
+     "Set where members come from."
+    ],
+    [
+     "d0ef10a002be39f3",
+     "The job title's workspace or the department, with manual additions or exclusions."
+    ],
+    [
+     "394a003313c6c3ea",
+     "Example: Finance: everyone whose title is in the Finance workspace + Sara added manually."
+    ],
+    [
+     "2fb85156df3324ba",
+     "Register code."
+    ],
+    [
+     "f214d22eb2a7c73b",
+     "The prefix of reference numbers, such as FIN."
+    ]
+   ]
+  },
+  {
+   "id": "admin.devices",
+   "lines": [
+    [
+     "dd44d32fc4588709",
+     "Employee devices."
+    ],
+    [
+     "3e45e4c5f8dce4ef",
+     "Computer sign-in requests and transfers to a new phone, the linked devices and the transfer history."
+    ],
+    [
+     "d9a6c22f38491f96",
+     "Requests."
+    ],
+    [
+     "8a767868c1b95ed8",
+     "New computers and phone transfers."
+    ],
+    [
+     "88e3d267f5ab70ef",
+     "Approve or reject."
+    ],
+    [
+     "a71b4baedde376f5",
+     "Example: Tareq asks to move his account to a new phone: My phone broke."
+    ],
+    [
+     "1b823f73e83e93eb",
+     "Linked devices."
+    ],
+    [
+     "1905f89394e5f12a",
+     "Unlink a lost device immediately."
+    ]
+   ]
+  },
+  {
+   "id": "admin.employee",
+   "lines": [
+    [
+     "5139fa0812d7e2af",
+     "Employee profile."
+    ],
+    [
+     "ed7f818519ee1307",
+     "The employee's details, status, devices, reference photo, and leave and attendance balance."
+    ],
+    [
+     "062ee06e0f5799b7",
+     "Edit the details."
+    ],
+    [
+     "2cacf6bd46531482",
+     "Department, job title, shift, category, phone."
+    ],
+    [
+     "1b3ed92284403f24",
+     "Reference face."
+    ],
+    [
+     "ab32c90a8a97a6ac",
+     "Ask for their face to be enrolled on a specific tablet, or، institution manager only, exempt them for a special case with a written reason."
+    ],
+    [
+     "506e754ece821567",
+     "Devices."
+    ],
+    [
+     "3e56947916b2b2e1",
+     "Unlink their phone, or allow them to sign in from a computer."
+    ],
+    [
+     "dc5985de3032c213",
+     "Status."
+    ],
+    [
+     "3f4aade2fe0ed905",
+     "Active, suspended or end of service."
+    ],
+    [
+     "a5ab8812cfeab765",
+     "Example: End of service deletes their face photos and unlinks their phone."
+    ],
+    [
+     "2cc74226beb8518d",
+     "Reset the password."
+    ],
+    [
+     "c256f8f13b0bd155",
+     "The new temporary password is shown once so you can give it to them."
+    ]
+   ]
+  },
+  {
+   "id": "admin.employees",
+   "lines": [
+    [
+     "2a8f8322157ae119",
+     "Employees."
+    ],
+    [
+     "99459fcb609a7263",
+     "The list of all employees with search and filters, adding an employee or importing a whole list."
+    ],
+    [
+     "aa0789c2a6164ab7",
+     "Search and filter."
+    ],
+    [
+     "4f0c8b5658f94c58",
+     "By name or employee number, department, status and category."
+    ],
+    [
+     "a595c9914a4cb656",
+     "Add an employee."
+    ],
+    [
+     "446f9fffac5aa2cf",
+     "Name, employee number, department, job title, shift and username."
+    ],
+    [
+     "e49d4eb594412c2b",
+     "The temporary password is shown only once."
+    ],
+    [
+     "2d1176f60217032d",
+     "Example: Rami Al-Ali, EMP-118, deputy director's office."
+    ],
+    [
+     "10ca281b660999d9",
+     "Import a list."
+    ],
+    [
+     "1553bd9d40018173",
+     "From an Excel file instead of entering them one by one."
+    ]
+   ]
+  },
+  {
+   "id": "admin.flows",
+   "lines": [
+    [
+     "2d440cf497135f20",
+     "Request types and paths."
+    ],
+    [
+     "d331a1ce7a312d8b",
+     "You design each request type's form، its fields, and its path، who checks, who approves and who executes, ."
+    ],
+    [
+     "99ba6fa9e1b66ba5",
+     "Choose a type or create a new one."
+    ],
+    [
+     "82ca465c34f838ab",
+     "Six ready-made types: supplies, maintenance, purchase, salary advance, work report, document."
+    ],
+    [
+     "61d70d7274a14f85",
+     "Fields."
+    ],
+    [
+     "906a2e3c8b029468",
+     "Text, number, amount, date, list, yes / no, or an items table with a total."
+    ],
+    [
+     "2f44a27ae8a918b1",
+     "Example: Purchase request: a table، item, quantity, price, with an automatic total."
+    ],
+    [
+     "db94cdefa3c2f027",
+     "Path."
+    ],
+    [
+     "a0edc23a0cf1d832",
+     "Up to 8 steps: a unit, the requester's supervisor, their manager, the institution manager, human resources, a job title holder, or a person."
+    ],
+    [
+     "c441b7ee001395ac",
+     "Each step is Review and forward or Approval."
+    ],
+    [
+     "1371ea25d81b24fe",
+     "Example: Warehouse، review, ، ثم institution manager، approval, ، ثم finance، execution, ."
+    ],
+    [
+     "519a6e8d65c52a0a",
+     "Register, execution and who can start."
+    ],
+    [
+     "da0a69fadcc4e11f",
+     "The register unit and the execution unit, who may create this type, and confidentiality."
+    ]
+   ]
+  },
+  {
+   "id": "admin.import",
+   "lines": [
+    [
+     "d8115b680612e833",
+     "Importing employees."
+    ],
+    [
+     "354fa50795262abd",
+     "Upload an Excel or CSV file of employees, review the preview and each row's errors, then complete the import."
+    ],
+    [
+     "9d1d2e94f22cae66",
+     "Download the template."
+    ],
+    [
+     "0d89058e7c7befb5",
+     "It has the required columns, which can be in any order."
+    ],
+    [
+     "c9eff5248f7378ac",
+     "Fill in the file."
+    ],
+    [
+     "a0f88d869750ebad",
+     "One row per employee."
+    ],
+    [
+     "2879e2ee6dab711c",
+     "Example: Name: Maha Al-Ibrahim, number: EMP-120, department: Registry."
+    ],
+    [
+     "aab2131172e565bc",
+     "Upload and review the preview."
+    ],
+    [
+     "2b51bef60c4d4104",
+     "Wrong rows are shown with the reason so you can fix them."
+    ],
+    [
+     "838729a7ab68bc64",
+     "Complete."
+    ],
+    [
+     "6d480e5f11a3bc33",
+     "Temporary passwords are shown only once, so print or export them right away."
+    ]
+   ]
+  },
+  {
+   "id": "admin.leaves",
+   "lines": [
+    [
+     "6a19a8a2dd37391c",
+     "Leave and permissions."
+    ],
+    [
+     "4bf828137996b75c",
+     "All leave requests with their status, approving or rejecting, and recording leave for an employee directly."
+    ],
+    [
+     "53d22beb1ea322cd",
+     "Pending decision."
+    ],
+    [
+     "0b314e5270e68478",
+     "Start with the pending requests."
+    ],
+    [
+     "88e3d267f5ab70ef",
+     "Approve or reject."
+    ],
+    [
+     "d0e53732b6da924e",
+     "Approval updates the employee's balance, recalculates their days, and notifies them."
+    ],
+    [
+     "662e1662b1af76ff",
+     "Example: Yasser Al-Hamoud: sick leave 25–27 December، one working day, ."
+    ],
+    [
+     "913500e3d9bfa93d",
+     "Record leave for an employee."
+    ],
+    [
+     "4226162c417f2a6e",
+     "From Record leave if they submitted it on paper."
+    ]
+   ]
+  },
+  {
+   "id": "admin.lists",
+   "lines": [
+    [
+     "efba03f57fb6f064",
+     "Lists، departments, job titles and more, ."
+    ],
+    [
+     "f8eded1bebe80498",
+     "The lists data is chosen from: departments, job titles, grades and others."
+    ],
+    [
+     "bb9198b3031855c5",
+     "Choose the list."
+    ],
+    [
+     "51067674f6f13eff",
+     "Such as departments."
+    ],
+    [
+     "8599604e663f5f2f",
+     "Add, edit or reorder."
+    ],
+    [
+     "0b54c6bfcbf31636",
+     "And set the department supervisors."
+    ],
+    [
+     "03b2e188c03a5336",
+     "Example: The Accounting department with Ahmad Al-Khalaf as supervisor."
+    ]
+   ]
+  },
+  {
+   "id": "admin.print",
+   "lines": [
+    [
+     "795f1156d634e14b",
+     "Print templates."
+    ],
+    [
+     "53bdff33bc28ebe1",
+     "The look of printed documents: letterhead, logo, colours, fonts and signatures, for each document type."
+    ],
+    [
+     "cfe73630603001de",
+     "Choose a template."
+    ],
+    [
+     "bdb200e8ecd8e014",
+     "The platform's general template, or create a copy for your institution."
+    ],
+    [
+     "e673799ea767eb6e",
+     "Edit and preview."
+    ],
+    [
+     "b9149f2b9b8765eb",
+     "The preview is live next to the editor."
+    ],
+    [
+     "c64529c09b961da4",
+     "Example: Add Syrian Arab Republic – Ministry of . to the letterhead."
+    ],
+    [
+     "b002ae6e68f38b3b",
+     "Set its use."
+    ],
+    [
+     "d5bf94ff08c41a1b",
+     "For which documents، reports, statements, letters, announcements, cards, and which role."
+    ]
+   ]
+  },
+  {
+   "id": "admin.reports",
+   "lines": [
+    [
+     "f2e18c2c1665e302",
+     "Compliance and hours reports."
+    ],
+    [
+     "a17eda7aeb89fc29",
+     "Compliance and discipline rate by department and employee, the most late, the daily trend, and the hours report."
+    ],
+    [
+     "16fca6be44d14fa4",
+     "Choose the period."
+    ],
+    [
+     "a0f3ee6d34d9f3c5",
+     "From a date to a date, and a department if you want."
+    ],
+    [
+     "1f8c806c725e519c",
+     "Read by department."
+    ],
+    [
+     "c85b19a03303368e",
+     "Each department's compliance rate and average lateness."
+    ],
+    [
+     "7b56940ff64b2d9a",
+     "Example: Accounting 96%, registry 88%."
+    ],
+    [
+     "c58b2a7593e59d0c",
+     "Most late."
+    ],
+    [
+     "429925d4fb51a795",
+     "To know who needs follow-up."
+    ],
+    [
+     "fc32275e5d3aa33c",
+     "Hours report."
+    ],
+    [
+     "d5c2f8e76108e676",
+     "Actual, required, difference, lateness, overtime and permissions per employee."
+    ],
+    [
+     "bbc01996903a415c",
+     "Export."
+    ],
+    [
+     "f555a9a6df65dbf7",
+     "Excel with several sheets, or PDF."
+    ]
+   ]
+  },
+  {
+   "id": "admin.review",
+   "lines": [
+    [
+     "3f6d977e4284b64b",
+     "Face review queue."
+    ],
+    [
+     "f7a286880aa69d16",
+     "Doubtful scans: face not matching, no face, failed liveness check, or a far location."
+    ],
+    [
+     "aeeefda39b4e6fc5",
+     "You compare and decide."
+    ],
+    [
+     "350488f9b71b28b1",
+     "Compare the two photos."
+    ],
+    [
+     "30d94bcef83ec9b4",
+     "The photo taken at the scan next to the reference photo."
+    ],
+    [
+     "0e06b26b967c7361",
+     "Read the badges."
+    ],
+    [
+     "82ba3fcadaa14f15",
+     "Such as Not matching, Face didn't move or Location out of range with the distance."
+    ],
+    [
+     "0d2baa8824142ded",
+     "Example: Not matching • weak match 0.62."
+    ],
+    [
+     "1945e476dc6345f9",
+     "Decide."
+    ],
+    [
+     "217b75a4d24cee71",
+     "Confirm accepts the scan, and Reject cancels it if it was someone else."
+    ],
+    [
+     "dcef0806e4287d4b",
+     "Confirm all."
+    ],
+    [
+     "8d49567ab3f84786",
+     "If you reviewed the whole queue and everything is fine."
+    ]
+   ]
+  },
+  {
+   "id": "admin.roster",
+   "lines": [
+    [
+     "fb7b209b78d9c2cf",
+     "Shift roster."
+    ],
+    [
+     "98aab4d055bc6185",
+     "A weekly grid per employee and day: automatic, rest or a specific shift, for people whose hours change."
+    ],
+    [
+     "58e69ec3ee6ae9a4",
+     "Choose the week and department."
+    ],
+    [
+     "b7fecc780e5536b1",
+     "The grid appears: employees as rows and days as columns."
+    ],
+    [
+     "89bf06d1193d6e6e",
+     "Change a cell."
+    ],
+    [
+     "a099491e62e198a9",
+     "⟲ Automatic uses their usual shift, or choose a shift or rest."
+    ],
+    [
+     "801d8bc8d0e5c707",
+     "Example: Samer: Friday Evening shift and Saturday Rest day."
+    ],
+    [
+     "f7110e9e0cf05c6a",
+     "Bulk fill."
+    ],
+    [
+     "86d56d78f66b15d4",
+     "Choose employees, a period، up to 92 days, , weekdays and a shift, and they are filled in one go."
+    ]
+   ]
+  },
+  {
+   "id": "admin.settings",
+   "lines": [
+    [
+     "371dc5c33b525f85",
+     "Attendance settings."
+    ],
+    [
+     "3e8470814b834320",
+     "All of your institution's attendance rules: days and grace, face and location verification, overtime, holidays, leave, shifts and devices."
+    ],
+    [
+     "a809db7132090fa6",
+     "Working days and grace."
+    ],
+    [
+     "4d2944cdab89341f",
+     "Set the working days, the late grace period, how often the tablet code refreshes, and the institution's language."
+    ],
+    [
+     "395b0f0ce8f7f033",
+     "Example: Sunday–Thursday, 10-minute grace, refreshed every 15 seconds."
+    ],
+    [
+     "a90d07d25674bf09",
+     "Face verification and liveness."
+    ],
+    [
+     "2e84f567f10eee38",
+     "The smart verification level, the optional liveness check، off by default, , and the list of exempted employees."
+    ],
+    [
+     "06dc2d31710efb0c",
+     "Location."
+    ],
+    [
+     "17cdbbf3b76388b1",
+     "The institution's location and the radius allowed for scanning from a phone."
+    ],
+    [
+     "783fb30b775d9ecb",
+     "The My current location button fills in the coordinates."
+    ],
+    [
+     "18538d7f0bd5996f",
+     "Example: Radius 300 metres."
+    ],
+    [
+     "3fba317f9c93a518",
+     "Overtime."
+    ],
+    [
+     "b75fd3ad530b8f6a",
+     "Turning it on and the minimum counted, early arrival, and working on rest days."
+    ],
+    [
+     "5bb59ccaf7413729",
+     "Holidays, leave and shifts."
+    ],
+    [
+     "22a89f934fdf582a",
+     "Add public holidays, and set leave types and balances, and shifts with their times by day."
+    ],
+    [
+     "81aa0076b67e0672",
+     "Devices and logo."
+    ],
+    [
+     "10c31d7eea006fa1",
+     "Binding an employee's account to their phone, who can sign in from a computer, and the documents' logo."
+    ]
+   ]
+  },
+  {
+   "id": "admin.staff",
+   "lines": [
+    [
+     "a747332d2237ed54",
+     "Administrators."
+    ],
+    [
+     "e82d6d84550044aa",
+     "Management accounts: institution manager, human resources, attendance and tablets officer, and their roles."
+    ],
+    [
+     "f28c5db2ee24af21",
+     "Add an administrator."
+    ],
+    [
+     "af2b9fa2d4cf5a6c",
+     "With name, email and role."
+    ],
+    [
+     "c1e5f4ce00f89343",
+     "Example: HR supervisor, hr@., role Human resources."
+    ],
+    [
+     "0261429acc3115ff",
+     "Disable or reset the password."
+    ],
+    [
+     "019180e0c53c17d6",
+     "When needed."
+    ]
+   ]
+  },
+  {
+   "id": "admin.statements",
+   "lines": [
+    [
+     "c8b98a4ce1cda9fc",
+     "Monthly statements."
+    ],
+    [
+     "d5e89d8e5619c43b",
+     "An official monthly statement per employee or department: attendance, absences, lateness, leave and overtime."
+    ],
+    [
+     "587b942d419fd3ff",
+     "Choose the month and department."
+    ],
+    [
+     "d8f8cf490f74ec66",
+     "The list of employees appears."
+    ],
+    [
+     "106d07540d723742",
+     "Open an employee's statement."
+    ],
+    [
+     "1e9c05d9956a413d",
+     "With the daily details."
+    ],
+    [
+     "4708eee320fc1055",
+     "Print."
+    ],
+    [
+     "89e85724ed307ff9",
+     "One statement or the whole department, with the print template."
+    ]
+   ]
+  },
+  {
+   "id": "admin.subscription",
+   "lines": [
+    [
+     "3956c600370a91d3",
+     "Subscription."
+    ],
+    [
+     "9cf67662df5f31ca",
+     "The institution's subscription status, end date and days left, limits, and payments with their receipts."
+    ],
+    [
+     "b39539ae01aa6379",
+     "Check the status."
+    ],
+    [
+     "f848702a8ee1b3c2",
+     "Active, trial, expired or frozen."
+    ],
+    [
+     "ae76c01518bf53e2",
+     "Example: Ends on 21 February 2027, 70 days left."
+    ],
+    [
+     "0e0b57eb57f51b78",
+     "Payments."
+    ],
+    [
+     "15f5b6dba80c0958",
+     "Each payment with its printable receipt."
+    ],
+    [
+     "b3e9d1465d088f39",
+     "Renewal."
+    ],
+    [
+     "60e5b8bdb13138f3",
+     "Contact technical support using the numbers shown."
+    ]
+   ]
+  },
+  {
+   "id": "admin.tablets",
+   "lines": [
+    [
+     "16cd1021453795f1",
+     "Tablets، attendance devices, ."
+    ],
+    [
+     "e1edd45a87155137",
+     "Add a tablet for each entrance, pair it with a code, set its operating schedule, and follow its status and control it remotely."
+    ],
+    [
+     "a2f21ac9e9b06d0b",
+     "Add a tablet."
+    ],
+    [
+     "a78a588de6a575ab",
+     "With its name and place."
+    ],
+    [
+     "f3b2b2ba1b668403",
+     "Example: Main entrance tablet in the lobby."
+    ],
+    [
+     "1dc3b51d4bdef609",
+     "Generate the pairing code."
+    ],
+    [
+     "de445229a4ddcd1e",
+     "An 8-character code valid for 15 minutes, shown only once."
+    ],
+    [
+     "7123f1f748629ea1",
+     "Type it in the tablet app or on the / kiosk page."
+    ],
+    [
+     "b087674a821bd318",
+     "Operating schedule."
+    ],
+    [
+     "820817708d7f8ffd",
+     "On and off times and days; outside them the tablet sleeps."
+    ],
+    [
+     "9d13a9c707a25573",
+     "Example: From 06:00 to 18:00, Sunday to Thursday."
+    ],
+    [
+     "82cf391241029643",
+     "Device status."
+    ],
+    [
+     "f5928df8454d400d",
+     "Last seen, battery, network, camera and smart verification."
+    ],
+    [
+     "f3550b005d03dd62",
+     "Remote control."
+    ],
+    [
+     "ba3c299ab783d56a",
+     "Reload settings, turn the screen on or off, update the app, or request a status report."
+    ]
+   ]
+  },
+  {
+   "id": "admin.tasks",
+   "lines": [
+    [
+     "7a6ececedaae4cf4",
+     "Tasks."
+    ],
+    [
+     "37a0bcbd6641fe09",
+     "Assign one or more employees a task with a deadline and a proof type, and review the work."
+    ],
+    [
+     "423a5e333efefbd2",
+     "Create a task."
+    ],
+    [
+     "c4b69ab1bbb16f3c",
+     "Title, description, deadline, assignees and proof type، text, photo, file, ."
+    ],
+    [
+     "871dc393e9156495",
+     "Example: Inventory of the second warehouse for three employees, before Thursday 14:00, proof by photo."
+    ],
+    [
+     "7584293fdfba3b4f",
+     "Follow up."
+    ],
+    [
+     "96265b4913c9ad53",
+     "Who started, who handed in and who is late."
+    ],
+    [
+     "2f7ae73014d02739",
+     "Review the work."
+    ],
+    [
+     "d489707bea32f608",
+     "Accept it or return it with a mandatory note."
+    ]
+   ]
+  },
+  {
+   "id": "admin.titles",
+   "lines": [
+    [
+     "b3da39a331462b82",
+     "Job titles and permissions."
+    ],
+    [
+     "1b549608cf6f190c",
+     "Each job title has extra permissions that give its holders specific tools without an administrator account."
+    ],
+    [
+     "21344042c14c4eb2",
+     "Open the job title."
+    ],
+    [
+     "9f47a2049d20b436",
+     "Such as Attendance officer or Storekeeper."
+    ],
+    [
+     "1586f4d10769165b",
+     "Choose the permissions."
+    ],
+    [
+     "b528639020c909a4",
+     "Attendance log, face review, leave, reports, statements, tasks, announcements, cards, face enrolment, computer sign-in."
+    ],
+    [
+     "20a5cfa809dfefef",
+     "Example: Attendance officer: attendance log + face review + attendance corrections."
+    ],
+    [
+     "a6384a84b6fdf738",
+     "Save."
+    ],
+    [
+     "3aa95842ed05156f",
+     "The management section appears for holders of the title in the employee app and on the web."
+    ]
+   ]
+  },
+  {
+   "id": "common.announce_new",
+   "lines": [
+    [
+     "8614257a2ce21f5c",
+     "Publishing an announcement."
+    ],
+    [
+     "77dcf154989041c1",
+     "You write the announcement, choose its type and who receives it; it reaches the app and linked channels and you follow the read rate."
+    ],
+    [
+     "1caf9d6970ae9a93",
+     "Choose the type."
+    ],
+    [
+     "4ccd3286287235b6",
+     "General, meeting, public holiday or urgent."
+    ],
+    [
+     "20d26e5b76cd32df",
+     "Example: Holiday: Public holiday tomorrow for Independence Day with its date, so that day's attendance is recalculated."
+    ],
+    [
+     "cc138c1d9a2f4280",
+     "Write the title and text."
+    ],
+    [
+     "720436ea21f5a3c0",
+     "A short, clear text that reads well on a phone."
+    ],
+    [
+     "d7c10252b79748f8",
+     "Choose the recipients."
+    ],
+    [
+     "3c95d3aee8ebe228",
+     "All employees, specific departments, or specific people."
+    ],
+    [
+     "aa285478954e2389",
+     "Ask for read confirmation if needed, then publish."
+    ],
+    [
+     "d46b34f7fbba9a0f",
+     "You see the share of people who read it, and you can print the announcement with an official reference number."
+    ]
+   ]
+  },
+  {
+   "id": "common.announcements",
+   "lines": [
+    [
+     "3c23551560a7e5db",
+     "Announcements."
+    ],
+    [
+     "7d7e5f6e0672ac22",
+     "Everything the administration publishes: announcements, meetings, holidays and urgent notices, with read confirmation."
+    ],
+    [
+     "c9a06ca2d3621fc9",
+     "Open the announcement."
+    ],
+    [
+     "71841868253eacf7",
+     "New ones appear first, and urgent ones have a distinct colour."
+    ],
+    [
+     "b092eb16eb2c9360",
+     "Read the details."
+    ],
+    [
+     "7bb275d956a0ce4a",
+     "A meeting states the date, time and place, and a holiday is added to the calendar automatically."
+    ],
+    [
+     "ececdb64f5e6d312",
+     "Example: Heads of department meeting on Monday at 10:00 in the directorate hall."
+    ],
+    [
+     "72482f6362e6035f",
+     "Tap I have read the announcement."
+    ],
+    [
+     "364dae4473ce862a",
+     "If the announcement asks for read confirmation, your name and the time you read it are recorded."
+    ]
+   ]
+  },
+  {
+   "id": "common.channels",
+   "lines": [
+    [
+     "970dcf0de3ba0a93",
+     "Notification settings، Telegram and WhatsApp, ."
+    ],
+    [
+     "709fd90bc3beb980",
+     "Link your account to Telegram or WhatsApp and choose which notifications you receive there."
+    ],
+    [
+     "61bfebbd8e4e4349",
+     "Link Telegram."
+    ],
+    [
+     "fd9a373d5b74af7e",
+     "Tap the link button to open the platform bot, then tap Start in Telegram and your account is linked automatically."
+    ],
+    [
+     "36d608714dbfe2f2",
+     "Or link WhatsApp."
+    ],
+    [
+     "1712f484cbb508e4",
+     "Enter your number, then the confirmation code you receive."
+    ],
+    [
+     "792c5637526642b0",
+     "Example: The number 0944123456, then a 6-digit code."
+    ],
+    [
+     "277aae9180bcd7bf",
+     "Choose the types."
+    ],
+    [
+     "acc1d5f0277d0781",
+     "Attendance, leave, tasks, devices, face and system."
+    ]
+   ]
+  },
+  {
+   "id": "common.desk",
+   "lines": [
+    [
+     "199184b4a77751d9",
+     "Unit inbox and register."
+    ],
+    [
+     "996c3a338de03ec9",
+     "A unit، such as finance or the registry, receives requests, any of its members can act, and approved ones are recorded with yearly reference numbers."
+    ],
+    [
+     "c8b21e59176e40f6",
+     "Awaiting the unit."
+    ],
+    [
+     "3d013e65ae94a864",
+     "Requests that reached the unit and wait for a review or approval by any member."
+    ],
+    [
+     "2be951c671fa2fb1",
+     "Awaiting execution."
+    ],
+    [
+     "f25caba3d72ae015",
+     "Requests the administration approved that wait for the unit to carry them out."
+    ],
+    [
+     "c89d6f83be965de1",
+     "Example: The warehouse hands over the supplies, then taps Executed and the requester is notified."
+    ],
+    [
+     "fce3b941d9487697",
+     "Register."
+    ],
+    [
+     "c9b64cc047d7ccba",
+     "Every recorded request with a reference number such as FIN-2026 / 0042, with search, Excel export and printing."
+    ]
+   ]
+  },
+  {
+   "id": "common.mail",
+   "lines": [
+    [
+     "047781f11c4a6e11",
+     "Correspondence and requests."
+    ],
+    [
+     "33f5dcdba32c5f6a",
+     "Reports, requests and memos between employees and units; each request has a clear approval path and attachments."
+    ],
+    [
+     "3163cf44b82eef5d",
+     "Incoming and sent."
+    ],
+    [
+     "d4c1316c93e0e2f1",
+     "Incoming is what awaits your action or reached you; sent is what you sent, with its current stage."
+    ],
+    [
+     "af282a81c042c056",
+     "Open the request."
+    ],
+    [
+     "e3dbf8d85ba6e261",
+     "You see the fields, the attachments and the path: who approved, when and with what note."
+    ],
+    [
+     "aa7564e6edf3cfd1",
+     "Take the action available to you."
+    ],
+    [
+     "1d4ad1c412b0c14b",
+     "Approve, reject, return for changes, forward to someone else, or comment."
+    ],
+    [
+     "9f9a6d88382b99e0",
+     "The buttons depend on your role in the request."
+    ],
+    [
+     "e9556fff361c2a8c",
+     "Example: Supplies request: the warehouse checks it, the manager approves, then finance executes it."
+    ],
+    [
+     "981996261f4da373",
+     "Print the official letter."
+    ],
+    [
+     "d1c8ad4829f62e53",
+     "With the institution's template, including the decision path and signatures."
+    ]
+   ]
+  },
+  {
+   "id": "common.mail_new",
+   "lines": [
+    [
+     "b0d1b9ae194ec09a",
+     "Creating a new request."
+    ],
+    [
+     "1b4c315ca89ad15a",
+     "Choose the request type to get its form and path, or send a free message to a person or a unit."
+    ],
+    [
+     "1caf9d6970ae9a93",
+     "Choose the type."
+    ],
+    [
+     "6b9f02075b3d0ef1",
+     "For example supplies, maintenance, purchase, salary advance, work report, or a free message."
+    ],
+    [
+     "5bb345204a7be0a3",
+     "Fill in the fields."
+    ],
+    [
+     "e51b31f5f25dddac",
+     "The items table calculates the total automatically."
+    ],
+    [
+     "99ec6cbc7cd0b7ab",
+     "Example: Supplies request: 5 reams of A4 paper × 25,000 SYP = 125,000 SYP."
+    ],
+    [
+     "a0294113b60b6100",
+     "Attach what is needed."
+    ],
+    [
+     "0aaa60288cb0b9ba",
+     "Photos or PDF files."
+    ],
+    [
+     "8579167b68badf89",
+     "Send."
+    ],
+    [
+     "15e7b7a13ae69feb",
+     "The request goes to the first step of its path, and you follow it from Sent or My desk."
+    ]
+   ]
+  },
+  {
+   "id": "common.notifications",
+   "lines": [
+    [
+     "7c796fdb38c90e5b",
+     "Notifications."
+    ],
+    [
+     "4f095eb7187d9c64",
+     "Everything that concerns you: decisions on your requests, tasks, devices and important alerts."
+    ],
+    [
+     "965486118e11a270",
+     "Read the notification."
+    ],
+    [
+     "8ba81dd14869252f",
+     "Tap it to open the related page directly."
+    ],
+    [
+     "5852fd94f9177b61",
+     "Mark all as read."
+    ],
+    [
+     "9c6158fb980ec623",
+     "To clean up the list once you have followed up."
+    ],
+    [
+     "f9f694c1c638fdff",
+     "Choose your channels."
+    ],
+    [
+     "ca231a9c2cff2fac",
+     "From Notifications & channels, link Telegram or WhatsApp to receive notifications there too."
+    ]
+   ]
+  },
+  {
+   "id": "common.team",
+   "lines": [
+    [
+     "92f1d11b422fdc59",
+     "My team، department supervisor, ."
+    ],
+    [
+     "f181889858e7bbe0",
+     "Today's attendance of your departments' employees, and their leave and correction requests for you to approve yourself."
+    ],
+    [
+     "a695bfd03a726097",
+     "Today's attendance."
+    ],
+    [
+     "09e1d65241b03d3a",
+     "Who is present, who is late and who has not checked in yet."
+    ],
+    [
+     "d794e8523352f027",
+     "Pending requests."
+    ],
+    [
+     "d13913e07bb9d358",
+     "Leave and attendance corrections for your department's employees."
+    ],
+    [
+     "1882c81427af19eb",
+     "Example: Khaled asked for one day of sick leave: tap Approve or Reject with a note."
+    ],
+    [
+     "05c2ab2b76121ee5",
+     "Your decision is final."
+    ],
+    [
+     "30b2f0118a59d0b9",
+     "A supervisor's approval applies immediately, with no extra step."
+    ]
+   ]
+  },
+  {
+   "id": "common.work",
+   "lines": [
+    [
+     "68728dcc0b03231d",
+     "My desk."
+    ],
+    [
+     "f0c00f93c6777263",
+     "All your daily work in one place: what awaits your action, what was returned to you, your requests, and your units and job tools."
+    ],
+    [
+     "cda9af6db8d7454e",
+     "Awaiting my action."
+    ],
+    [
+     "a9c3518563308ef1",
+     "Start here every day: requests waiting for your review, approval or execution."
+    ],
+    [
+     "dad8813019f05437",
+     "Returned to me."
+    ],
+    [
+     "3a96efdc61be8e93",
+     "Requests you were asked to change."
+    ],
+    [
+     "990323c763435138",
+     "Open them, edit, then send again."
+    ],
+    [
+     "0c21b90d6a221318",
+     "My requests and their stage."
+    ],
+    [
+     "ec5e2314df9d18c4",
+     "See where each request you sent has reached."
+    ],
+    [
+     "598d56c4df2a81ec",
+     "My units and work tools."
+    ],
+    [
+     "56e47b8c06981fd5",
+     "Quick links to your units' inboxes and registers, and to the pages your job title allows."
+    ],
+    [
+     "4d882546faf6529c",
+     "Example: A finance member sees the Finance inbox and the Finance register."
+    ]
+   ]
+  },
+  {
+   "id": "emp.attendance",
+   "lines": [
+    [
+     "5120770277b12ae6",
+     "Attendance log."
+    ],
+    [
+     "19b64428bacaab86",
+     "Every day of the month with check-in and check-out times, lateness and working hours, plus the month's totals."
+    ],
+    [
+     "4e4440b2a89cbbd4",
+     "Choose the month."
+    ],
+    [
+     "411558d16d63a437",
+     "At the top of the page."
+    ],
+    [
+     "8e13f99d446bd6fd",
+     "The current month is shown first."
+    ],
+    [
+     "405529f67568a6bb",
+     "Read each day's status."
+    ],
+    [
+     "d9626bb8e7e831d6",
+     "Present, late, absent, leave, holiday, rest day, or No check-out if you forgot to check out."
+    ],
+    [
+     "9d12ec50f185f409",
+     "Example: Sunday: check-in 08:12, check-out 15:00, 12 minutes late."
+    ],
+    [
+     "c61c1a795c712ebd",
+     "Review the totals."
+    ],
+    [
+     "c787148ce0c855e2",
+     "Days present, minutes late, early departures, overtime and hourly permissions."
+    ],
+    [
+     "49daafdb06e059d8",
+     "Found a mistake? Request a correction."
+    ],
+    [
+     "658ca09d297d7795",
+     "Tap Attendance correction under the totals and enter the missing time and the reason."
+    ]
+   ]
+  },
+  {
+   "id": "emp.card",
+   "lines": [
+    [
+     "8a8d038f7c38622f",
+     "My ID، digital card, ."
+    ],
+    [
+     "09119a6cdbbd586e",
+     "A digital ID card with your name, job title, department and a QR code that anyone can verify."
+    ],
+    [
+     "94a5551bddb04f5c",
+     "Show the card."
+    ],
+    [
+     "e96eecdf9f1412c3",
+     "Open My ID and show it when needed."
+    ],
+    [
+     "454eaa695ce611c4",
+     "Verify with the code."
+    ],
+    [
+     "b76f15d724185e8c",
+     "Whoever scans the code with their phone camera sees a page confirming the card is valid and active."
+    ],
+    [
+     "1dc6d77125bc1ae1",
+     "Example: The gate guard scans the code and Valid card appears with your name and department."
+    ],
+    [
+     "60093f56b7a71ec2",
+     "Print the card."
+    ],
+    [
+     "0dccafc444d7e0ab",
+     "The print button outputs it at bank-card size."
+    ]
+   ]
+  },
+  {
+   "id": "emp.corrections",
+   "lines": [
+    [
+     "1e8661f0bd253a06",
+     "Attendance correction request."
+    ],
+    [
+     "427cd959436b13f9",
+     "Forgot to check in or out, or the tablet was down?"
+    ],
+    [
+     "bf2ed7951686d0bb",
+     "Ask to add the missing time and the manager or your department supervisor decides."
+    ],
+    [
+     "0fc9db8628f1a80e",
+     "Choose the day."
+    ],
+    [
+     "8bab3058ffa9a680",
+     "Up to 31 days back."
+    ],
+    [
+     "1658373d7ed0f9df",
+     "Example: Yesterday, 12 December."
+    ],
+    [
+     "28f8f65c86862964",
+     "Enter only the missing time."
+    ],
+    [
+     "39961852593b0fcd",
+     "Leave the time you did record empty."
+    ],
+    [
+     "ae485d0ac9caffb8",
+     "Example: You checked in but forgot to check out: enter only the check-out time, 14:00."
+    ],
+    [
+     "2f31fd7735e3a897",
+     "Write the reason and send."
+    ],
+    [
+     "899cfb2fc8677165",
+     "A clear reason speeds up the decision."
+    ],
+    [
+     "ef2cad1f61ea9511",
+     "Example: The tablet was down at check-out time."
+    ],
+    [
+     "b85af2a01b1ff903",
+     "Follow the decision."
+    ],
+    [
+     "322c19aa3d7b05fc",
+     "The request appears under My requests with its status, and you are notified when it is approved or rejected."
+    ]
+   ]
+  },
+  {
+   "id": "emp.device",
+   "lines": [
+    [
+     "4e91205159c61164",
+     "My devices and account transfer."
+    ],
+    [
+     "018b960ebe4dc2ff",
+     "Your linked phone, the computers allowed to sign in, sign-in requests from a new computer, and moving your account to another phone."
+    ],
+    [
+     "365dff03d075dc17",
+     "Approve a new computer."
+    ],
+    [
+     "7143ca8b70d5eeae",
+     "A sign-in request from a computer appears here with a code."
+    ],
+    [
+     "1a702b78cc22f45b",
+     "Make sure the same code is shown on the computer screen, then tap approve."
+    ],
+    [
+     "20ec79f7f64faa7f",
+     "Example: The code 4 7 2 1 on both the phone and the computer."
+    ],
+    [
+     "1ebf56dbd64a8193",
+     "Remove a computer."
+    ],
+    [
+     "f458f8acf0e92ff5",
+     "If you no longer use it, tap Remove and your account is signed out of it immediately."
+    ],
+    [
+     "0bf7df324ec85121",
+     "Move your account to a new phone."
+    ],
+    [
+     "602771185e104c71",
+     "Sign in from the new phone, request the transfer, and the manager approves it."
+    ]
+   ]
+  },
+  {
+   "id": "emp.face",
+   "lines": [
+    [
+     "e349c19747c8419b",
+     "Face verification."
+    ],
+    [
+     "dee7fe4b52545946",
+     "Your reference face photo is used to confirm that it was you who recorded attendance."
+    ],
+    [
+     "f369f61f404bb7db",
+     "Face verification is mandatory in the institution."
+    ],
+    [
+     "e0cd5b9f04e0c015",
+     "Read the notice and tap Acknowledged."
+    ],
+    [
+     "b97a8253c407c49b",
+     "It explains why the photo is collected, who sees it and how long it is kept."
+    ],
+    [
+     "9180dece373607d1",
+     "Enrol your face on the tablet."
+    ],
+    [
+     "e137c41a553022a2",
+     "The administrator asks for your face to be enrolled on a specific tablet; you stand in front of it, it counts 3, 2, 1 and keeps the clearest photo."
+    ],
+    [
+     "b39539ae01aa6379",
+     "Check the status."
+    ],
+    [
+     "a9fd099d40bcf7ac",
+     "Your reference photo is registered appears after enrolment, and every scan is matched against it."
+    ]
+   ]
+  },
+  {
+   "id": "emp.home",
+   "lines": [
+    [
+     "cb58f889c2356307",
+     "Employee home."
+    ],
+    [
+     "4e9c5b9eb4b6c50b",
+     "Your daily page: today's shift and its hours, the scan button, alerts and announcements, and a summary of your last days."
+    ],
+    [
+     "2013f8a987555ace",
+     "Today's card."
+    ],
+    [
+     "56d1dca0b4970f0a",
+     "Shows your shift، start and end, and your status: not recorded, present, late or on leave."
+    ],
+    [
+     "632c98e044791161",
+     "Example: Evening shift from 14:00 to 20:00, status Not recorded."
+    ],
+    [
+     "2b9416e333c6362f",
+     "The Scan the tablet code button."
+    ],
+    [
+     "7981071dad0e7fca",
+     "Tap it when you arrive and when you leave, and point the camera at the code on the entrance tablet."
+    ],
+    [
+     "731c87dc84eefddf",
+     "Alerts."
+    ],
+    [
+     "9b90079d81170d76",
+     "For example a computer sign-in request waiting for your approval, or the face notice you need to read."
+    ],
+    [
+     "40a27dec12cca146",
+     "Tap the alert to continue."
+    ],
+    [
+     "3c23551560a7e5db",
+     "Announcements."
+    ],
+    [
+     "63fb4e82840415fb",
+     "The latest from the administration."
+    ],
+    [
+     "70f6582162201739",
+     "Open the announcement and tap I have read the announcement if you are asked to."
+    ],
+    [
+     "6ffcd8a8b1bc9de5",
+     "Your last days."
+    ],
+    [
+     "ba34924f3077ffa5",
+     "A summary of attendance and lateness for the last days, with a link to your full attendance log."
+    ]
+   ]
+  },
+  {
+   "id": "emp.leaves",
+   "lines": [
+    [
+     "6a19a8a2dd37391c",
+     "Leave and permissions."
+    ],
+    [
+     "8b566dc1b45f2232",
+     "Request leave in days or a permission in hours, and follow the administration's decision and your balance."
+    ],
+    [
+     "fe8fbe40bfde0aa8",
+     "Tap Submit a leave or permission request."
+    ],
+    [
+     "aaf25cfe43dd61ba",
+     "This opens the request form."
+    ],
+    [
+     "1caf9d6970ae9a93",
+     "Choose the type."
+    ],
+    [
+     "e12b3671bc4a6955",
+     "Daily types ask for a start and end date; an hourly permission asks for the day and the start and end time."
+    ],
+    [
+     "4b17e94e432200df",
+     "Example: Annual leave from 21 to 22 December, or an hourly permission on Wednesday from 08:00 to 10:30."
+    ],
+    [
+     "56fe5180ecc70f35",
+     "Write the reason."
+    ],
+    [
+     "963c2b4e44eea58e",
+     "Optional, but it helps the manager decide."
+    ],
+    [
+     "f04cef6a13806348",
+     "Example: Family visit in Aleppo or Medical appointment."
+    ],
+    [
+     "112c9d6b92cf3df1",
+     "Send the request."
+    ],
+    [
+     "1acff8213aac231c",
+     "It appears in the list as Pending decision, and you are notified when it is approved or rejected, with the manager's note."
+    ]
+   ]
+  },
+  {
+   "id": "emp.scan",
+   "lines": [
+    [
+     "710beae7f4ca014e",
+     "Scanning the tablet code، check-in and check-out, ."
+    ],
+    [
+     "19ae3bedaedf27b4",
+     "You record your arrival and departure by scanning the changing code on the entrance tablet with your linked phone, then looking at the tablet camera."
+    ],
+    [
+     "42e17d81399c9b34",
+     "Open the scan page."
+    ],
+    [
+     "22b3a86844958b25",
+     "From the Scan the tablet code button on the home page or the bottom bar."
+    ],
+    [
+     "a1eacc88623fd8eb",
+     "Allow the browser to use the camera and location the first time."
+    ],
+    [
+     "144e7885cbe4e505",
+     "Point the camera at the code."
+    ],
+    [
+     "122c9c41afbbb6a7",
+     "Move the phone closer until the whole code is inside the frame."
+    ],
+    [
+     "f5edfe49fdeb6e0a",
+     "It reads automatically, no tap needed."
+    ],
+    [
+     "14c96eb49a8f0b4c",
+     "Example: About a hand's width from the tablet screen is enough."
+    ],
+    [
+     "f2eb2f14af9eb18b",
+     "Look at the tablet camera."
+    ],
+    [
+     "aaab519c24c6b25c",
+     "After the scan your name appears on the tablet and it takes a photo of your face to verify it, so stand in front of it for two seconds."
+    ],
+    [
+     "ab4f4d9336e60f0f",
+     "Check the message."
+    ],
+    [
+     "56e7f607ab9e1bbf",
+     "A message confirms the check-in or check-out with the time."
+    ],
+    [
+     "19ce75da7b19c4c5",
+     "If you see The manager will review your scan, the scan arrived and is waiting for review."
+    ],
+    [
+     "241e42892cda686b",
+     "Example: Check-in recorded at 08:03."
+    ],
+    [
+     "3d4380f0b9dd6946",
+     "Look at the tablet camera now."
+    ]
+   ]
+  },
+  {
+   "id": "emp.statement",
+   "lines": [
+    [
+     "c30a4c9364bac604",
+     "My monthly statement."
+    ],
+    [
+     "200de5a78bb1c48e",
+     "An official summary of your month: attendance, absences, lateness, leave and overtime, ready to print."
+    ],
+    [
+     "4e4440b2a89cbbd4",
+     "Choose the month."
+    ],
+    [
+     "cade792cc4edb6ce",
+     "The statement appears right away."
+    ],
+    [
+     "bf62f625b18eb454",
+     "Review the figures."
+    ],
+    [
+     "29b6924116831111",
+     "Days present and absent, minutes late, leave by type and overtime hours."
+    ],
+    [
+     "59bcfb584c493dd2",
+     "Example: Present 20 days, 45 minutes late, 2 days of annual leave."
+    ],
+    [
+     "701d72442f93d808",
+     "Print or save as PDF."
+    ],
+    [
+     "f3a33437b8871576",
+     "With your institution's official template."
+    ]
+   ]
+  },
+  {
+   "id": "emp.tasks",
+   "lines": [
+    [
+     "a2532c2ec301b6e7",
+     "My tasks."
+    ],
+    [
+     "d939d1db0f7f4b94",
+     "Tasks the administrator assigned to you with their deadline, and handing in your work as text, a photo or a file."
+    ],
+    [
+     "3bccaa7b64652651",
+     "Read the task."
+    ],
+    [
+     "2323a716ccc05e6f",
+     "Its card shows the description, the deadline and the kind of proof required."
+    ],
+    [
+     "b7400b4d1e3f32d0",
+     "Example: Inventory of the second warehouse before Thursday at 14:00, proof by photo."
+    ],
+    [
+     "029dc1e43b0ec8ac",
+     "Tap Start working."
+    ],
+    [
+     "d49539d0df9ddcde",
+     "So the administrator knows you have started."
+    ],
+    [
+     "2dcafb268db160c5",
+     "Hand in your work."
+    ],
+    [
+     "5f49c24d2eadc47a",
+     "Describe what you did and attach the proof، a photo or PDF up to 10 MB, , then tap Done."
+    ],
+    [
+     "ce254a2749995898",
+     "Follow the review."
+    ],
+    [
+     "6eee8240b90c76fc",
+     "The administrator accepts the work or returns it with a note so you can complete it."
+    ]
+   ]
+  },
+  {
+   "id": "guest.device",
+   "lines": [
+    [
+     "b8b83aa2a128fda4",
+     "Signing in from a new device."
+    ],
+    [
+     "32dbfab81419032e",
+     "An employee account is bound to their phone."
+    ],
+    [
+     "28115f4884caee07",
+     "A new phone needs an account transfer, and a computer needs approval from your phone or from the manager."
+    ],
+    [
+     "1491d42877ca886e",
+     "New phone: request an account transfer."
+    ],
+    [
+     "10117f76ff97bb94",
+     "Write the reason and send the request."
+    ],
+    [
+     "7d00f519116c6a91",
+     "Once the manager approves, the old phone is unlinked and you sign in from the new one right away."
+    ],
+    [
+     "e5a53d3a32337120",
+     "Example: Reason: My old phone broke and I bought a new one."
+    ],
+    [
+     "0abbc0148acee4d0",
+     "Computer: approve from your linked phone."
+    ],
+    [
+     "81b2c2fe3db0332e",
+     "Open My devices on your phone, check that the code shown is the same as on the computer, then tap approve."
+    ],
+    [
+     "e0574ac6f9faf512",
+     "Wait on this page."
+    ],
+    [
+     "4a1f630128e0990a",
+     "The page checks automatically and completes your sign-in as soon as it is approved, with no need to reload."
+    ]
+   ]
+  },
+  {
+   "id": "guest.forgot",
+   "lines": [
+    [
+     "40c99d330c6cb249",
+     "Recovering your password."
+    ],
+    [
+     "6bdac03b0c31353d",
+     "You receive a 6-digit code on the Telegram or WhatsApp linked to your account, then choose a new password."
+    ],
+    [
+     "8819b1d667e3ad01",
+     "Enter your username or email."
+    ],
+    [
+     "1f0feacf1ba46342",
+     "The same one you use to sign in."
+    ],
+    [
+     "a223c55ceeffde3c",
+     "Wait for the code on Telegram or WhatsApp."
+    ],
+    [
+     "63e5e0908b4993fa",
+     "It arrives within seconds if your account is linked to one of them from the notifications page."
+    ],
+    [
+     "c5ae31aef8ed96d8",
+     "Example: A message from the platform bot: Password recovery code: 615204."
+    ],
+    [
+     "da15d6926b166dfe",
+     "Enter the code and your new password."
+    ],
+    [
+     "5c6d754f7e366144",
+     "The password must be at least 8 characters for employees and 12 for administrators."
+    ]
+   ]
+  },
+  {
+   "id": "guest.login",
+   "lines": [
+    [
+     "f5f23ab1c4e278e8",
+     "Signing in."
+    ],
+    [
+     "173f06aa5c38c3d5",
+     "Sign in with the username or email and the password your institution gave you."
+    ],
+    [
+     "8819b1d667e3ad01",
+     "Enter your username or email."
+    ],
+    [
+     "498f6fe1698182d8",
+     "You will find it on the sheet or message the administrator sent you when your account was created."
+    ],
+    [
+     "413ad1d8ef8bc0c0",
+     "Example: test.103 or lina@example.com."
+    ],
+    [
+     "bff61fd96894cb58",
+     "Enter your password."
+    ],
+    [
+     "8662a6aaec6db78d",
+     "Mind upper and lower case letters."
+    ],
+    [
+     "f0e355e558ce4646",
+     "Tap the eye icon to see what you typed."
+    ],
+    [
+     "7cc26001cba0f973",
+     "Tick Remember me on your own device only."
+    ],
+    [
+     "7833afdaca0f614a",
+     "It keeps you signed in for weeks so you do not type the password every time."
+    ],
+    [
+     "af6a0c8a860f2765",
+     "Never tick it on a shared device."
+    ],
+    [
+     "2c348bbce2845c9f",
+     "Tap Sign in."
+    ],
+    [
+     "d2a76ea6cd495474",
+     "If your account is protected by two-step verification, you will be asked for a code from the authenticator app on your phone."
+    ],
+    [
+     "ecb985ea34dc9257",
+     "Example: A 6-digit code such as 482913 that changes every 30 seconds."
+    ]
+   ]
+  },
+  {
+   "id": "guest.register",
+   "lines": [
+    [
+     "fd63683e946232e3",
+     "Requesting a new institution."
+    ],
+    [
+     "3eb0d41d16e322c7",
+     "The institution asks for a trial period; the platform owner reviews the request, creates its account and sends the sign-in details."
+    ],
+    [
+     "463af39b5982dcc6",
+     "Enter the institution's details."
+    ],
+    [
+     "8dd316f172513a34",
+     "Type of institution, its name, city and approximate number of employees."
+    ],
+    [
+     "237e25287a19f081",
+     "Example: Directorate • Ras al-Ain area • Al-Hasakah • 60 employees."
+    ],
+    [
+     "84d7ee0475129837",
+     "Enter the contact person's details."
+    ],
+    [
+     "378d785b66fe33fd",
+     "Name, phone and email so we can reach you."
+    ],
+    [
+     "61ffbb8e69c21c1c",
+     "Send the request and wait to be contacted."
+    ],
+    [
+     "8f99a5233f15368a",
+     "You will receive the sign-in details after approval."
+    ]
+   ]
+  },
+  {
+   "id": "owner.activity",
+   "lines": [
+    [
+     "bb14ac9da40c4323",
+     "Platform activity log."
+    ],
+    [
+     "a94eed9ea7a2b04f",
+     "Actions by the owner and support: creating institutions, payments, freezing, and signing in to manage institutions."
+    ],
+    [
+     "1365fe436421b68b",
+     "Filter and read."
+    ],
+    [
+     "54f2844efd00d4ef",
+     "Every action with its time, author and details."
+    ]
+   ]
+  },
+  {
+   "id": "owner.admins",
+   "lines": [
+    [
+     "ef69cdf43c7e38d3",
+     "Managers and permissions."
+    ],
+    [
+     "71286c1e63edf846",
+     "The managers of all institutions: enabling, disabling, resetting passwords and signing in for support."
+    ],
+    [
+     "1a385db7fce1479f",
+     "Filter."
+    ],
+    [
+     "4425182abfb00d05",
+     "By institution, role and status."
+    ],
+    [
+     "b6df97633249b7e2",
+     "Actions."
+    ],
+    [
+     "18f8afc71be79161",
+     "Disable, enable, change role, reset password."
+    ]
+   ]
+  },
+  {
+   "id": "owner.appearance",
+   "lines": [
+    [
+     "f54126b571de166a",
+     "Platform appearance."
+    ],
+    [
+     "a26763b0be64be9a",
+     "The default appearance of the platform pages and of institutions that have not chosen one."
+    ],
+    [
+     "6442e1379170952b",
+     "Choose the theme and colour."
+    ],
+    [
+     "9d93498bad0f90d7",
+     "The preview is instant; then save."
+    ]
+   ]
+  },
+  {
+   "id": "owner.home",
+   "lines": [
+    [
+     "96de89e975bcde1f",
+     "Platform home."
+    ],
+    [
+     "0caf723d4e64374e",
+     "Institutions by status, employees, this month's payments, the latest payments, and subscriptions close to ending."
+    ],
+    [
+     "8bb6a607dd89a3c0",
+     "The figures."
+    ],
+    [
+     "61fdea5a460af0c4",
+     "Active, trial, expired and frozen institutions, and the number of employees."
+    ],
+    [
+     "a9750faed653ccb5",
+     "This month's payments."
+    ],
+    [
+     "222c5a0404fc1a81",
+     "A total per currency."
+    ],
+    [
+     "ed51dd7067e192ad",
+     "Example: $450 and 2,000,000 SYP."
+    ],
+    [
+     "b713a7e1915874f1",
+     "Ending soon."
+    ],
+    [
+     "5f4edf86a777e297",
+     "Subscriptions ending within 14 days, so you can contact their owners."
+    ],
+    [
+     "620afb578c52f46c",
+     "New requests."
+    ],
+    [
+     "d215201b1c5b39f5",
+     "Activation requests waiting for your decision."
+    ]
+   ]
+  },
+  {
+   "id": "owner.institution",
+   "lines": [
+    [
+     "e6265b257076c18d",
+     "Institution profile."
+    ],
+    [
+     "702463175a222a36",
+     "Details, features, managers and payments, plus renewal, freezing and signing in to manage it."
+    ],
+    [
+     "83d6269dfbd851e7",
+     "Renew the subscription."
+    ],
+    [
+     "656c0c6ad4e06455",
+     "Record the payment: amount, currency, months and method; the subscription is extended and its managers are notified."
+    ],
+    [
+     "d8c63f3dde31159f",
+     "Example: $90 for three months by transfer."
+    ],
+    [
+     "537df67fa12a500e",
+     "Void a payment."
+    ],
+    [
+     "aaf1406880f5328b",
+     "With a reason; the previous end date is restored if it was the last extension."
+    ],
+    [
+     "02d485bbeab1ae65",
+     "Temporary freeze."
+    ],
+    [
+     "37b2805c1c1d7796",
+     "Immediately stops its users, apps and tablets from signing in until the freeze is lifted."
+    ],
+    [
+     "e33418bb9fa65fa8",
+     "Manage the institution."
+    ],
+    [
+     "3ba5f86318e289d1",
+     "You enter with full access for support, and every action is logged under your name."
+    ]
+   ]
+  },
+  {
+   "id": "owner.institutions",
+   "lines": [
+    [
+     "bdb6d22e153efe93",
+     "Institutions."
+    ],
+    [
+     "40ea498aad983f46",
+     "All institutions with their actual status and subscription end date, with archived ones in a separate tab."
+    ],
+    [
+     "647f7e88c756a54e",
+     "Read the list."
+    ],
+    [
+     "f15d28275c1f4109",
+     "Each institution shows its type, number of employees, subscription status and end date."
+    ],
+    [
+     "0ec21eb3f32d1575",
+     "Open an institution."
+    ],
+    [
+     "fbdf610d7618b627",
+     "To record a payment, freeze it or manage its details."
+    ],
+    [
+     "3e3d28e7306c45ce",
+     "Create an institution."
+    ],
+    [
+     "9d2829a1178554d6",
+     "With its type, name, manager and limits."
+    ],
+    [
+     "831f6bd0461e57e6",
+     "Example: Ras al-Ain area directorate, 60 employees, two tablets."
+    ]
+   ]
+  },
+  {
+   "id": "owner.integrations",
+   "lines": [
+    [
+     "3544223744ce0542",
+     "Integrations and backup."
+    ],
+    [
+     "9dd89e87659e8a32",
+     "The Telegram bot, the WhatsApp service, encrypted backups on Telegram, and publishing app updates."
+    ],
+    [
+     "3ee1b20c243e19d5",
+     "Telegram."
+    ],
+    [
+     "ce09aa470ab9516b",
+     "Paste the bot token from BotFather."
+    ],
+    [
+     "adac5fe70e0aa346",
+     "WhatsApp."
+    ],
+    [
+     "0a2aad35d07d09bf",
+     "Install the service, then scan the QR code from the platform's number."
+    ],
+    [
+     "a08faeacdd3a5f6e",
+     "Backup."
+    ],
+    [
+     "e984a4bed53954fa",
+     "Link the backup chat and choose the backup password، keep it safe: without it the backup cannot be opened, and the hour."
+    ],
+    [
+     "76d0123304523614",
+     "Example: A daily backup at 3 a.m."
+    ],
+    [
+     "6c2498f5ab29fb3b",
+     "App updates."
+    ],
+    [
+     "b87f843e08327b90",
+     "Generate the publish key and add it to the GitHub secrets as PUBLISH_KEY so new versions reach the apps automatically."
+    ]
+   ]
+  },
+  {
+   "id": "owner.plans",
+   "lines": [
+    [
+     "6f8f7e5523351da3",
+     "Plans."
+    ],
+    [
+     "6cd5587879315639",
+     "Subscription plans: employee and tablet limits, price and currency, trial length and features."
+    ],
+    [
+     "ae794b0f90f87977",
+     "Create a plan."
+    ],
+    [
+     "4964537a5d1188ad",
+     "With a name, limits and price."
+    ],
+    [
+     "966bd2d78a4aaee4",
+     "Example: Basic: 50 employees, one tablet, $30 per month."
+    ],
+    [
+     "a09418eeab675aa5",
+     "Apply it to an institution."
+    ],
+    [
+     "a53daed4c6a8c5e7",
+     "From the institution's profile."
+    ]
+   ]
+  },
+  {
+   "id": "owner.print",
+   "lines": [
+    [
+     "326ef94af332f979",
+     "General print templates."
+    ],
+    [
+     "b05ec81aa0b08cc6",
+     "Templates for all institutions, used as they are or copied and edited, and the default one."
+    ],
+    [
+     "278f7f72c62e0873",
+     "Create a general template."
+    ],
+    [
+     "464f5cd7e973b9bf",
+     "For a document type and a role."
+    ],
+    [
+     "cd18cb1b6949a575",
+     "Make it the default."
+    ],
+    [
+     "31894d2fb0935ec3",
+     "It is used for every institution that has not chosen another."
+    ]
+   ]
+  },
+  {
+   "id": "owner.requests",
+   "lines": [
+    [
+     "8be7414928ba0715",
+     "Activation requests."
+    ],
+    [
+     "e988ba34ccfed51c",
+     "Institutions that asked for a trial period from the public sign-up page."
+    ],
+    [
+     "af282a81c042c056",
+     "Open the request."
+    ],
+    [
+     "1f347019c96fcd47",
+     "The institution's and contact person's details."
+    ],
+    [
+     "43e0afb4beec4ea3",
+     "Create the institution."
+    ],
+    [
+     "3e18ff0f4832fe7c",
+     "With a form pre-filled from the request."
+    ],
+    [
+     "2947209f82f6786a",
+     "Or reject."
+    ],
+    [
+     "128c076c92135641",
+     "With a reason."
+    ]
+   ]
+  },
+  {
+   "id": "owner.settings",
+   "lines": [
+    [
+     "ef8fadc81dcabe72",
+     "Platform settings."
+    ],
+    [
+     "1db2db4a079a3090",
+     "Platform name, default limits, technical support, activation requests, and turning the in-app guide on or off for everyone."
+    ],
+    [
+     "64af3566df0d4b09",
+     "Default limits."
+    ],
+    [
+     "db12356706c3f5e6",
+     "For new institutions: employees, tablets and trial days."
+    ],
+    [
+     "059160ed125a998b",
+     "Technical support."
+    ],
+    [
+     "e58f773bba0d3cd4",
+     "Phone, WhatsApp, email and hours shown to institutions."
+    ],
+    [
+     "33feb270bfe64b89",
+     "Example: Saturday–Thursday 9–5."
+    ],
+    [
+     "8be7414928ba0715",
+     "Activation requests."
+    ],
+    [
+     "245767ba69a7af1f",
+     "Turn the public sign-up page on or off."
+    ],
+    [
+     "53d0f224aa24ab2d",
+     "In-app guide."
+    ],
+    [
+     "4178eec65aeeb758",
+     "Show or hide the How to use button and the help center for all users; you can still review it."
+    ]
+   ]
+  }
+ ]
+}

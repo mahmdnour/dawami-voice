@@ -1,0 +1,3013 @@
+{
+ "lang": "fr",
+ "voice": "gemini-bodi-1",
+ "topics": [
+  {
+   "id": "account.2fa",
+   "lines": [
+    [
+     "30a3b1233bb49267",
+     "Validation en deux étapes."
+    ],
+    [
+     "856c77df3b1f4cfb",
+     "Une protection supplémentaire pour les administrateurs : après le mot de passe, un code changeant d'une application d'authentification sur votre téléphone est demandé."
+    ],
+    [
+     "c72a129eff3a8852",
+     "Installez une application d'authentification."
+    ],
+    [
+     "ea4a0715917fce58",
+     "Comme Google Authenticator ou Microsoft Authenticator."
+    ],
+    [
+     "88130723b5a85a26",
+     "Scannez le code affiché."
+    ],
+    [
+     "58619274ed30632f",
+     "Depuis l'application d'authentification ; elle affiche ensuite un code à 6 chiffres qui change toutes les 30 secondes."
+    ],
+    [
+     "55ac8b5496da496e",
+     "Saisissez le code pour confirmer."
+    ],
+    [
+     "ce2411659d115645",
+     "Désormais, ce code est demandé à chaque connexion."
+    ],
+    [
+     "f98750e62621f645",
+     "Exemple : Vous tapez votre mot de passe puis le code 731905."
+    ]
+   ]
+  },
+  {
+   "id": "account.appearance",
+   "lines": [
+    [
+     "f59d9441762047a1",
+     "Apparence."
+    ],
+    [
+     "54e120b49b349faf",
+     "Choisissez l'aspect de l'interface : thème, mode clair ou sombre, couleur d'accent et taille du texte."
+    ],
+    [
+     "2fcfdc8253dc79c6",
+     "Choisissez le thème."
+    ],
+    [
+     "af9087d130da9639",
+     "Héritage, Phare, Ordre, Mosaïque ou Simple, avec un aperçu instantané."
+    ],
+    [
+     "38d6787b116a7e7d",
+     "Exemple : Simple , aux grands boutons, convient à ceux qui préfèrent la sobriété."
+    ],
+    [
+     "fe3f9c0be9216d46",
+     "Choisissez le mode et la couleur."
+    ],
+    [
+     "ab12e80f3b3c19bd",
+     "Clair, sombre ou automatique، appareil, , et l'une des cinq couleurs d'accent."
+    ],
+    [
+     "5e2dd4b9143082e7",
+     "Enregistrez."
+    ],
+    [
+     "6bf5d556b3e8babb",
+     "Si l'établissement a unifié l'apparence pour tous les employés, les options ne vous sont pas proposées."
+    ]
+   ]
+  },
+  {
+   "id": "account.password",
+   "lines": [
+    [
+     "b2de0d2faadeac5c",
+     "Changer de mot de passe."
+    ],
+    [
+     "2c919902bf1b3574",
+     "Choisissez un mot de passe solide que vous ne partagez avec personne."
+    ],
+    [
+     "8fcbeda500dc02fa",
+     "Le changer déconnecte votre compte des autres appareils."
+    ],
+    [
+     "759a882a6118e41b",
+     "Saisissez le mot de passe actuel."
+    ],
+    [
+     "b362341a70a5da45",
+     "Pour confirmer que vous êtes le titulaire du compte."
+    ],
+    [
+     "f1f4714ce160b0ca",
+     "Saisissez le nouveau deux fois."
+    ],
+    [
+     "5489a374a44487b8",
+     "Au moins 8 caractères pour un employé et 12 pour un administrateur, et différent de l'actuel."
+    ],
+    [
+     "818ed8b87c724220",
+     "Exemple : Une phrase dont vous vous souvenez, comme soleil-hassake-2026 ."
+    ],
+    [
+     "5e2dd4b9143082e7",
+     "Enregistrez."
+    ],
+    [
+     "5855249cbb1dfad3",
+     "Vous restez connecté sur cet appareil et êtes déconnecté des autres."
+    ]
+   ]
+  },
+  {
+   "id": "account.profile",
+   "lines": [
+    [
+     "1caff0adf5c41d14",
+     "Mon compte."
+    ],
+    [
+     "a889b5f6c8756b8d",
+     "Vos informations de base et les liens vers le mot de passe, la validation en deux étapes, l'apparence et les notifications."
+    ],
+    [
+     "5c8982f0ceeb008a",
+     "Vérifiez vos informations."
+    ],
+    [
+     "4110a020d6821197",
+     "Nom, e-mail, téléphone, fonction et service tels qu'enregistrés par l'administration."
+    ],
+    [
+     "3f1ef497ea9ab326",
+     "Modifiez ce qui vous est permis."
+    ],
+    [
+     "6c3481507e6fe8a4",
+     "Comme la langue, et votre photo de profil si l'établissement autorise son envoi."
+    ],
+    [
+     "a9a16708ef258ad3",
+     "Accédez aux autres réglages."
+    ],
+    [
+     "d34316856b906753",
+     "Mot de passe, apparence, notifications, et validation en deux étapes pour les administrateurs."
+    ]
+   ]
+  },
+  {
+   "id": "admin.activity",
+   "lines": [
+    [
+     "c0030a4f724eb4e1",
+     "Journal d'activité."
+    ],
+    [
+     "471b9ca2fd85b0c7",
+     "Une chronologie de chaque approbation, refus, modification et export dans l'établissement, et de qui l'a fait."
+    ],
+    [
+     "301e0fce558ec190",
+     "Filtrez."
+    ],
+    [
+     "199560c14e677d38",
+     "Par administrateur, période et recherche."
+    ],
+    [
+     "e733fd96184ba35d",
+     "Lisez le journal."
+    ],
+    [
+     "aead9c5f26110e60",
+     "L'action, qui l'a faite, quand et sur quoi."
+    ],
+    [
+     "54699057f16086e0",
+     "Exemple : Mohammad Nour a approuvé le congé de Yasser Al-Hamoud à 10:14."
+    ],
+    [
+     "46588ddcbf965525",
+     "Exportez."
+    ],
+    [
+     "18c338a67270a8de",
+     "Vers Excel si nécessaire."
+    ]
+   ]
+  },
+  {
+   "id": "admin.appearance",
+   "lines": [
+    [
+     "3bc80b10bb460a9f",
+     "Apparence de l'établissement."
+    ],
+    [
+     "c48357b7c988249b",
+     "Choisissez le thème et la couleur de l'établissement ; vous pouvez l'imposer à tous les employés."
+    ],
+    [
+     "bbc0a747a81c914b",
+     "Choisissez le thème et la couleur."
+    ],
+    [
+     "f607722ebd3b45dd",
+     "L'aperçu est instantané."
+    ],
+    [
+     "d7bc32c75891639a",
+     "Unifiez l'apparence."
+    ],
+    [
+     "b8e8d82de434c6c9",
+     "Choisir Verrouiller fait que tous les employés la voient sans pouvoir la changer."
+    ]
+   ]
+  },
+  {
+   "id": "admin.attendance",
+   "lines": [
+    [
+     "a48407257c6ff27c",
+     "Registre de présence."
+    ],
+    [
+     "bdd723a4f37c62f1",
+     "La présence de tous les employés pour un jour donné avec des filtres, la modification du statut du jour pour un employé ou un groupe, et l'export."
+    ],
+    [
+     "55afea1d6b4eb280",
+     "Choisissez le jour et les filtres."
+    ],
+    [
+     "43447b050de938ed",
+     "Service, statut, catégorie horaire, ou recherche par nom et matricule."
+    ],
+    [
+     "c9592fc70ffd4299",
+     "Exemple : Service comptabilité, statut En retard , hier."
+    ],
+    [
+     "31ae945c0acda0d5",
+     "Lisez la ligne."
+    ],
+    [
+     "70e7e7f38c528795",
+     "Horaire, entrée, sortie, retard, heures travaillées, et badges comme Manuel ou Vérification ."
+    ],
+    [
+     "f3b11127baef19ec",
+     "Ouvrez la journée de l'employé."
+    ],
+    [
+     "688b040f9484d363",
+     "En touchant le nom, vous voyez tous ses scans et pouvez les modifier."
+    ],
+    [
+     "0f5dc4835785a2a8",
+     "Modifiez le statut des sélectionnés."
+    ],
+    [
+     "f21b2d17d7f86e14",
+     "Sélectionnez plusieurs employés, puis Modifier le statut des sélectionnés : présent, absent, mission ou excusé, avec un motif obligatoire."
+    ],
+    [
+     "5fec48adeb3d8276",
+     "Exemple : Une délégation de 6 employés en mission externe : sélectionnez-les, choisissez Mission et écrivez Atelier de formation à Qamichli ."
+    ],
+    [
+     "46588ddcbf965525",
+     "Exportez."
+    ],
+    [
+     "b46470d570fa4f04",
+     "Vers Excel ou PDF avec le modèle de votre établissement."
+    ]
+   ]
+  },
+  {
+   "id": "admin.balances",
+   "lines": [
+    [
+     "74565bdb7e0cf890",
+     "Soldes de congés."
+    ],
+    [
+     "c10e094d494efc39",
+     "Le solde annuel de chaque employé pour chaque type : acquis, consommé et restant."
+    ],
+    [
+     "0c6215d9dc76333d",
+     "Choisissez l'année."
+    ],
+    [
+     "9982cedc85562f74",
+     "L'année en cours par défaut."
+    ],
+    [
+     "db4ba05276444b5f",
+     "Lisez le tableau."
+    ],
+    [
+     "cd98111a19398067",
+     "Le consommé ne compte que les congés approuvés."
+    ],
+    [
+     "4691aec662bfa122",
+     "Exemple : Annuel : 15 acquis, 4 consommés, 11 restants."
+    ],
+    [
+     "46588ddcbf965525",
+     "Exportez."
+    ],
+    [
+     "483fc86500a2e3bd",
+     "Vers Excel pour vérification."
+    ]
+   ]
+  },
+  {
+   "id": "admin.cards",
+   "lines": [
+    [
+     "4041c3c1af5a2039",
+     "Cartes d'identité."
+    ],
+    [
+     "d457771c613517db",
+     "L'impression des cartes d'identité des employés avec code de vérification, dix cartes par page A4 avec repères de coupe."
+    ],
+    [
+     "8f40099c38cbd874",
+     "Sélectionnez les employés."
+    ],
+    [
+     "0f254430f6c43f56",
+     "Par service ou manuellement، jusqu'à 200, ."
+    ],
+    [
+     "6b51b5326009d213",
+     "Imprimez."
+    ],
+    [
+     "54aeefbc093ceab1",
+     "Sur du papier cartonné, puis découpez les cartes."
+    ]
+   ]
+  },
+  {
+   "id": "admin.categories",
+   "lines": [
+    [
+     "c6147c9037f764de",
+     "Catégories horaires."
+    ],
+    [
+     "6decda5dba8a542e",
+     "Des groupes d'employés aux horaires particuliers : horaire, tolérance de retard, jours travaillés, travail les jours fériés ou rotation."
+    ],
+    [
+     "57cee9f310627baf",
+     "Créez une catégorie."
+    ],
+    [
+     "934ce7ac7b43e2c9",
+     "Avec un nom clair."
+    ],
+    [
+     "3f422c89897f24cd",
+     "Exemple : Habitants des villages avec 20 minutes de tolérance, ou Gardiennage qui travaille les jours fériés."
+    ],
+    [
+     "13acd6c922518272",
+     "Réglez ses règles."
+    ],
+    [
+     "d5072e91fa8923f8",
+     "L'horaire, la tolérance, les jours, et le travail ou non les jours fériés."
+    ],
+    [
+     "ff2af05a7ebfc127",
+     "La rotation."
+    ],
+    [
+     "8f7b9bcb9ad6740e",
+     "Jusqu'à 4 horaires qui alternent tous les N jours à partir d'une date de début."
+    ],
+    [
+     "3a72ea674be895c0",
+     "Exemple : Matin, puis soir, puis nuit, tous les deux jours."
+    ],
+    [
+     "fd0813122ec06a22",
+     "Ajoutez les membres."
+    ],
+    [
+     "2d774b1f5c1c4e5b",
+     "Depuis la liste de sélection."
+    ]
+   ]
+  },
+  {
+   "id": "admin.channels",
+   "lines": [
+    [
+     "50aa6fbc32ccc980",
+     "Telegram et WhatsApp pour l'établissement."
+    ],
+    [
+     "1dbda4746d004d6e",
+     "Liez le groupe Telegram de l'établissement pour recevoir les nouvelles demandes et le résumé quotidien, et choisissez les événements."
+    ],
+    [
+     "623f16a4c921e186",
+     "Liez le groupe."
+    ],
+    [
+     "9dcf95d546207349",
+     "Touchez le bouton : Telegram s'ouvre pour ajouter le bot de la plateforme au groupe de la direction."
+    ],
+    [
+     "0bb93fb55a3f3479",
+     "Choisissez les événements."
+    ],
+    [
+     "cff8cac5a9834365",
+     "Congés, corrections, appareils, visages, abonnement."
+    ],
+    [
+     "3012dbde8c46b8fb",
+     "Heure du résumé quotidien."
+    ],
+    [
+     "c81841ca2b4ecd2a",
+     "Un message avec les chiffres de présence les jours travaillés."
+    ],
+    [
+     "c4ec83309e294e35",
+     "Exemple : À 09:30."
+    ]
+   ]
+  },
+  {
+   "id": "admin.corrections",
+   "lines": [
+    [
+     "e54c1d74ea76de69",
+     "Demandes de correction de pointage."
+    ],
+    [
+     "5c01665a9fad9bcf",
+     "Les demandes des employés pour ajouter une entrée ou une sortie oubliée."
+    ],
+    [
+     "0051c980e3e6a1bb",
+     "L'approbation ajoute l'heure et recalcule la journée."
+    ],
+    [
+     "c2da2cea7359a8a5",
+     "Ouvrez la demande."
+    ],
+    [
+     "4d6d873b596fd448",
+     "Vous voyez le jour, l'heure demandée et le motif."
+    ],
+    [
+     "a2675dd045ec0ccf",
+     "Exemple : Lina Al-Hassan : jeudi 11 décembre, entrée 08:05, J'ai oublié de scanner à cause de la foule ."
+    ],
+    [
+     "a6a64e6b2c208c0e",
+     "Approuvez ou refusez."
+    ],
+    [
+     "5ebbee3974540308",
+     "Avec une note visible par l'employé."
+    ]
+   ]
+  },
+  {
+   "id": "admin.dashboard",
+   "lines": [
+    [
+     "2980381df1eb60e9",
+     "Tableau de bord."
+    ],
+    [
+     "ae59c0f7f48cd6cc",
+     "Une image en direct de la journée : taux de présence, retardataires, absents, demandes qui attendent votre décision et état des tablettes."
+    ],
+    [
+     "85c384a581405b8d",
+     "Les chiffres du jour."
+    ],
+    [
+     "3cb020b5f1ee3849",
+     "Présents, en retard, absents et pas encore pointés."
+    ],
+    [
+     "9d5b4d63528b5588",
+     "Touchez un nombre pour voir les noms."
+    ],
+    [
+     "15a90f088e0f373a",
+     "Exemple : 40 présents sur 52, et 5 en retard."
+    ],
+    [
+     "1af7dff9ed001c95",
+     "En attente de votre décision."
+    ],
+    [
+     "6dc6180d48458c03",
+     "Examens de visage, congés, corrections de pointage, appareils et preuves de tâches."
+    ],
+    [
+     "47e85a7b078feb8d",
+     "Commencez votre journée ici."
+    ],
+    [
+     "a70d4a939083c24a",
+     "Les tablettes."
+    ],
+    [
+     "e5880e9de325cefc",
+     "Combien de tablettes fonctionnent en ce moment ; vous ouvrez d'ici la page d'une tablette arrêtée."
+    ],
+    [
+     "080492f7fcf6ea1e",
+     "Derniers scans."
+    ],
+    [
+     "af06d70c9128a45b",
+     "Qui vient de pointer, à quelle heure et avec quel statut."
+    ]
+   ]
+  },
+  {
+   "id": "admin.day",
+   "lines": [
+    [
+     "2fc7d8323d3b426e",
+     "Journée d'un employé."
+    ],
+    [
+     "f5ae2e8345338208",
+     "Le détail d'une journée pour un employé : son horaire, tous les scans avec photo et badges, et la modification manuelle."
+    ],
+    [
+     "312eb264a7c1cadf",
+     "Examinez les scans."
+    ],
+    [
+     "56eff2bacd42bdd3",
+     "Chaque scan a son heure, sa source، tablette ou téléphone, , la photo du visage et les badges de correspondance et de position."
+    ],
+    [
+     "96977a6f792a256e",
+     "Ajoutez un événement manuel."
+    ],
+    [
+     "42b494aac45abea6",
+     "Une entrée ou une sortie à une heure précise avec un motif, en cas de panne ou d'erreur."
+    ],
+    [
+     "c4f2fdb67ffb1fb8",
+     "Exemple : Sortie 15:00, motif La tablette était en panne au moment de la sortie ."
+    ],
+    [
+     "e9859f7240986d98",
+     "Modifiez le statut du jour."
+    ],
+    [
+     "21037d03bf9facf9",
+     "Présent, absent, mission ou excusé : la journée est alors comptée selon ce statut au lieu des scans."
+    ],
+    [
+     "b68c56ea310efdbf",
+     "Automatique annule la modification."
+    ]
+   ]
+  },
+  {
+   "id": "admin.desks",
+   "lines": [
+    [
+     "37fda7d0c40e9c36",
+     "Services."
+    ],
+    [
+     "81e1ae9b530ef89e",
+     "Les services reçoivent les demandes، finances, entrepôt, ressources humaines, bureau d'ordre., , et leurs membres viennent automatiquement de leurs fonctions ou départements."
+    ],
+    [
+     "2be3012aad1ab327",
+     "Examinez les services par défaut."
+    ],
+    [
+     "3ab2820bae77b651",
+     "Huit services prêts à l'emploi que vous pouvez modifier ou supprimer."
+    ],
+    [
+     "4797cbd06520228f",
+     "Définissez l'origine des membres."
+    ],
+    [
+     "03dfcf6d991f4666",
+     "L'espace de travail de la fonction ou le département, avec ajouts ou exclusions manuels."
+    ],
+    [
+     "7d01e1aa6162e828",
+     "Exemple : Finances : toute personne dont la fonction est dans l'espace Finances + Sara ajoutée manuellement."
+    ],
+    [
+     "1bef2c10a4eefe9e",
+     "Code du registre."
+    ],
+    [
+     "fb73022ce2546aba",
+     "Le préfixe des numéros d'enregistrement, comme FIN."
+    ]
+   ]
+  },
+  {
+   "id": "admin.devices",
+   "lines": [
+    [
+     "1bc70d6fe367e60f",
+     "Appareils des employés."
+    ],
+    [
+     "4645300f460ee900",
+     "Les demandes de connexion depuis un ordinateur et de transfert vers un nouveau téléphone, les appareils liés et l'historique des transferts."
+    ],
+    [
+     "c87054d0dd3f5b6e",
+     "Les demandes."
+    ],
+    [
+     "09005d7e5c0d81bf",
+     "Nouveaux ordinateurs et transferts de téléphone."
+    ],
+    [
+     "a6a64e6b2c208c0e",
+     "Approuvez ou refusez."
+    ],
+    [
+     "d3d704cfb4745818",
+     "Exemple : Tareq demande le transfert de son compte vers un nouveau téléphone : Mon téléphone est en panne ."
+    ],
+    [
+     "da10a2eed71516b0",
+     "Appareils liés."
+    ],
+    [
+     "c30411f5a4f638f2",
+     "Déliez immédiatement un appareil perdu."
+    ]
+   ]
+  },
+  {
+   "id": "admin.employee",
+   "lines": [
+    [
+     "41f6772facb0dd24",
+     "Fiche de l'employé."
+    ],
+    [
+     "db9afacdeb61647b",
+     "Les informations de l'employé, son statut, ses appareils, sa photo de référence, et ses soldes de congés et de présence."
+    ],
+    [
+     "1506f5614e80aa63",
+     "Modifiez les informations."
+    ],
+    [
+     "db2c0aa97ad1841b",
+     "Service, fonction, horaire, catégorie, téléphone."
+    ],
+    [
+     "ab2a592a6b518954",
+     "Visage de référence."
+    ],
+    [
+     "de27b576d0d7f9e1",
+     "Demandez l'enregistrement de son visage sur une tablette précise, ou، responsable de l'établissement uniquement, dispensez-le pour un cas particulier avec un motif écrit."
+    ],
+    [
+     "f0ce3f145dd9c2a2",
+     "Appareils."
+    ],
+    [
+     "2d1aa4fba64f805c",
+     "Déliez son téléphone, ou autorisez-le à se connecter depuis un ordinateur."
+    ],
+    [
+     "9404032009dda210",
+     "Statut."
+    ],
+    [
+     "38c906212bb2484e",
+     "Actif, suspendu ou fin de service."
+    ],
+    [
+     "c1da3fc43a0bf04e",
+     "Exemple : La fin de service supprime ses photos de visage et délie son téléphone."
+    ],
+    [
+     "892c917032617473",
+     "Réinitialiser le mot de passe."
+    ],
+    [
+     "6be6bf4f9d69c382",
+     "Le nouveau mot de passe temporaire s'affiche une fois pour que vous le lui remettiez."
+    ]
+   ]
+  },
+  {
+   "id": "admin.employees",
+   "lines": [
+    [
+     "78ebcbed4fe6aa1c",
+     "Employés."
+    ],
+    [
+     "69fc3cd09922d715",
+     "La liste de tous les employés avec recherche et filtres, l'ajout d'un employé ou l'import d'une liste complète."
+    ],
+    [
+     "c8cdd62461e8d2fe",
+     "Recherchez et filtrez."
+    ],
+    [
+     "ac303abe0b88bc9b",
+     "Par nom ou matricule, service, statut et catégorie."
+    ],
+    [
+     "a89e225035ccff98",
+     "Ajoutez un employé."
+    ],
+    [
+     "cf4d3fcf944cdbe4",
+     "Nom, matricule, service, fonction, horaire et nom d'utilisateur."
+    ],
+    [
+     "25e5b88b82b50f83",
+     "Le mot de passe temporaire ne s'affiche qu'une fois."
+    ],
+    [
+     "67258351f36bf20e",
+     "Exemple : Rami Al-Ali, EMP-118, bureau du directeur adjoint."
+    ],
+    [
+     "db344e3af3995f57",
+     "Importez une liste."
+    ],
+    [
+     "506472a2b5b03d2f",
+     "Depuis un fichier Excel au lieu de les saisir un par un."
+    ]
+   ]
+  },
+  {
+   "id": "admin.flows",
+   "lines": [
+    [
+     "14992cf1b490494d",
+     "Types de demandes et circuits."
+    ],
+    [
+     "db7beb4ffd6264fd",
+     "Vous concevez le formulaire de chaque type de demande، ses champs, et son circuit، qui contrôle, qui approuve, qui exécute, ."
+    ],
+    [
+     "5578b990dab76964",
+     "Choisissez un type ou créez-en un."
+    ],
+    [
+     "3c4e0abe2e864b24",
+     "Six types prêts : fournitures, maintenance, achat, avance sur salaire, rapport d'activité, document."
+    ],
+    [
+     "5d8ab0f29d08c245",
+     "Les champs."
+    ],
+    [
+     "df5ead315e4f03ac",
+     "Texte, nombre, montant, date, liste, oui / non, ou tableau d'articles avec total."
+    ],
+    [
+     "e1a37c8298f2cebf",
+     "Exemple : Demande d'achat : un tableau، article, quantité, prix, avec total automatique."
+    ],
+    [
+     "3b58f37948871612",
+     "Le circuit."
+    ],
+    [
+     "88d79c62304a787b",
+     "Jusqu'à 8 étapes : un service, le superviseur du demandeur, son responsable, le responsable de l'établissement, les ressources humaines, le titulaire d'une fonction ou une personne."
+    ],
+    [
+     "69536760011c281b",
+     "Chaque étape est Contrôler et transmettre ou Approbation ."
+    ],
+    [
+     "97d06396d139e04c",
+     "Exemple : Entrepôt، contrôle, ، ثم responsable de l'établissement، approbation, ، ثم finances، exécution, ."
+    ],
+    [
+     "db27ec4f53b24cd9",
+     "Enregistrement, exécution et qui peut lancer."
+    ],
+    [
+     "611a7c438b523897",
+     "Le service d'enregistrement et le service d'exécution, qui peut créer ce type, et la confidentialité."
+    ]
+   ]
+  },
+  {
+   "id": "admin.import",
+   "lines": [
+    [
+     "9ae6599f3890f684",
+     "Importer des employés."
+    ],
+    [
+     "e80e383daf87046f",
+     "Envoyez un fichier Excel ou CSV d'employés, vérifiez l'aperçu et les erreurs de chaque ligne, puis terminez l'import."
+    ],
+    [
+     "9f431727f18e94db",
+     "Téléchargez le modèle."
+    ],
+    [
+     "7af0d699ad37c5b5",
+     "Il contient les colonnes requises, dans n'importe quel ordre."
+    ],
+    [
+     "e5f89db9b1ecc335",
+     "Remplissez le fichier."
+    ],
+    [
+     "717b8c7aa07e21c6",
+     "Une ligne par employé."
+    ],
+    [
+     "187781adf23613af",
+     "Exemple : Nom : Maha Al-Ibrahim, matricule : EMP-120, service : Bureau d'ordre."
+    ],
+    [
+     "5eecca4e44a74b9e",
+     "Envoyez et vérifiez l'aperçu."
+    ],
+    [
+     "a27b130528a76a11",
+     "Les lignes erronées s'affichent avec leur motif pour que vous les corrigiez."
+    ],
+    [
+     "279f00156d85ee38",
+     "Terminez."
+    ],
+    [
+     "ca1497208955a0a1",
+     "Les mots de passe temporaires ne s'affichent qu'une fois : imprimez-les ou exportez-les aussitôt."
+    ]
+   ]
+  },
+  {
+   "id": "admin.leaves",
+   "lines": [
+    [
+     "740bdae3a6c6fdb9",
+     "Congés et autorisations."
+    ],
+    [
+     "cd615bed38bbfc11",
+     "Toutes les demandes de congé avec leur statut, l'approbation ou le refus, et l'enregistrement direct d'un congé pour un employé."
+    ],
+    [
+     "72f6fd9cbd9473c8",
+     "En attente de décision."
+    ],
+    [
+     "864462c59893f338",
+     "Commencez par les demandes en attente."
+    ],
+    [
+     "a6a64e6b2c208c0e",
+     "Approuvez ou refusez."
+    ],
+    [
+     "fdfd298c0f31019f",
+     "L'approbation met à jour le solde de l'employé, recalcule ses journées et lui envoie une notification."
+    ],
+    [
+     "745fe3193c5c51f4",
+     "Exemple : Yasser Al-Hamoud : congé maladie du 25 au 27 décembre، un jour travaillé, ."
+    ],
+    [
+     "53acfc84a04e3f6d",
+     "Enregistrez un congé pour un employé."
+    ],
+    [
+     "f1643f0310ba247e",
+     "Depuis Enregistrer un congé s'il l'a déposé sur papier."
+    ]
+   ]
+  },
+  {
+   "id": "admin.lists",
+   "lines": [
+    [
+     "f8573d58ed849535",
+     "Listes، services, fonctions et autres, ."
+    ],
+    [
+     "4ff31c8bbdad24ca",
+     "Les listes dans lesquelles on choisit les données : services, fonctions, grades et autres."
+    ],
+    [
+     "ab7959958b8cecf0",
+     "Choisissez la liste."
+    ],
+    [
+     "faac937f49a32e1b",
+     "Comme les services."
+    ],
+    [
+     "aea2080cd582d6c1",
+     "Ajoutez, modifiez ou réordonnez."
+    ],
+    [
+     "7abbd1cc8537ab28",
+     "Et désignez les superviseurs des services."
+    ],
+    [
+     "430e19d1dc057af4",
+     "Exemple : Le service Comptabilité avec Ahmad Al-Khalaf comme superviseur."
+    ]
+   ]
+  },
+  {
+   "id": "admin.print",
+   "lines": [
+    [
+     "121d5e741cff009b",
+     "Modèles d'impression."
+    ],
+    [
+     "082143f233b2aefc",
+     "L'aspect des documents imprimés : en-tête, logo, couleurs, polices et signatures, pour chaque type de document."
+    ],
+    [
+     "4d4e73159bd9ee54",
+     "Choisissez un modèle."
+    ],
+    [
+     "71a404b3997ea51f",
+     "Le modèle général de la plateforme, ou créez une copie propre à votre établissement."
+    ],
+    [
+     "49f98aabdd2dfed5",
+     "Modifiez et prévisualisez."
+    ],
+    [
+     "b0bab11d52d0d0d8",
+     "L'aperçu est en direct à côté de l'éditeur."
+    ],
+    [
+     "30209d0b414991da",
+     "Exemple : Ajoutez République arabe syrienne – Ministère de . dans l'en-tête."
+    ],
+    [
+     "ed9fcd8f9a12dd56",
+     "Définissez l'usage."
+    ],
+    [
+     "1b16261b1a3dbaba",
+     "Pour quels documents، rapports, relevés, lettres, annonces, cartes, et pour quel rôle."
+    ]
+   ]
+  },
+  {
+   "id": "admin.reports",
+   "lines": [
+    [
+     "0e13f1cd532f163d",
+     "Rapports de conformité et d'heures."
+    ],
+    [
+     "1c01b593e5c3abd7",
+     "Taux de conformité et de discipline par service et par employé, les plus en retard, l'évolution quotidienne et le rapport d'heures."
+    ],
+    [
+     "cccae48e4620d070",
+     "Choisissez la période."
+    ],
+    [
+     "c6b0d08e5e70fcf0",
+     "D'une date à une autre, et un service si vous le souhaitez."
+    ],
+    [
+     "58d595d76decddef",
+     "Lisez par service."
+    ],
+    [
+     "c1a3c6d86e1c5636",
+     "Le taux de conformité de chaque service et le retard moyen."
+    ],
+    [
+     "1dc8e66091f5cca4",
+     "Exemple : Comptabilité 96 %, bureau d'ordre 88 %."
+    ],
+    [
+     "9f421b97409bb478",
+     "Les plus en retard."
+    ],
+    [
+     "96fc5a3df51eab41",
+     "Pour savoir qui nécessite un suivi."
+    ],
+    [
+     "75d3919d348ddec6",
+     "Rapport d'heures."
+    ],
+    [
+     "16aa7efd01528d6c",
+     "Réel, requis, écart, retard, heures supplémentaires et autorisations pour chaque employé."
+    ],
+    [
+     "46588ddcbf965525",
+     "Exportez."
+    ],
+    [
+     "1a406df64050a1aa",
+     "Excel à plusieurs feuilles, ou PDF."
+    ]
+   ]
+  },
+  {
+   "id": "admin.review",
+   "lines": [
+    [
+     "97c37c0e2ad2bade",
+     "File d'examen des visages."
+    ],
+    [
+     "c0e8241af908d948",
+     "Les scans douteux : visage non conforme, pas de visage, échec du contrôle de vivacité ou position éloignée."
+    ],
+    [
+     "9dccc6a3b1469822",
+     "Vous comparez et décidez."
+    ],
+    [
+     "327c0c9841f3c833",
+     "Comparez les deux photos."
+    ],
+    [
+     "4bcc62817e19ada6",
+     "La photo prise au moment du scan à côté de la photo de référence."
+    ],
+    [
+     "da33013c07d3ae47",
+     "Lisez les badges."
+    ],
+    [
+     "79374f2437c53943",
+     "Comme Non conforme , Le visage n'a pas bougé ou Position hors zone avec la distance."
+    ],
+    [
+     "2a27bf78233bf62b",
+     "Exemple : Non conforme • correspondance faible 0,62."
+    ],
+    [
+     "b6b614010631adfc",
+     "Décidez."
+    ],
+    [
+     "b72a998e4261f796",
+     "Confirmer accepte le scan, et Refuser l'annule s'il s'agissait de quelqu'un d'autre."
+    ],
+    [
+     "d204516059a4f58c",
+     "Tout confirmer."
+    ],
+    [
+     "7389e3451a5e8efd",
+     "Si vous avez examiné toute la file et que tout est correct."
+    ]
+   ]
+  },
+  {
+   "id": "admin.roster",
+   "lines": [
+    [
+     "0f131614c0ce67e7",
+     "Planning des horaires."
+    ],
+    [
+     "e3a73e0a982a90c6",
+     "Une grille hebdomadaire par employé et par jour : automatique, repos ou horaire précis, pour ceux dont les horaires changent."
+    ],
+    [
+     "82dbbc9a8da99e01",
+     "Choisissez la semaine et le service."
+    ],
+    [
+     "52e3f829b6237707",
+     "La grille s'affiche : les employés en lignes et les jours en colonnes."
+    ],
+    [
+     "c5169bca717d3ba0",
+     "Modifiez une case."
+    ],
+    [
+     "850492c597db1cee",
+     "⟲ Automatique reprend son horaire habituel, ou choisissez un horaire ou un repos."
+    ],
+    [
+     "270b87f9f322d0f4",
+     "Exemple : Samer : vendredi Horaire du soir et samedi Repos ."
+    ],
+    [
+     "dfb294c52ad008a0",
+     "Remplissage groupé."
+    ],
+    [
+     "1b5538118a0328ef",
+     "Choisissez des employés, une période، jusqu'à 92 jours, , des jours de la semaine et un horaire : tout est rempli d'un coup."
+    ]
+   ]
+  },
+  {
+   "id": "admin.settings",
+   "lines": [
+    [
+     "02d0a75bf9097a00",
+     "Paramètres de présence."
+    ],
+    [
+     "6aa5eb96afa618d7",
+     "Toutes les règles de présence de votre établissement : jours et tolérance, vérification du visage et de la position, heures supplémentaires, jours fériés, congés, horaires et appareils."
+    ],
+    [
+     "0646d9340740cd5d",
+     "Jours travaillés et tolérance."
+    ],
+    [
+     "3f9da1c0f718be65",
+     "Définissez les jours travaillés, la tolérance de retard, la fréquence de renouvellement du code de la tablette et la langue de l'établissement."
+    ],
+    [
+     "5cf948b365b8d7a8",
+     "Exemple : Dimanche–jeudi, 10 minutes de tolérance, renouvellement toutes les 15 secondes."
+    ],
+    [
+     "114792f5eb609fb3",
+     "Vérification du visage et vivacité."
+    ],
+    [
+     "5ecac75f1acfba0f",
+     "Le niveau de vérification intelligente, le contrôle de vivacité facultatif، désactivé par défaut, et la liste des personnes dispensées."
+    ],
+    [
+     "775743b786af4f9f",
+     "Position."
+    ],
+    [
+     "725a215e873d6844",
+     "L'emplacement de l'établissement et le rayon autorisé pour scanner depuis un téléphone."
+    ],
+    [
+     "6fb099e8ffedfb0f",
+     "Le bouton Ma position actuelle remplit les coordonnées."
+    ],
+    [
+     "4030c5903a67d5d9",
+     "Exemple : Rayon de 300 mètres."
+    ],
+    [
+     "71408b539abd3b1a",
+     "Heures supplémentaires."
+    ],
+    [
+     "88c7817aa1ff4ad0",
+     "Leur activation et la durée minimale comptée, l'arrivée anticipée et le travail les jours de repos."
+    ],
+    [
+     "26264f9f098ea5ca",
+     "Jours fériés, congés et horaires."
+    ],
+    [
+     "8a4c1fc52a9a1903",
+     "Ajoutez les jours fériés officiels, et réglez les types de congés et leurs soldes, ainsi que les horaires et leurs heures selon le jour."
+    ],
+    [
+     "17a17e526caa6fdc",
+     "Appareils et logo."
+    ],
+    [
+     "08e269aefd659b54",
+     "La liaison du compte de l'employé à son téléphone, qui peut se connecter depuis un ordinateur, et le logo des documents."
+    ]
+   ]
+  },
+  {
+   "id": "admin.staff",
+   "lines": [
+    [
+     "d2b9b406b0fb449f",
+     "Administrateurs."
+    ],
+    [
+     "97f023467ba27f9b",
+     "Les comptes de gestion : responsable de l'établissement, ressources humaines, chargé de présence et des tablettes, et leurs rôles."
+    ],
+    [
+     "9e029cb2a144a5ee",
+     "Ajoutez un administrateur."
+    ],
+    [
+     "d09a3b83a0429ec6",
+     "Avec nom, e-mail et rôle."
+    ],
+    [
+     "e9719dcadc618d41",
+     "Exemple : Responsable RH, hr@., rôle Ressources humaines ."
+    ],
+    [
+     "ebb7d3adf2d5b88c",
+     "Désactivez ou réinitialisez le mot de passe."
+    ],
+    [
+     "b728a245878a51fa",
+     "Si nécessaire."
+    ]
+   ]
+  },
+  {
+   "id": "admin.statements",
+   "lines": [
+    [
+     "2c2852870a34c3ac",
+     "Relevés mensuels."
+    ],
+    [
+     "f8215954ac76652f",
+     "Un relevé mensuel officiel par employé ou par service : présences, absences, retards, congés et heures supplémentaires."
+    ],
+    [
+     "3f18666af7beaa58",
+     "Choisissez le mois et le service."
+    ],
+    [
+     "ff6c5c481d1b086e",
+     "La liste des employés s'affiche."
+    ],
+    [
+     "5f4662c0d7741e21",
+     "Ouvrez le relevé d'un employé."
+    ],
+    [
+     "8fd0f747c99c30cc",
+     "Avec le détail jour par jour."
+    ],
+    [
+     "6b51b5326009d213",
+     "Imprimez."
+    ],
+    [
+     "3cc04fad661729e3",
+     "Un seul relevé ou tout le service, avec le modèle d'impression."
+    ]
+   ]
+  },
+  {
+   "id": "admin.subscription",
+   "lines": [
+    [
+     "1a7a9b0f27856ff3",
+     "Abonnement."
+    ],
+    [
+     "ab8381fd5d50a28d",
+     "Le statut de l'abonnement de l'établissement, sa date de fin et les jours restants, les limites, et les paiements avec leurs reçus."
+    ],
+    [
+     "74627386a02c276c",
+     "Vérifiez le statut."
+    ],
+    [
+     "ebd2649dcc6f23a2",
+     "Actif, essai, expiré ou gelé."
+    ],
+    [
+     "6cbf84918859a329",
+     "Exemple : Se termine le 21 février 2027, 70 jours restants."
+    ],
+    [
+     "e8bdc30f71db0961",
+     "Les paiements."
+    ],
+    [
+     "135f56c300f2074e",
+     "Chaque paiement avec son reçu imprimable."
+    ],
+    [
+     "8195dcc2611fe380",
+     "Le renouvellement."
+    ],
+    [
+     "367a43592b578261",
+     "Contactez le support technique aux numéros affichés."
+    ]
+   ]
+  },
+  {
+   "id": "admin.tablets",
+   "lines": [
+    [
+     "1a2d556739d39992",
+     "Tablettes، appareils de pointage, ."
+    ],
+    [
+     "0b8cc9ed86db0ed1",
+     "Ajoutez une tablette par entrée, appairez-la avec un code, réglez son planning de fonctionnement, suivez son état et pilotez-la à distance."
+    ],
+    [
+     "564e797bfb9135dd",
+     "Ajoutez une tablette."
+    ],
+    [
+     "859392aace03b132",
+     "Avec son nom et son emplacement."
+    ],
+    [
+     "2f667898fafd3c85",
+     "Exemple : Tablette de l'entrée principale dans le hall."
+    ],
+    [
+     "bf4aa3dd3fe017cc",
+     "Générez le code d'appairage."
+    ],
+    [
+     "7b2d279dbaab13a2",
+     "Un code de 8 caractères valable 15 minutes, affiché une seule fois."
+    ],
+    [
+     "f0e91dcde7a39126",
+     "Saisissez-le dans l'application de la tablette ou sur la page / kiosk."
+    ],
+    [
+     "2b125113beb16d0d",
+     "Planning de fonctionnement."
+    ],
+    [
+     "3fd7a1b0671cbb4b",
+     "Heures et jours d'allumage et d'extinction ; en dehors, la tablette se met en veille."
+    ],
+    [
+     "548f14623e78fcad",
+     "Exemple : De 06:00 à 18:00, du dimanche au jeudi."
+    ],
+    [
+     "cd971860a447668f",
+     "État de l'appareil."
+    ],
+    [
+     "e94f749db0664623",
+     "Dernière connexion, batterie, réseau, caméra et vérification intelligente."
+    ],
+    [
+     "1869817651477f02",
+     "Contrôle à distance."
+    ],
+    [
+     "c2bc238ad4e00fdf",
+     "Recharger les paramètres, allumer ou éteindre l'écran, mettre à jour l'application ou demander un rapport d'état."
+    ]
+   ]
+  },
+  {
+   "id": "admin.tasks",
+   "lines": [
+    [
+     "2482af5f2b258e68",
+     "Tâches."
+    ],
+    [
+     "6f4349540369ebcd",
+     "Confiez à un ou plusieurs employés une tâche avec une échéance et un type de preuve, et vérifiez le travail."
+    ],
+    [
+     "df276c6457e66a86",
+     "Créez une tâche."
+    ],
+    [
+     "f0a0ed82e6769eda",
+     "Titre, description, échéance, personnes assignées et type de preuve، texte, photo, fichier, ."
+    ],
+    [
+     "873ed02a17f5f8d1",
+     "Exemple : Inventaire du deuxième entrepôt pour trois employés, avant jeudi 14:00, preuve par photo."
+    ],
+    [
+     "524cb3732067ce8f",
+     "Suivez."
+    ],
+    [
+     "6e3fde3a6c279a79",
+     "Qui a commencé, qui a remis et qui est en retard."
+    ],
+    [
+     "93d82b96c5f3ddce",
+     "Vérifiez le travail."
+    ],
+    [
+     "8f7d290316b99bf2",
+     "Acceptez-le ou renvoyez-le avec une note obligatoire."
+    ]
+   ]
+  },
+  {
+   "id": "admin.titles",
+   "lines": [
+    [
+     "c6e3fbd0a0b5a9e3",
+     "Fonctions et permissions."
+    ],
+    [
+     "ebeb5d10b8644dfb",
+     "Chaque fonction possède des permissions supplémentaires qui donnent à ses titulaires des outils précis sans compte administrateur."
+    ],
+    [
+     "035cbb10577fc600",
+     "Ouvrez la fonction."
+    ],
+    [
+     "80d7accc6c27fc41",
+     "Comme Chargé de présence ou Magasinier ."
+    ],
+    [
+     "fd0e254279deb0f9",
+     "Choisissez les permissions."
+    ],
+    [
+     "d8cd756863985c6b",
+     "Registre de présence, examen des visages, congés, rapports, relevés, tâches, annonces, cartes, enregistrement des visages, connexion depuis un ordinateur."
+    ],
+    [
+     "ed1acb1b907d90cc",
+     "Exemple : Chargé de présence : registre de présence + examen des visages + corrections de pointage."
+    ],
+    [
+     "5e2dd4b9143082e7",
+     "Enregistrez."
+    ],
+    [
+     "b2d0f4ac05af2e23",
+     "La section de gestion apparaît pour les titulaires de la fonction dans l'application employé et sur le web."
+    ]
+   ]
+  },
+  {
+   "id": "common.announce_new",
+   "lines": [
+    [
+     "49d26b1deaee547a",
+     "Publier une annonce."
+    ],
+    [
+     "522ae57adc3efc88",
+     "Vous rédigez l'annonce, choisissez son type et ses destinataires ; elle arrive dans l'application et sur les canaux liés, et vous suivez le taux de lecture."
+    ],
+    [
+     "a984f7686c898812",
+     "Choisissez le type."
+    ],
+    [
+     "1e267ea17a7167c3",
+     "Générale, réunion, jour férié officiel ou urgente."
+    ],
+    [
+     "2a29491944b63749",
+     "Exemple : Jour férié : Jour férié demain pour la fête de l'Indépendance avec sa date, et la présence de ce jour est recalculée."
+    ],
+    [
+     "584098a03c9acca7",
+     "Écrivez le titre et le texte."
+    ],
+    [
+     "170a0c63281d0962",
+     "Un texte court et clair, lisible sur téléphone."
+    ],
+    [
+     "5c4a6d656aa24a0d",
+     "Choisissez les destinataires."
+    ],
+    [
+     "9b58ca3770d9c8f2",
+     "Tous les employés, certains services ou certaines personnes."
+    ],
+    [
+     "b7f9a9ba88fd5e0c",
+     "Demandez un accusé de lecture si besoin, puis publiez."
+    ],
+    [
+     "e01b85c07038f069",
+     "La part des lecteurs s'affiche, et vous pouvez imprimer l'annonce avec un numéro de référence officiel."
+    ]
+   ]
+  },
+  {
+   "id": "common.announcements",
+   "lines": [
+    [
+     "72fee059c9b03e3e",
+     "Annonces."
+    ],
+    [
+     "c6feaac69b394519",
+     "Tout ce que publie l'administration : annonces, réunions, jours fériés et alertes urgentes, avec accusé de lecture."
+    ],
+    [
+     "688515362ec31ca4",
+     "Ouvrez l'annonce."
+    ],
+    [
+     "0c83b34cc2175bb3",
+     "Les nouvelles apparaissent en premier, les urgentes dans une couleur distincte."
+    ],
+    [
+     "14444aa87c924287",
+     "Lisez les détails."
+    ],
+    [
+     "f0b413fbc2acee2c",
+     "Une réunion indique la date, l'heure et le lieu ; un jour férié est ajouté automatiquement au calendrier."
+    ],
+    [
+     "9df0f84142062afb",
+     "Exemple : Réunion des chefs de service lundi à 10:00 dans la salle de la direction."
+    ],
+    [
+     "43a55a0137efbd9d",
+     "Touchez J'ai pris connaissance de l'annonce ."
+    ],
+    [
+     "d931c499a74676b3",
+     "Si l'annonce demande un accusé de lecture, votre nom et l'heure de lecture sont enregistrés."
+    ]
+   ]
+  },
+  {
+   "id": "common.channels",
+   "lines": [
+    [
+     "b886ceffab2497b8",
+     "Réglages des notifications، Telegram et WhatsApp, ."
+    ],
+    [
+     "a835d32d641288f6",
+     "Liez votre compte à Telegram ou WhatsApp et choisissez les types de notifications que vous y recevez."
+    ],
+    [
+     "db1915d1e065e775",
+     "Liez Telegram."
+    ],
+    [
+     "6cab6c077743084e",
+     "Touchez le bouton de liaison pour ouvrir le bot de la plateforme, puis touchez Démarrer dans Telegram : votre compte est lié automatiquement."
+    ],
+    [
+     "c07cd2b92b5c6391",
+     "Ou liez WhatsApp."
+    ],
+    [
+     "e8344cef7be29ade",
+     "Saisissez votre numéro, puis le code de confirmation reçu."
+    ],
+    [
+     "4003bbfb66d0c2c4",
+     "Exemple : Le numéro 0944123456, puis un code à 6 chiffres."
+    ],
+    [
+     "7b4c2043a3420d5d",
+     "Choisissez les types."
+    ],
+    [
+     "4cf15023ff8b2b18",
+     "Présence, congés, tâches, appareils, visage et système."
+    ]
+   ]
+  },
+  {
+   "id": "common.desk",
+   "lines": [
+    [
+     "0d455db0da013584",
+     "Boîte et registre du service."
+    ],
+    [
+     "344ffa8aa0ef3b92",
+     "Un service، comme les finances ou le bureau d'ordre, reçoit les demandes, n'importe lequel de ses membres peut agir, et les demandes approuvées sont enregistrées avec des numéros annuels."
+    ],
+    [
+     "5bd529de96fb64e7",
+     "En attente du service."
+    ],
+    [
+     "50d529401b0c2e01",
+     "Les demandes arrivées au service qui attendent le contrôle ou l'approbation d'un membre."
+    ],
+    [
+     "8df88fee3edd30a1",
+     "En attente d'exécution."
+    ],
+    [
+     "36b4491f1d5f791e",
+     "Les demandes approuvées par l'administration qui attendent leur exécution par le service."
+    ],
+    [
+     "ed39802d1b69bbbb",
+     "Exemple : L'entrepôt remet les fournitures puis touche Exécutée , et le demandeur est notifié."
+    ],
+    [
+     "fce087719312ee13",
+     "Registre."
+    ],
+    [
+     "613321ece2ff6d43",
+     "Toutes les demandes enregistrées avec un numéro comme FIN-2026 / 0042, avec recherche, export Excel et impression."
+    ]
+   ]
+  },
+  {
+   "id": "common.mail",
+   "lines": [
+    [
+     "6752c1c9bbba7774",
+     "Correspondance et demandes."
+    ],
+    [
+     "bfe7ec2b82350ea0",
+     "Rapports, demandes et notes entre employés et services ; chaque demande a un circuit d'approbation clair et des pièces jointes."
+    ],
+    [
+     "895d8d95dbcf5dfd",
+     "Reçues et envoyées."
+    ],
+    [
+     "c737c89521666066",
+     "Les reçues attendent votre action ou vous sont parvenues ; les envoyées sont celles que vous avez envoyées, avec leur étape actuelle."
+    ],
+    [
+     "c2da2cea7359a8a5",
+     "Ouvrez la demande."
+    ],
+    [
+     "bd67b31e75d030c7",
+     "Vous voyez les champs, les pièces jointes et le circuit : qui a approuvé, quand et avec quelle note."
+    ],
+    [
+     "1e0583f653a77620",
+     "Effectuez l'action qui vous revient."
+    ],
+    [
+     "ee5ac7af20da19fb",
+     "Approuver, refuser, renvoyer pour modification, transmettre à quelqu'un d'autre ou commenter."
+    ],
+    [
+     "ad2724e8898a75a6",
+     "Les boutons dépendent de votre rôle dans la demande."
+    ],
+    [
+     "01cc005d39f80866",
+     "Exemple : Demande de fournitures : l'entrepôt contrôle, le responsable approuve, puis les finances exécutent."
+    ],
+    [
+     "66b21e839160e873",
+     "Imprimez la lettre officielle."
+    ],
+    [
+     "be3df530b10cd639",
+     "Avec le modèle de l'établissement, le circuit des décisions et les signatures."
+    ]
+   ]
+  },
+  {
+   "id": "common.mail_new",
+   "lines": [
+    [
+     "c8adcb0df911da9d",
+     "Créer une nouvelle demande."
+    ],
+    [
+     "4b1191da4edac75d",
+     "Choisissez le type de demande pour obtenir son formulaire et son circuit, ou envoyez un courrier libre à une personne ou un service."
+    ],
+    [
+     "a984f7686c898812",
+     "Choisissez le type."
+    ],
+    [
+     "998e283815ea086d",
+     "Par exemple fournitures, maintenance, achat, avance sur salaire, rapport d'activité ou courrier libre."
+    ],
+    [
+     "c4fe01049117a31e",
+     "Remplissez les champs."
+    ],
+    [
+     "bce366dd6f8e67c7",
+     "Le tableau des articles calcule le total automatiquement."
+    ],
+    [
+     "410088179695867a",
+     "Exemple : Demande de fournitures : 5 rames de papier A4 × 25 000 SYP = 125 000 SYP."
+    ],
+    [
+     "e85e3432c3529d01",
+     "Joignez le nécessaire."
+    ],
+    [
+     "3fd4688df0bdda00",
+     "Photos ou fichiers PDF."
+    ],
+    [
+     "23a38208dcb068db",
+     "Envoyez."
+    ],
+    [
+     "f7ea95f7380a0638",
+     "La demande passe à la première étape de son circuit, et vous la suivez depuis Envoyées ou Mon bureau ."
+    ]
+   ]
+  },
+  {
+   "id": "common.notifications",
+   "lines": [
+    [
+     "3fe38bbea7d31a6b",
+     "Notifications."
+    ],
+    [
+     "b19cec5b82a1e28a",
+     "Tout ce qui vous concerne : décisions sur vos demandes, tâches, appareils et alertes importantes."
+    ],
+    [
+     "b09fbe7b535cfb8b",
+     "Lisez la notification."
+    ],
+    [
+     "e40b7e87ac704722",
+     "Touchez-la pour ouvrir directement la page concernée."
+    ],
+    [
+     "67dbee36bcef74bd",
+     "Marquez tout comme lu."
+    ],
+    [
+     "fa2415d92e08f5bc",
+     "Pour nettoyer la liste après le suivi."
+    ],
+    [
+     "5990b3e26ed29d5d",
+     "Choisissez vos canaux."
+    ],
+    [
+     "c5603afd771c37d4",
+     "Depuis Notifications et canaux , liez Telegram ou WhatsApp pour y recevoir aussi les notifications."
+    ]
+   ]
+  },
+  {
+   "id": "common.team",
+   "lines": [
+    [
+     "7846b8a93a031567",
+     "Mon équipe، superviseur de service, ."
+    ],
+    [
+     "1587dfb7a04dd4b9",
+     "La présence du jour des employés de vos services, ainsi que leurs demandes de congé et de correction à approuver vous-même."
+    ],
+    [
+     "efefbc5789e2dc8a",
+     "Présence du jour."
+    ],
+    [
+     "f7c2599db75840d3",
+     "Qui est présent, qui est en retard et qui n'a pas encore pointé."
+    ],
+    [
+     "8455131177989431",
+     "Demandes en attente."
+    ],
+    [
+     "a2c027763a9f39b0",
+     "Congés et corrections de pointage des employés de votre service."
+    ],
+    [
+     "5218d2c3402709ec",
+     "Exemple : Khaled a demandé un jour de congé maladie : touchez Approuver ou Refuser avec une note."
+    ],
+    [
+     "d599854e7dc706fb",
+     "Votre décision est définitive."
+    ],
+    [
+     "0685a36ebd52e443",
+     "L'approbation du superviseur s'applique immédiatement, sans étape supplémentaire."
+    ]
+   ]
+  },
+  {
+   "id": "common.work",
+   "lines": [
+    [
+     "451923f333ccd90c",
+     "Mon bureau."
+    ],
+    [
+     "e48b8dab337aaa64",
+     "Tout votre travail quotidien au même endroit : ce qui attend votre action, ce qui vous a été renvoyé, vos demandes, et vos services et outils de fonction."
+    ],
+    [
+     "0018397230ad0217",
+     "En attente de mon action."
+    ],
+    [
+     "c850709620d9d158",
+     "Commencez ici chaque jour : les demandes qui attendent votre contrôle, votre approbation ou votre exécution."
+    ],
+    [
+     "a595b3159d22be97",
+     "Renvoyées à moi."
+    ],
+    [
+     "acdf68cc4b2a8faf",
+     "Les demandes que l'on vous a demandé de modifier."
+    ],
+    [
+     "72db75b6100b3ff7",
+     "Ouvrez-les, modifiez puis renvoyez."
+    ],
+    [
+     "6734704d37962e3e",
+     "Mes demandes et leur étape."
+    ],
+    [
+     "8ac66ceca36ebc24",
+     "Voyez où en est chaque demande que vous avez envoyée."
+    ],
+    [
+     "3fe60004ddd6e708",
+     "Mes services et outils de travail."
+    ],
+    [
+     "448f0d746619d907",
+     "Des liens rapides vers les boîtes et registres de vos services et vers les pages que permet votre fonction."
+    ],
+    [
+     "916515dc05926492",
+     "Exemple : Un membre des finances voit la Boîte des finances et le Registre des finances ."
+    ]
+   ]
+  },
+  {
+   "id": "emp.attendance",
+   "lines": [
+    [
+     "a48407257c6ff27c",
+     "Registre de présence."
+    ],
+    [
+     "289fb645b7ee5f32",
+     "Tous les jours du mois avec les heures d'entrée et de sortie, les retards et les heures travaillées, ainsi que les totaux du mois."
+    ],
+    [
+     "239c8b0acf3dcf6f",
+     "Choisissez le mois."
+    ],
+    [
+     "9f71a644581f1d01",
+     "En haut de la page."
+    ],
+    [
+     "290bf04e61a39126",
+     "Le mois en cours s'affiche d'abord."
+    ],
+    [
+     "60690b879f8e7db2",
+     "Lisez le statut de chaque jour."
+    ],
+    [
+     "1f60b8352fccc4c5",
+     "Présent, en retard, absent, congé, jour férié, repos, ou Sans sortie si vous avez oublié de pointer la sortie."
+    ],
+    [
+     "a3910cc36c4fb757",
+     "Exemple : Dimanche : entrée 08:12, sortie 15:00, 12 minutes de retard."
+    ],
+    [
+     "361b662e543de5ab",
+     "Consultez les totaux."
+    ],
+    [
+     "4c0c596f8af8c9bf",
+     "Jours de présence, minutes de retard, départs anticipés, heures supplémentaires et autorisations horaires."
+    ],
+    [
+     "b10df3a8d0ca8b2e",
+     "Une erreur ? Demandez une correction."
+    ],
+    [
+     "a5148158e19af39a",
+     "Touchez Correction de pointage sous les totaux et indiquez l'heure manquante et le motif."
+    ]
+   ]
+  },
+  {
+   "id": "emp.card",
+   "lines": [
+    [
+     "03ff7e988bca06b7",
+     "Mon identité، carte numérique, ."
+    ],
+    [
+     "af35211e6b9dafb8",
+     "Une carte d'identité numérique avec votre nom, votre fonction, votre service et un code QR que chacun peut vérifier."
+    ],
+    [
+     "b732ecff58ff0b34",
+     "Présentez la carte."
+    ],
+    [
+     "a88f2ed703cf445d",
+     "Ouvrez Mon identité et montrez-la si besoin."
+    ],
+    [
+     "e7457e7a5261c653",
+     "Vérification par le code."
+    ],
+    [
+     "43951c9a6a6960fb",
+     "Quiconque scanne le code avec l'appareil photo de son téléphone voit une page confirmant que la carte est valide et active."
+    ],
+    [
+     "9c8f56f60bb3f518",
+     "Exemple : Le gardien scanne le code et Carte valide s'affiche avec votre nom et votre service."
+    ],
+    [
+     "198eb2f7a07f601a",
+     "Imprimez la carte."
+    ],
+    [
+     "09fda14928bedfb8",
+     "Le bouton d'impression la produit au format carte bancaire."
+    ]
+   ]
+  },
+  {
+   "id": "emp.corrections",
+   "lines": [
+    [
+     "3f97409085cf1006",
+     "Demande de correction de pointage."
+    ],
+    [
+     "43c1ee8e08c4a656",
+     "Oubli de pointer l'entrée ou la sortie, ou tablette en panne ?"
+    ],
+    [
+     "d0836e4de752aba3",
+     "Demandez l'ajout de l'heure manquante : le responsable ou le superviseur de votre service décide."
+    ],
+    [
+     "d936449225ee3863",
+     "Choisissez le jour."
+    ],
+    [
+     "bb3d5f7099f78a5d",
+     "Jusqu'à 31 jours en arrière."
+    ],
+    [
+     "5baa628d7e7f36ad",
+     "Exemple : Hier, 12 décembre."
+    ],
+    [
+     "62e4860f072d6fce",
+     "Indiquez seulement l'heure manquante."
+    ],
+    [
+     "a549269500c7e199",
+     "Laissez vide l'heure que vous avez déjà pointée."
+    ],
+    [
+     "e364fc58d9d991c6",
+     "Exemple : Entrée pointée mais sortie oubliée : indiquez seulement l'heure de sortie, 14:00."
+    ],
+    [
+     "c96d0b78f33ecfc4",
+     "Écrivez le motif et envoyez."
+    ],
+    [
+     "4bf7f4d3e2625cc7",
+     "Un motif clair accélère la décision."
+    ],
+    [
+     "3df74a725e7e0f58",
+     "Exemple : La tablette était en panne au moment de la sortie ."
+    ],
+    [
+     "057c14cc8c5f3976",
+     "Suivez la décision."
+    ],
+    [
+     "00372fcd80abde6f",
+     "La demande apparaît dans Mes demandes avec son statut, et vous êtes notifié de l'approbation ou du refus."
+    ]
+   ]
+  },
+  {
+   "id": "emp.device",
+   "lines": [
+    [
+     "5c9fb85c8fc66ccf",
+     "Mes appareils et transfert du compte."
+    ],
+    [
+     "b3c809843a08aa93",
+     "Votre téléphone lié, les ordinateurs autorisés, les demandes de connexion depuis un nouvel ordinateur, et le transfert du compte vers un autre téléphone."
+    ],
+    [
+     "2ab4009baba34ab9",
+     "Approuvez un nouvel ordinateur."
+    ],
+    [
+     "246399e40ab5d799",
+     "Une demande de connexion depuis un ordinateur apparaît ici avec un code."
+    ],
+    [
+     "44c88dbe4b8d0100",
+     "Vérifiez que le même code s'affiche sur l'écran de l'ordinateur, puis approuvez."
+    ],
+    [
+     "5adf50c84b248215",
+     "Exemple : Le code 4 7 2 1 sur le téléphone et sur l'ordinateur."
+    ],
+    [
+     "9336cf6152ae6af9",
+     "Retirez un ordinateur."
+    ],
+    [
+     "45ef7bde1022722d",
+     "Si vous ne l'utilisez plus, touchez Retirer : votre compte y est déconnecté immédiatement."
+    ],
+    [
+     "05b881681e798299",
+     "Transférez votre compte vers un nouveau téléphone."
+    ],
+    [
+     "7d0c47fef3235c60",
+     "Connectez-vous depuis le nouveau téléphone, demandez le transfert, et le responsable l'approuve."
+    ]
+   ]
+  },
+  {
+   "id": "emp.face",
+   "lines": [
+    [
+     "10af799a7304dceb",
+     "Reconnaissance faciale."
+    ],
+    [
+     "5bea91d70d7205e5",
+     "Votre photo de référence sert à confirmer que c'est bien vous qui avez pointé."
+    ],
+    [
+     "8af1d77089db5d1a",
+     "La reconnaissance faciale est obligatoire dans l'établissement."
+    ],
+    [
+     "9443a822078c4ca7",
+     "Lisez la note et touchez Lu ."
+    ],
+    [
+     "6fb9ed381419fc45",
+     "Elle explique pourquoi la photo est collectée, qui la voit et combien de temps elle est conservée."
+    ],
+    [
+     "590b65a9cb558607",
+     "Enregistrez votre visage sur la tablette."
+    ],
+    [
+     "ba659b5183a4bafc",
+     "L'administrateur demande l'enregistrement de votre visage sur une tablette précise : vous vous placez devant, elle compte 3, 2, 1 et garde la photo la plus nette."
+    ],
+    [
+     "dbad3ffb4b8eec47",
+     "Suivez le statut."
+    ],
+    [
+     "4af4f75c8cbd0b64",
+     "Votre photo de référence est enregistrée s'affiche après l'enregistrement, et chaque scan est comparé à elle."
+    ]
+   ]
+  },
+  {
+   "id": "emp.home",
+   "lines": [
+    [
+     "521c169d757661b3",
+     "Accueil de l'employé."
+    ],
+    [
+     "0c4d10422bc37953",
+     "Votre page du jour : l'horaire d'aujourd'hui, le bouton de scan, les alertes et annonces, et le résumé de vos derniers jours."
+    ],
+    [
+     "a3c3945fc2c5af30",
+     "La carte du jour."
+    ],
+    [
+     "28e16d8e3dc05abc",
+     "Elle affiche votre horaire، début et fin, et votre statut : non enregistré, présent, en retard ou en congé."
+    ],
+    [
+     "f92dab9d50bbd87c",
+     "Exemple : Horaire du soir de 14:00 à 20:00, statut Non enregistré ."
+    ],
+    [
+     "22c8cdd855c853a8",
+     "Le bouton Scanner le code de la tablette ."
+    ],
+    [
+     "b09a23a90c99e7b8",
+     "Touchez-le à votre arrivée et à votre départ, puis visez le code affiché sur la tablette de l'entrée."
+    ],
+    [
+     "87843f4d0f669493",
+     "Les alertes."
+    ],
+    [
+     "36f8ad1aa63d60ce",
+     "Par exemple une demande de connexion depuis un ordinateur qui attend votre accord, ou la note sur le visage à lire."
+    ],
+    [
+     "ec024a0165943bdd",
+     "Touchez l'alerte pour continuer."
+    ],
+    [
+     "a97df8fecf5cb0fe",
+     "Les annonces."
+    ],
+    [
+     "b78f9851721942f2",
+     "Les dernières publications de l'administration."
+    ],
+    [
+     "efbff4e6ae93e68d",
+     "Ouvrez l'annonce et touchez J'ai pris connaissance de l'annonce si on vous le demande."
+    ],
+    [
+     "d2add7179a31ba51",
+     "Vos derniers jours."
+    ],
+    [
+     "95ee0ff7bd884ae4",
+     "Le résumé des présences et retards des derniers jours, avec un lien vers votre registre complet."
+    ]
+   ]
+  },
+  {
+   "id": "emp.leaves",
+   "lines": [
+    [
+     "740bdae3a6c6fdb9",
+     "Congés et autorisations."
+    ],
+    [
+     "7013a2b7cdfec358",
+     "Demandez un congé en jours ou une autorisation en heures, et suivez la décision de l'administration et votre solde."
+    ],
+    [
+     "a9e4ebdea4943332",
+     "Touchez Déposer une demande de congé ou d'autorisation ."
+    ],
+    [
+     "31a54477e2862c90",
+     "Le formulaire de demande s'ouvre."
+    ],
+    [
+     "a984f7686c898812",
+     "Choisissez le type."
+    ],
+    [
+     "ebd73ac03352521f",
+     "Les types journaliers demandent une date de début et de fin ; l'autorisation horaire demande le jour et les heures de début et de fin."
+    ],
+    [
+     "8c670925f557b65e",
+     "Exemple : Congé annuel du 21 au 22 décembre, ou autorisation horaire mercredi de 08:00 à 10:30."
+    ],
+    [
+     "09280fe1fc6d40a7",
+     "Écrivez le motif."
+    ],
+    [
+     "f2dc16bd3fa3ae46",
+     "Facultatif, mais utile pour la décision du responsable."
+    ],
+    [
+     "dca0cb899f91b87a",
+     "Exemple : Visite familiale à Alep ou Rendez-vous médical ."
+    ],
+    [
+     "a0c3af5f135d5e1b",
+     "Envoyez la demande."
+    ],
+    [
+     "5f1599a7fe3638dd",
+     "Elle apparaît dans la liste En attente de décision , et vous êtes notifié de l'approbation ou du refus, avec la note du responsable."
+    ]
+   ]
+  },
+  {
+   "id": "emp.scan",
+   "lines": [
+    [
+     "40de4fd1f2e73814",
+     "Scanner le code de la tablette، pointage d'entrée et de sortie, ."
+    ],
+    [
+     "c5a5dddd23ebe33f",
+     "Vous enregistrez votre arrivée et votre départ en scannant le code changeant de la tablette de l'entrée avec votre téléphone lié, puis en regardant la caméra de la tablette."
+    ],
+    [
+     "69f463fd4b6a3312",
+     "Ouvrez la page de scan."
+    ],
+    [
+     "0be8c629b12ca723",
+     "Avec le bouton Scanner le code de la tablette de l'accueil ou de la barre du bas."
+    ],
+    [
+     "92efa32c7e72a469",
+     "Autorisez le navigateur à utiliser la caméra et la position la première fois."
+    ],
+    [
+     "5be19f003b5bc4b9",
+     "Visez le code avec la caméra."
+    ],
+    [
+     "c5d591645727620d",
+     "Approchez le téléphone jusqu'à ce que le code entier soit dans le cadre."
+    ],
+    [
+     "676f09790c428a29",
+     "La lecture est automatique, sans rien toucher."
+    ],
+    [
+     "500cdb5d11d1b122",
+     "Exemple : Une vingtaine de centimètres de l'écran de la tablette suffisent."
+    ],
+    [
+     "c24794388e6986bb",
+     "Regardez la caméra de la tablette."
+    ],
+    [
+     "1e6fb2348eb4f6de",
+     "Après le scan, votre nom s'affiche sur la tablette qui prend une photo de votre visage pour vérification : restez devant elle deux secondes."
+    ],
+    [
+     "b3eae7bdd1b50b5b",
+     "Vérifiez le message."
+    ],
+    [
+     "c07c6e2bbe4ac3ba",
+     "Un message confirme l'entrée ou la sortie avec l'heure."
+    ],
+    [
+     "1a1e03651ee4b541",
+     "S'il indique Le responsable examinera votre pointage."
+    ],
+    [
+     "a18bf21a2243836f",
+     "le scan est bien arrivé et attend la vérification."
+    ],
+    [
+     "0b2cbed66e339c85",
+     "Exemple : Entrée enregistrée à 08:03."
+    ],
+    [
+     "3f1f896a8fe61f99",
+     "Regardez maintenant la caméra de la tablette."
+    ]
+   ]
+  },
+  {
+   "id": "emp.statement",
+   "lines": [
+    [
+     "aee2265ea830c5f4",
+     "Mon relevé mensuel."
+    ],
+    [
+     "b3ca1096fca8bced",
+     "Un résumé officiel de votre mois : présences, absences, retards, congés et heures supplémentaires, prêt à imprimer."
+    ],
+    [
+     "239c8b0acf3dcf6f",
+     "Choisissez le mois."
+    ],
+    [
+     "2fa1902dabfb52c5",
+     "Le relevé s'affiche aussitôt."
+    ],
+    [
+     "8d41a2f0f88cbb90",
+     "Vérifiez les chiffres."
+    ],
+    [
+     "10e82e774c983385",
+     "Jours de présence et d'absence, minutes de retard, congés par type et heures supplémentaires."
+    ],
+    [
+     "49448f4fd7b0d30d",
+     "Exemple : Présent 20 jours, 45 minutes de retard, 2 jours de congé annuel."
+    ],
+    [
+     "c575fa6e1be954d3",
+     "Imprimez ou enregistrez en PDF."
+    ],
+    [
+     "0a96b59e15f7eb77",
+     "Avec le modèle officiel de votre établissement."
+    ]
+   ]
+  },
+  {
+   "id": "emp.tasks",
+   "lines": [
+    [
+     "96b8944a01369d10",
+     "Mes tâches."
+    ],
+    [
+     "34c83a8d721f539b",
+     "Les tâches que l'administrateur vous a confiées avec leur échéance, et la remise du travail en texte, photo ou fichier."
+    ],
+    [
+     "245da87f39582f49",
+     "Lisez la tâche."
+    ],
+    [
+     "9ac5f47835fc63d5",
+     "Sa carte indique la description, l'échéance et le type de preuve demandé."
+    ],
+    [
+     "5d6aeac125adfd14",
+     "Exemple : Inventaire du deuxième entrepôt avant jeudi 14:00, preuve par photo."
+    ],
+    [
+     "d48caadc0edd45a8",
+     "Touchez Commencer ."
+    ],
+    [
+     "a8058dc9f6fc27c0",
+     "Pour que l'administrateur sache que vous avez commencé."
+    ],
+    [
+     "9d9eb75fef655da8",
+     "Remettez le travail."
+    ],
+    [
+     "88607ae2e98ec48e",
+     "Décrivez ce que vous avez fait et joignez la preuve، photo ou PDF jusqu'à 10 Mo, , puis touchez Terminé ."
+    ],
+    [
+     "8e4ad4cd77ac90ef",
+     "Suivez la vérification."
+    ],
+    [
+     "b065f5364c929b1c",
+     "L'administrateur accepte le travail ou le renvoie avec une note pour que vous le complétiez."
+    ]
+   ]
+  },
+  {
+   "id": "guest.device",
+   "lines": [
+    [
+     "ab173969fc1213e5",
+     "Se connecter depuis un nouvel appareil."
+    ],
+    [
+     "b372364454215a5c",
+     "Le compte d'un employé est lié à son téléphone."
+    ],
+    [
+     "99a3655410cc3674",
+     "Un nouveau téléphone nécessite un transfert du compte ; un ordinateur nécessite l'accord de votre téléphone ou du responsable."
+    ],
+    [
+     "77eb25e3184ef1ec",
+     "Nouveau téléphone : demandez le transfert du compte."
+    ],
+    [
+     "5fc739a9bbba6183",
+     "Indiquez le motif et envoyez la demande."
+    ],
+    [
+     "d01104d5e52fae1b",
+     "Dès l'accord du responsable, l'ancien téléphone est délié et vous vous connectez directement depuis le nouveau."
+    ],
+    [
+     "a282d9c7a6662951",
+     "Exemple : Motif : Mon ancien téléphone est en panne, j'en ai acheté un nouveau ."
+    ],
+    [
+     "94651c3ca9d2f8b8",
+     "Ordinateur : approuvez depuis votre téléphone lié."
+    ],
+    [
+     "bc3df8e9a7eb7434",
+     "Ouvrez Mes appareils sur votre téléphone, vérifiez que le code affiché est le même que sur l'ordinateur, puis approuvez."
+    ],
+    [
+     "204232d774122e82",
+     "Patientez sur cette page."
+    ],
+    [
+     "4ba15032eb3b0307",
+     "La page vérifie automatiquement et termine votre connexion dès l'approbation, sans recharger."
+    ]
+   ]
+  },
+  {
+   "id": "guest.forgot",
+   "lines": [
+    [
+     "63096eae6b068228",
+     "Récupérer son mot de passe."
+    ],
+    [
+     "61508d88027c98a3",
+     "Vous recevez un code à 6 chiffres sur le Telegram ou le WhatsApp lié à votre compte, puis vous choisissez un nouveau mot de passe."
+    ],
+    [
+     "7b3a912301e61f12",
+     "Saisissez votre nom d'utilisateur ou votre e-mail."
+    ],
+    [
+     "164582bd4d153613",
+     "Le même que pour vous connecter."
+    ],
+    [
+     "cbafab5e67179a28",
+     "Attendez le code sur Telegram ou WhatsApp."
+    ],
+    [
+     "fcac6f103e7783fe",
+     "Il arrive en quelques secondes si votre compte est lié à l'un des deux depuis la page des notifications."
+    ],
+    [
+     "b1cecc8b4bfff9ae",
+     "Exemple : Un message du bot de la plateforme : Code de récupération du mot de passe : 615204 ."
+    ],
+    [
+     "9c2fc7f4843a7688",
+     "Saisissez le code et le nouveau mot de passe."
+    ],
+    [
+     "ccb07a37fcc2cc40",
+     "Au moins 8 caractères pour un employé et 12 pour un administrateur."
+    ]
+   ]
+  },
+  {
+   "id": "guest.login",
+   "lines": [
+    [
+     "128720be1b976a51",
+     "Se connecter."
+    ],
+    [
+     "567762f7b046a953",
+     "Connectez-vous avec le nom d'utilisateur ou l'e-mail et le mot de passe fournis par votre établissement."
+    ],
+    [
+     "7b3a912301e61f12",
+     "Saisissez votre nom d'utilisateur ou votre e-mail."
+    ],
+    [
+     "2377b1a7f03549db",
+     "Il figure sur la feuille ou le message que l'administrateur vous a remis à la création de votre compte."
+    ],
+    [
+     "6f15481f8e27abfd",
+     "Exemple : test.103 ou lina@example.com."
+    ],
+    [
+     "4a6087938ef259a6",
+     "Saisissez votre mot de passe."
+    ],
+    [
+     "e43706a91ec4d55c",
+     "Attention aux majuscules et minuscules."
+    ],
+    [
+     "85699d465863b0a4",
+     "Touchez l'icône en forme d'œil pour voir ce que vous avez tapé."
+    ],
+    [
+     "f7bc7e8bdd3a0fd9",
+     "Cochez Se souvenir de moi uniquement sur votre appareil personnel."
+    ],
+    [
+     "0af6c8bbdc07a6c3",
+     "Vous restez connecté pendant des semaines sans retaper le mot de passe."
+    ],
+    [
+     "7745ce3037c51552",
+     "Ne le cochez jamais sur un appareil partagé."
+    ],
+    [
+     "4324fd897a204b5e",
+     "Touchez Se connecter au tableau de bord ."
+    ],
+    [
+     "b3c4f7be877358b9",
+     "Si votre compte est protégé par la validation en deux étapes, un code de l'application d'authentification de votre téléphone vous sera demandé."
+    ],
+    [
+     "aecb27c85861a68a",
+     "Exemple : Un code à 6 chiffres comme 482913, qui change toutes les 30 secondes."
+    ]
+   ]
+  },
+  {
+   "id": "guest.register",
+   "lines": [
+    [
+     "2de7718880277a27",
+     "Demander l'activation d'un nouvel établissement."
+    ],
+    [
+     "9ad5c6114a4d41ad",
+     "L'établissement demande une période d'essai ; le créateur de la plateforme examine la demande, crée son compte et envoie les identifiants."
+    ],
+    [
+     "876ebdb74f0b8fe3",
+     "Renseignez l'établissement."
+    ],
+    [
+     "3ecf441d2fd1e774",
+     "Type d'établissement, nom, ville et nombre approximatif d'employés."
+    ],
+    [
+     "51e4816cc1df7f79",
+     "Exemple : Direction • zone de Ras al-Aïn • Hassaké • 60 employés."
+    ],
+    [
+     "ee8371d5f00e1f9f",
+     "Renseignez le responsable."
+    ],
+    [
+     "94b976a4fa0825bf",
+     "Nom, téléphone et e-mail pour vous contacter."
+    ],
+    [
+     "baa7c0cf52fb700f",
+     "Envoyez la demande et attendez d'être contacté."
+    ],
+    [
+     "326eb79881f12b6b",
+     "Les identifiants vous seront envoyés après l'accord."
+    ]
+   ]
+  },
+  {
+   "id": "owner.activity",
+   "lines": [
+    [
+     "01714ce336953480",
+     "Journal d'activité de la plateforme."
+    ],
+    [
+     "8ae94eb6bbdc32e5",
+     "Les actions du créateur et du support : création d'établissements, paiements, gel et accès à la gestion des établissements."
+    ],
+    [
+     "62a8f9eb55411d30",
+     "Filtrez et lisez."
+    ],
+    [
+     "2c4a4e5cba11c5d4",
+     "Chaque action avec son heure, son auteur et ses détails."
+    ]
+   ]
+  },
+  {
+   "id": "owner.admins",
+   "lines": [
+    [
+     "39c0c367f2e70d29",
+     "Responsables et permissions."
+    ],
+    [
+     "961eac3f3c9fd5c3",
+     "Les responsables de tous les établissements : activation, désactivation, réinitialisation du mot de passe et connexion pour le support."
+    ],
+    [
+     "301e0fce558ec190",
+     "Filtrez."
+    ],
+    [
+     "c0868675179bea9e",
+     "Par établissement, rôle et statut."
+    ],
+    [
+     "5424421dcc58aafe",
+     "Actions."
+    ],
+    [
+     "61500725725aa8cf",
+     "Désactiver, activer, changer de rôle, réinitialiser le mot de passe."
+    ]
+   ]
+  },
+  {
+   "id": "owner.appearance",
+   "lines": [
+    [
+     "a175ac2968b76e1a",
+     "Apparence de la plateforme."
+    ],
+    [
+     "c9e5c4e85d07c787",
+     "L'apparence par défaut des pages de la plateforme et des établissements qui n'en ont pas choisi."
+    ],
+    [
+     "bbc0a747a81c914b",
+     "Choisissez le thème et la couleur."
+    ],
+    [
+     "d9696ce74f7d74f3",
+     "L'aperçu est instantané ; puis enregistrez."
+    ]
+   ]
+  },
+  {
+   "id": "owner.home",
+   "lines": [
+    [
+     "c6692ed75c47f0bc",
+     "Accueil de la plateforme."
+    ],
+    [
+     "47465a6d46b39500",
+     "Les établissements par statut, les employés, les paiements du mois, les derniers paiements et les abonnements proches de leur fin."
+    ],
+    [
+     "e384fbf5ff202280",
+     "Les chiffres."
+    ],
+    [
+     "0d6079b2027dcc56",
+     "Établissements actifs, en essai, expirés et gelés, et nombre d'employés."
+    ],
+    [
+     "aa3d69f06ed66c76",
+     "Paiements du mois."
+    ],
+    [
+     "9fd39f699dcde68b",
+     "Un total par devise."
+    ],
+    [
+     "9b892ab8a47d71ec",
+     "Exemple : 450 $ et 2 000 000 SYP."
+    ],
+    [
+     "55e327bb20178795",
+     "Bientôt expirés."
+    ],
+    [
+     "e72e733784c84fbc",
+     "Les abonnements qui se terminent dans les 14 jours, pour contacter leurs titulaires."
+    ],
+    [
+     "8adb73c63790b08c",
+     "Nouvelles demandes."
+    ],
+    [
+     "3033424681561edf",
+     "Les demandes d'activation qui attendent votre décision."
+    ]
+   ]
+  },
+  {
+   "id": "owner.institution",
+   "lines": [
+    [
+     "5ba8305bfb52d17b",
+     "Fiche de l'établissement."
+    ],
+    [
+     "2ad34fe064913313",
+     "Informations, fonctionnalités, responsables et paiements, ainsi que le renouvellement, le gel et l'accès à sa gestion."
+    ],
+    [
+     "2d38b5e92d82cdc6",
+     "Renouvelez l'abonnement."
+    ],
+    [
+     "0aeae5621831643c",
+     "Enregistrez le paiement : montant, devise, mois et moyen ; l'abonnement est prolongé et ses responsables sont avertis."
+    ],
+    [
+     "0e1879d0c3d5c94f",
+     "Exemple : 90 $ pour trois mois par virement."
+    ],
+    [
+     "7a06764bdb8bcaae",
+     "Annulez un paiement."
+    ],
+    [
+     "e567eab074b0ff7d",
+     "Avec un motif ; la date de fin précédente est rétablie s'il s'agissait de la dernière prolongation."
+    ],
+    [
+     "1038159c1841577d",
+     "Gel temporaire."
+    ],
+    [
+     "b0d54fec5fa317bf",
+     "Bloque immédiatement la connexion de ses utilisateurs, applications et tablettes jusqu'à la levée du gel."
+    ],
+    [
+     "77958821396c5793",
+     "Gérez l'établissement."
+    ],
+    [
+     "6671a29dde137bbd",
+     "Vous y entrez avec un accès complet pour le support, et chaque action est consignée à votre nom."
+    ]
+   ]
+  },
+  {
+   "id": "owner.institutions",
+   "lines": [
+    [
+     "f127ad6db86b9861",
+     "Établissements."
+    ],
+    [
+     "65a7c313afc6505d",
+     "Tous les établissements avec leur statut réel et la date de fin d'abonnement, les archivés dans un onglet séparé."
+    ],
+    [
+     "a3ad3f807b737b12",
+     "Lisez la liste."
+    ],
+    [
+     "128a2f5957c60493",
+     "Chaque établissement indique son type, son nombre d'employés, le statut et la date de fin de son abonnement."
+    ],
+    [
+     "1f0ffb7782b305c5",
+     "Ouvrez un établissement."
+    ],
+    [
+     "fb922accd6f15b0f",
+     "Pour enregistrer un paiement, le geler ou gérer ses informations."
+    ],
+    [
+     "4b3674f4b35ac238",
+     "Créez un établissement."
+    ],
+    [
+     "985556c8a1cb6e73",
+     "Avec son type, son nom, son responsable et ses limites."
+    ],
+    [
+     "a81cfaef3e41cd69",
+     "Exemple : Direction de la zone de Ras al-Aïn, 60 employés, deux tablettes."
+    ]
+   ]
+  },
+  {
+   "id": "owner.integrations",
+   "lines": [
+    [
+     "7ec1faff1d5e6633",
+     "Intégrations et sauvegarde."
+    ],
+    [
+     "66ca04596781490c",
+     "Le bot Telegram, le service WhatsApp, la sauvegarde chiffrée sur Telegram et la publication des mises à jour des applications."
+    ],
+    [
+     "f6e7971e06797cf3",
+     "Telegram."
+    ],
+    [
+     "7d228dd8096b4c92",
+     "Collez le jeton du bot obtenu auprès de BotFather."
+    ],
+    [
+     "5acce725a3fdc04e",
+     "WhatsApp."
+    ],
+    [
+     "fbb99194cd1fe055",
+     "Installez le service, puis scannez le code QR depuis le numéro de la plateforme."
+    ],
+    [
+     "2f5eab9c6f66f1a7",
+     "Sauvegarde."
+    ],
+    [
+     "772cfa8eacee6444",
+     "Liez la conversation de sauvegarde et choisissez le mot de passe des sauvegardes، conservez-le : sans lui la sauvegarde ne s'ouvre pas, et l'heure."
+    ],
+    [
+     "a2b46b57af0757f5",
+     "Exemple : Une sauvegarde quotidienne à 3 h du matin."
+    ],
+    [
+     "786016906073740f",
+     "Mise à jour des applications."
+    ],
+    [
+     "08256e5301850f93",
+     "Générez la clé de publication et ajoutez-la aux secrets GitHub sous le nom PUBLISH_KEY pour que les nouvelles versions arrivent automatiquement dans les applications."
+    ]
+   ]
+  },
+  {
+   "id": "owner.plans",
+   "lines": [
+    [
+     "332d11e060338dbb",
+     "Formules."
+    ],
+    [
+     "6f8eb579ae58faf5",
+     "Les formules d'abonnement : limites d'employés et de tablettes, prix et devise, durée d'essai et fonctionnalités."
+    ],
+    [
+     "99a2e431b3e5fd4d",
+     "Créez une formule."
+    ],
+    [
+     "f52dc9de7008f5ee",
+     "Avec un nom, des limites et un prix."
+    ],
+    [
+     "90e8b939db37276e",
+     "Exemple : Essentiel : 50 employés, une tablette, 30 $ par mois."
+    ],
+    [
+     "28ac7ca8e6c78416",
+     "Appliquez-la à un établissement."
+    ],
+    [
+     "e14c2fd23f991d7d",
+     "Depuis la fiche de l'établissement."
+    ]
+   ]
+  },
+  {
+   "id": "owner.print",
+   "lines": [
+    [
+     "56426586397cad66",
+     "Modèles d'impression généraux."
+    ],
+    [
+     "a12520d4f650d764",
+     "Des modèles pour tous les établissements, utilisés tels quels ou copiés et modifiés, et le modèle par défaut."
+    ],
+    [
+     "d98ce2c95d89c65d",
+     "Créez un modèle général."
+    ],
+    [
+     "b7537d12efe7b1e5",
+     "Pour un type de document et un rôle."
+    ],
+    [
+     "aeda988bbc653946",
+     "Définissez-le par défaut."
+    ],
+    [
+     "ea0b424da340cf5d",
+     "Il est utilisé pour tout établissement qui n'en a pas choisi d'autre."
+    ]
+   ]
+  },
+  {
+   "id": "owner.requests",
+   "lines": [
+    [
+     "fcfefe31472b00f5",
+     "Demandes d'activation."
+    ],
+    [
+     "ea3b2f9c18278ba4",
+     "Les établissements qui ont demandé une période d'essai depuis la page d'inscription publique."
+    ],
+    [
+     "c2da2cea7359a8a5",
+     "Ouvrez la demande."
+    ],
+    [
+     "5f549ece9cb2b28c",
+     "Les informations de l'établissement et du responsable."
+    ],
+    [
+     "116a30615adb3a24",
+     "Créez l'établissement."
+    ],
+    [
+     "04238ee0b252f54a",
+     "Avec un formulaire prérempli à partir de la demande."
+    ],
+    [
+     "e95c566d7887ebe9",
+     "Ou refusez."
+    ],
+    [
+     "2fa76e5fa32d037c",
+     "Avec un motif."
+    ]
+   ]
+  },
+  {
+   "id": "owner.settings",
+   "lines": [
+    [
+     "e820801f5fe6b6c0",
+     "Paramètres de la plateforme."
+    ],
+    [
+     "679371612bb19427",
+     "Nom de la plateforme, limites par défaut, support technique, demandes d'activation, et activation ou désactivation du guide intégré pour tous."
+    ],
+    [
+     "dfae4cc7c4b52077",
+     "Limites par défaut."
+    ],
+    [
+     "e4890e182dff9884",
+     "Pour les nouveaux établissements : employés, tablettes et jours d'essai."
+    ],
+    [
+     "3c9f92fbcc78ef0e",
+     "Support technique."
+    ],
+    [
+     "634a4dbfc4a07f86",
+     "Téléphone, WhatsApp, e-mail et horaires affichés aux établissements."
+    ],
+    [
+     "4cd3b5ff900a6469",
+     "Exemple : Samedi–jeudi 9 h–17 h."
+    ],
+    [
+     "fcfefe31472b00f5",
+     "Demandes d'activation."
+    ],
+    [
+     "cbdd9d5cd30e3432",
+     "Activer ou désactiver la page d'inscription publique."
+    ],
+    [
+     "3065d39e092c8ce0",
+     "Guide intégré."
+    ],
+    [
+     "957d3038da4fbec4",
+     "Afficher ou masquer le bouton Mode d'emploi et le centre d'aide pour tous les utilisateurs ; vous pouvez toujours le consulter."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3009 @@
+{
+ "lang": "tr",
+ "voice": "gemini-bodi-1",
+ "topics": [
+  {
+   "id": "account.2fa",
+   "lines": [
+    [
+     "8e5f2c1111e8b53f",
+     "İki adımlı doğrulama."
+    ],
+    [
+     "e9b430fbfe376d90",
+     "Yöneticiler için ek koruma: şifreden sonra telefonunuzdaki doğrulama uygulamasından değişen bir kod istenir."
+    ],
+    [
+     "97ad193c4e202c90",
+     "Bir doğrulama uygulaması kurun."
+    ],
+    [
+     "0bfccec977be49bd",
+     "Google Authenticator veya Microsoft Authenticator gibi."
+    ],
+    [
+     "3df8f4808cbcfd0f",
+     "Görünen kodu okutun."
+    ],
+    [
+     "f6d83afe5aea960c",
+     "Doğrulama uygulamasının içinden; ardından 30 saniyede bir değişen 6 haneli bir kod göstermeye başlar."
+    ],
+    [
+     "6839488aae676ff4",
+     "Onaylamak için kodu girin."
+    ],
+    [
+     "ca4117f8f0a90f05",
+     "Artık her girişte bu kod istenir."
+    ],
+    [
+     "5e95eaf10577f217",
+     "Örnek: Şifrenizi, ardından 731905 kodunu yazarsınız."
+    ]
+   ]
+  },
+  {
+   "id": "account.appearance",
+   "lines": [
+    [
+     "1351d9dc083ec3e7",
+     "Görünüm."
+    ],
+    [
+     "6fcb852c41ac0c10",
+     "Arayüzün görünümünü seçin: tema, açık veya koyu mod, vurgu rengi ve yazı boyutu."
+    ],
+    [
+     "0e7918c0a04763c7",
+     "Temayı seçin."
+    ],
+    [
+     "e02c112c40e177b8",
+     "Asil, Fener, Düzen, Mozaik veya Kolay; önizleme anında."
+    ],
+    [
+     "89aad3de6966451c",
+     "Örnek: Büyük düğmeli Kolay, sadeliği sevenlere uygundur."
+    ],
+    [
+     "794fcad6386a81a2",
+     "Modu ve rengi seçin."
+    ],
+    [
+     "30b7128b6ab82eaa",
+     "Açık, koyu veya otomatik، cihaz, ve beş vurgu renginden biri."
+    ],
+    [
+     "8416fc77f9793918",
+     "Kaydedin."
+    ],
+    [
+     "db8bac0a7918aee5",
+     "Kurum görünümü tüm çalışanlar için sabitlediyse seçenekler size görünmez."
+    ]
+   ]
+  },
+  {
+   "id": "account.password",
+   "lines": [
+    [
+     "b494be0ab157e37a",
+     "Şifre değiştirme."
+    ],
+    [
+     "c317315b2bdcd213",
+     "Kimseyle paylaşmadığınız güçlü bir şifre seçin."
+    ],
+    [
+     "3c076c3b578459f6",
+     "Değiştirmek hesabınızın diğer cihazlardaki oturumunu kapatır."
+    ],
+    [
+     "853e26e951cfade0",
+     "Mevcut şifrenizi yazın."
+    ],
+    [
+     "2a5b665dbfc62468",
+     "Hesabın sahibi olduğunuzu doğrulamak için."
+    ],
+    [
+     "01e1ff62a8a82c6a",
+     "Yeni şifreyi iki kez yazın."
+    ],
+    [
+     "857749107b63fb98",
+     "Çalışanlar için en az 8, yöneticiler için 12 karakter ve mevcut şifreden farklı."
+    ],
+    [
+     "a554efe6365704ca",
+     "Örnek: gunes-haseke-2026 gibi hatırladığınız bir ifade."
+    ],
+    [
+     "8416fc77f9793918",
+     "Kaydedin."
+    ],
+    [
+     "7a22545293fa8719",
+     "Bu cihazda oturumunuz açık kalır, diğerlerinde kapanır."
+    ]
+   ]
+  },
+  {
+   "id": "account.profile",
+   "lines": [
+    [
+     "7904b183e6ef2d24",
+     "Hesabım."
+    ],
+    [
+     "f949a2478da4eae4",
+     "Temel bilgileriniz ve şifre, iki adımlı doğrulama, görünüm ve bildirim bağlantıları."
+    ],
+    [
+     "ca08eb33cb2afa4d",
+     "Bilgilerinizi gözden geçirin."
+    ],
+    [
+     "c48212abeab50382",
+     "Yönetimin kaydettiği ad, e-posta, telefon, unvan ve departman."
+    ],
+    [
+     "2ed03f267f7ac289",
+     "İzin verilenleri değiştirin."
+    ],
+    [
+     "1aaac6bb918628ee",
+     "Dil ve kurum izin veriyorsa profil fotoğrafınız gibi."
+    ],
+    [
+     "573fe3b45ba44d01",
+     "Diğer ayarlara geçin."
+    ],
+    [
+     "0937801008b6e465",
+     "Şifre, görünüm, bildirimler ve yöneticiler için iki adımlı doğrulama."
+    ]
+   ]
+  },
+  {
+   "id": "admin.activity",
+   "lines": [
+    [
+     "0e433dd60cdcc429",
+     "Etkinlik kaydı."
+    ],
+    [
+     "e3f4125b8068c5d1",
+     "Kurum içindeki her onay, ret, değişiklik ve dışa aktarmanın zaman çizelgesi ve bunu kimin yaptığı."
+    ],
+    [
+     "28541c08fceec579",
+     "Filtreleyin."
+    ],
+    [
+     "39aa7fddbbe82edd",
+     "Yönetici, dönem ve aramayla."
+    ],
+    [
+     "0cd2a1c6ca9eae2d",
+     "Kaydı okuyun."
+    ],
+    [
+     "1c6150fcd49e6223",
+     "İşlem, kim yaptı, ne zaman ve neyin üzerinde."
+    ],
+    [
+     "79e234e5e63d5b4f",
+     "Örnek: Muhammed Nur, Yasir El-Hamud'un iznini 10:14'te onayladı."
+    ],
+    [
+     "9adaae0c208c3e4a",
+     "Dışa aktarın."
+    ],
+    [
+     "34743df0b3406d9e",
+     "Gerektiğinde Excel'e."
+    ]
+   ]
+  },
+  {
+   "id": "admin.appearance",
+   "lines": [
+    [
+     "e01061484fa4cf45",
+     "Kurum görünümü."
+    ],
+    [
+     "934d00829898ee08",
+     "Kurumun temasını ve rengini seçin; tüm çalışanlar için sabitleyebilirsiniz."
+    ],
+    [
+     "3647e49d1d66d246",
+     "Temayı ve rengi seçin."
+    ],
+    [
+     "d78c65da9eab88e6",
+     "Önizleme anındadır."
+    ],
+    [
+     "294308edfbe5b408",
+     "Görünümü sabitleyin."
+    ],
+    [
+     "3218a7cf2e19a005",
+     "Kilit seçimi, tüm çalışanların onu değiştirmeden görmesini sağlar."
+    ]
+   ]
+  },
+  {
+   "id": "admin.attendance",
+   "lines": [
+    [
+     "9a9d740508a94714",
+     "Devam kaydı."
+    ],
+    [
+     "aadca104a5e62a9d",
+     "Belirli bir gün için tüm çalışanların devamı ve filtreler; bir çalışanın veya grubun gün durumunu değiştirme ve dışa aktarma."
+    ],
+    [
+     "6f3890a57f263d10",
+     "Günü ve filtreleri seçin."
+    ],
+    [
+     "201bdbdc3c082547",
+     "Departman, durum, mesai kategorisi veya ad ve sicil numarasıyla arama."
+    ],
+    [
+     "8f58d601e4c8ea90",
+     "Örnek: Muhasebe departmanı, durum Geç, dün."
+    ],
+    [
+     "fc44d9f929be212f",
+     "Satırı okuyun."
+    ],
+    [
+     "334dd5bd5e884ee5",
+     "Vardiya, giriş, çıkış, gecikme, çalışma saatleri ve Elle veya İnceleme gibi rozetler."
+    ],
+    [
+     "dbec0f426c606ea3",
+     "Çalışanın gününü açın."
+    ],
+    [
+     "0676596eeca20c92",
+     "Ada dokunarak tüm okutmalarını görür ve düzenlersiniz."
+    ],
+    [
+     "b564985dd6887594",
+     "Seçilenlerin durumunu değiştirin."
+    ],
+    [
+     "c2e32718a7a15987",
+     "Birkaç çalışan seçip Seçilenlerin durumunu değiştir: mevcut, devamsız, görev veya mazeretli; neden zorunludur."
+    ],
+    [
+     "d39e6bfe2d89804d",
+     "Örnek: Dış görevdeki 6 kişilik heyet: seçin, Görevi seçin ve Kamışlı'da eğitim atölyesi yazın."
+    ],
+    [
+     "9adaae0c208c3e4a",
+     "Dışa aktarın."
+    ],
+    [
+     "80cd9948fbec59e6",
+     "Kurumunuzun şablonuyla Excel'e veya PDF'ye."
+    ]
+   ]
+  },
+  {
+   "id": "admin.balances",
+   "lines": [
+    [
+     "43d4f40d1e9f9b0c",
+     "İzin bakiyeleri."
+    ],
+    [
+     "fec5e0c6b42eb418",
+     "Her çalışanın her türden yıllık bakiyesi: hak edilen, kullanılan ve kalan."
+    ],
+    [
+     "0b91480f463545e4",
+     "Yılı seçin."
+    ],
+    [
+     "d1fffa141a1ea51f",
+     "Varsayılan olarak içinde bulunulan yıl."
+    ],
+    [
+     "f7cc0d873d043de4",
+     "Tabloyu okuyun."
+    ],
+    [
+     "e877a5d275741128",
+     "Kullanılan yalnızca onaylanmış izinlerden hesaplanır."
+    ],
+    [
+     "324ba8e6fde6ea2a",
+     "Örnek: Yıllık: 15 hak, 4 kullanılan, 11 kalan."
+    ],
+    [
+     "9adaae0c208c3e4a",
+     "Dışa aktarın."
+    ],
+    [
+     "f02a46af764f5d38",
+     "İnceleme için Excel'e."
+    ]
+   ]
+  },
+  {
+   "id": "admin.cards",
+   "lines": [
+    [
+     "cba9ad3abc0ad3fb",
+     "Kimlik kartları."
+    ],
+    [
+     "24140ea0c22404a1",
+     "Doğrulama kodlu çalışan kimlik kartlarını yazdırma; kesim işaretleriyle her A4 sayfaya on kart."
+    ],
+    [
+     "9ddc75c709caa890",
+     "Çalışanları seçin."
+    ],
+    [
+     "4a61c481575f14d2",
+     "Departmana göre veya elle، 200'e kadar, ."
+    ],
+    [
+     "8574258478c2744d",
+     "Yazdırın."
+    ],
+    [
+     "d2c78bdccf7fc06c",
+     "Kalın kâğıda, sonra kartları kesin."
+    ]
+   ]
+  },
+  {
+   "id": "admin.categories",
+   "lines": [
+    [
+     "07f5e7e2178531f5",
+     "Mesai kategorileri."
+    ],
+    [
+     "0117f146d0c60537",
+     "Özel mesaisi olan çalışan grupları: vardiya, gecikme toleransı, iş günleri, tatilde çalışma veya rotasyon."
+    ],
+    [
+     "fc609ef295832f44",
+     "Bir kategori oluşturun."
+    ],
+    [
+     "44aa91b298e30289",
+     "Açık bir adla."
+    ],
+    [
+     "64244532ba9fff8c",
+     "Örnek: 20 dakika gecikme toleranslı Köylerden gelenler veya tatillerde çalışan Güvenlik."
+    ],
+    [
+     "e4b4f3b2668b5b9f",
+     "Kurallarını belirleyin."
+    ],
+    [
+     "075b9624736ec19a",
+     "Vardiya, tolerans, günler ve resmî tatillerde çalışıp çalışmadığı."
+    ],
+    [
+     "8bee0e42be43a05c",
+     "Rotasyon."
+    ],
+    [
+     "ab9e9637f58c01b2",
+     "Bir başlangıç tarihinden itibaren belirli günde bir değişen en fazla 4 vardiya."
+    ],
+    [
+     "56e9bea4b04020ba",
+     "Örnek: Sabah, sonra akşam, sonra gece; iki günde bir."
+    ],
+    [
+     "dda0833ce0a6f0d4",
+     "Üyeleri ekleyin."
+    ],
+    [
+     "9a4a663f3dc78a6b",
+     "Seçim listesinden."
+    ]
+   ]
+  },
+  {
+   "id": "admin.channels",
+   "lines": [
+    [
+     "cb26b0a83415c216",
+     "Kurum için Telegram ve WhatsApp."
+    ],
+    [
+     "e6dd2bafb8300925",
+     "Yeni taleplerin ve günlük özetin geleceği kurum Telegram grubunu bağlayın ve olayları seçin."
+    ],
+    [
+     "e6cd6881fa8d35f1",
+     "Grubu bağlayın."
+    ],
+    [
+     "4123b70388b2dd24",
+     "Düğmeye dokunun; Telegram açılır ve platform botunu yönetim grubuna eklersiniz."
+    ],
+    [
+     "4402f195e6d641c1",
+     "Olayları seçin."
+    ],
+    [
+     "ac2f3082705879d1",
+     "İzinler, düzeltmeler, cihazlar, yüzler, abonelik."
+    ],
+    [
+     "0532588da4f65368",
+     "Günlük özet saati."
+    ],
+    [
+     "bc82e9c08f6bd4bf",
+     "İş günlerinde devam rakamlarını içeren bir mesaj."
+    ],
+    [
+     "1d27ee42ecf7945c",
+     "Örnek: Saat 09:30."
+    ]
+   ]
+  },
+  {
+   "id": "admin.corrections",
+   "lines": [
+    [
+     "8db4bd0a43750366",
+     "Yoklama düzeltme talepleri."
+    ],
+    [
+     "9694f93b28d0ab69",
+     "Çalışanların unuttukları giriş veya çıkış saatini ekleme talepleri."
+    ],
+    [
+     "e6a363a9e561a003",
+     "Onay, saati ekler ve günü yeniden hesaplar."
+    ],
+    [
+     "50d81ea1843716e6",
+     "Talebi açın."
+    ],
+    [
+     "6a1c370325e7ba43",
+     "Günü, istenen saati ve nedeni görürsünüz."
+    ],
+    [
+     "9b2f01848979e52f",
+     "Örnek: Lina El-Hasan: Perşembe 11 Aralık, giriş 08:05, Kalabalık yüzünden okutmayı unuttum."
+    ],
+    [
+     "60cd2e2e979783dd",
+     "Onaylayın veya reddedin."
+    ],
+    [
+     "6051f6dbcac98778",
+     "Çalışanın göreceği bir notla."
+    ]
+   ]
+  },
+  {
+   "id": "admin.dashboard",
+   "lines": [
+    [
+     "e254a8e7c3f8d967",
+     "Kontrol paneli."
+    ],
+    [
+     "32f777099c55d9f7",
+     "Günün canlı görüntüsü: devam oranı, geç kalanlar, gelmeyenler, kararınızı bekleyen talepler ve tabletlerin durumu."
+    ],
+    [
+     "892767ed06ad2819",
+     "Bugünün rakamları."
+    ],
+    [
+     "98bc6cb6a7ca3e27",
+     "Mevcut, geç, devamsız ve henüz kayıt yapmayan."
+    ],
+    [
+     "a3de9d4b809bccf4",
+     "İsimleri görmek için herhangi bir sayıya dokunun."
+    ],
+    [
+     "f3e736d5f746ca48",
+     "Örnek: 52 kişiden 40'ı mevcut, 5'i geç."
+    ],
+    [
+     "af5e9c47f6af7843",
+     "Kararınızı bekleyenler."
+    ],
+    [
+     "227ff131664e10d6",
+     "Yüz incelemeleri, izinler, yoklama düzeltmeleri, cihazlar ve görev kanıtları."
+    ],
+    [
+     "7969e0788b80e87c",
+     "Gününüze buradan başlayın."
+    ],
+    [
+     "5b4aa678ae3d050c",
+     "Tabletler."
+    ],
+    [
+     "0f3cd531d0cd9d6b",
+     "Şu an kaç tablet çalışıyor; biri durursa tablet sayfasını buradan açarsınız."
+    ],
+    [
+     "5472a6c3c5d2a90a",
+     "Son okutmalar."
+    ],
+    [
+     "fd7016d74f2593c1",
+     "Az önce kim kayıt yaptı, ne zaman ve hangi durumla."
+    ]
+   ]
+  },
+  {
+   "id": "admin.day",
+   "lines": [
+    [
+     "f409242bd6b3baf5",
+     "Çalışanın günü."
+    ],
+    [
+     "3d62706ba4b338bd",
+     "Bir çalışanın tek gününün ayrıntıları: vardiyası, fotoğraf ve rozetleriyle tüm okutmalar ve elle düzenleme."
+    ],
+    [
+     "8b145510f1357517",
+     "Okutmaları gözden geçirin."
+    ],
+    [
+     "cef37ff03b3ebd79",
+     "Her okutmanın saati, kaynağı، tablet veya telefon, , yüz fotoğrafı ve eşleşme ile konum rozetleri vardır."
+    ],
+    [
+     "d7034436dd7e3afd",
+     "Elle olay ekleyin."
+    ],
+    [
+     "c7273aae7e1e4a0f",
+     "Arıza veya kayıt hatası için belirli saatte ve nedenli bir giriş veya çıkış."
+    ],
+    [
+     "7169f5ed25d941a9",
+     "Örnek: Çıkış 15:00, neden Çıkışta tablet arızalıydı."
+    ],
+    [
+     "68603dbc9be04fec",
+     "Günün durumunu değiştirin."
+    ],
+    [
+     "041e55e91d60bb62",
+     "Mevcut, devamsız, görev veya mazeretli; gün okutmalar yerine seçilen durumla hesaplanır."
+    ],
+    [
+     "900a9867ec8de7c8",
+     "Otomatik değişikliği kaldırır."
+    ]
+   ]
+  },
+  {
+   "id": "admin.desks",
+   "lines": [
+    [
+     "dc19c3c5f024fc1e",
+     "Birimler."
+    ],
+    [
+     "abc97224620b0a80",
+     "Birimler işlemleri alır، mali işler, depo, insan kaynakları, evrak., ; üyeleri unvanlarından veya departmanlarından otomatik gelir."
+    ],
+    [
+     "e64c387348d1d764",
+     "Varsayılan birimleri gözden geçirin."
+    ],
+    [
+     "edff514f3405e8ea",
+     "Düzenleyebileceğiniz veya silebileceğiniz sekiz hazır birim."
+    ],
+    [
+     "72a52a7653226f9a",
+     "Üyelerin kaynağını belirleyin."
+    ],
+    [
+     "0e2f61de0b64b50f",
+     "Unvanın çalışma alanı veya departman; elle ekleme veya çıkarma ile."
+    ],
+    [
+     "782427c4c037f044",
+     "Örnek: Mali işler: unvanı Mali işler alanında olan herkes + elle eklenen Sara."
+    ],
+    [
+     "bad155bcff0cc5cd",
+     "Kayıt kodu."
+    ],
+    [
+     "59c79d83329fab89",
+     "FIN gibi referans numaralarının ön eki."
+    ]
+   ]
+  },
+  {
+   "id": "admin.devices",
+   "lines": [
+    [
+     "8704e942f0da2f76",
+     "Çalışan cihazları."
+    ],
+    [
+     "d5ee5c020412f7bb",
+     "Bilgisayardan giriş ve yeni telefona hesap taşıma talepleri, bağlı cihazlar ve taşıma geçmişi."
+    ],
+    [
+     "4805bf5a6ee1f416",
+     "Talepler."
+    ],
+    [
+     "24c3f1d844f3685a",
+     "Yeni bilgisayarlar ve telefon taşımaları."
+    ],
+    [
+     "60cd2e2e979783dd",
+     "Onaylayın veya reddedin."
+    ],
+    [
+     "a8317206bf2dabdd",
+     "Örnek: Tarık hesabını yeni telefona taşımak istiyor: Telefonum bozuldu."
+    ],
+    [
+     "168c464fba76fe21",
+     "Bağlı cihazlar."
+    ],
+    [
+     "8bfa68c5e70e4364",
+     "Kayıp bir cihazın bağlantısını hemen kaldırın."
+    ]
+   ]
+  },
+  {
+   "id": "admin.employee",
+   "lines": [
+    [
+     "59120b678415c526",
+     "Çalışan dosyası."
+    ],
+    [
+     "95292910aec78a11",
+     "Çalışanın bilgileri, durumu, cihazları, referans fotoğrafı ve izin ile devam bakiyesi."
+    ],
+    [
+     "373571bbed6ea21f",
+     "Bilgileri düzenleyin."
+    ],
+    [
+     "443b6d2fd5e96b26",
+     "Departman, unvan, vardiya, kategori, telefon."
+    ],
+    [
+     "68c9f8e8d700425a",
+     "Referans yüz."
+    ],
+    [
+     "03c53250514b86e7",
+     "Yüzünün belirli bir tablette kaydedilmesini isteyin veya، yalnızca kurum müdürü, yazılı bir nedenle özel durum için muaf tutun."
+    ],
+    [
+     "4eede89d95d87292",
+     "Cihazlar."
+    ],
+    [
+     "e77283cfc7e2c1eb",
+     "Telefonunun bağlantısını kaldırın veya bilgisayardan girişine izin verin."
+    ],
+    [
+     "e81421cdd729a240",
+     "Durum."
+    ],
+    [
+     "55ab5bb7a5f98d8e",
+     "Aktif, askıya alınmış veya hizmeti sona ermiş."
+    ],
+    [
+     "40ae1cc313ccf00e",
+     "Örnek: Hizmeti sona ermiş durumu yüz fotoğraflarını siler ve telefon bağlantısını kaldırır."
+    ],
+    [
+     "14d13c6713312f7b",
+     "Şifreyi sıfırlayın."
+    ],
+    [
+     "85bf5aa9263037e0",
+     "Yeni geçici şifre, ona vermeniz için bir kez görünür."
+    ]
+   ]
+  },
+  {
+   "id": "admin.employees",
+   "lines": [
+    [
+     "f86df82b72d229eb",
+     "Çalışanlar."
+    ],
+    [
+     "0803b867a678198c",
+     "Arama ve filtrelerle tüm çalışanların listesi; çalışan ekleme veya tam liste içe aktarma."
+    ],
+    [
+     "5e38a896d6ccb68f",
+     "Arayın ve filtreleyin."
+    ],
+    [
+     "80847bd78d095247",
+     "Ad veya sicil numarası, departman, durum ve kategoriye göre."
+    ],
+    [
+     "4209497453352afd",
+     "Çalışan ekleyin."
+    ],
+    [
+     "71e46727cfa93f2b",
+     "Ad, sicil numarası, departman, unvan, vardiya ve kullanıcı adı."
+    ],
+    [
+     "1e7dfb61c8521a31",
+     "Geçici şifre yalnızca bir kez görünür."
+    ],
+    [
+     "4379232a82ce6c0f",
+     "Örnek: Rami El-Ali, EMP-118, müdür yardımcılığı ofisi."
+    ],
+    [
+     "a05bb640125af068",
+     "Liste içe aktarın."
+    ],
+    [
+     "59dd21f9b97a8eb8",
+     "Tek tek girmek yerine bir Excel dosyasından."
+    ]
+   ]
+  },
+  {
+   "id": "admin.flows",
+   "lines": [
+    [
+     "dbff4678cc4b9636",
+     "İşlem türleri ve yolları."
+    ],
+    [
+     "a6a1f7318d1eeeba",
+     "Her işlem türünün formunu، alanlarını, ve yolunu، kim kontrol eder, kim onaylar, kim uygular, tasarlarsınız."
+    ],
+    [
+     "55ee98b72c74e14a",
+     "Bir tür seçin veya yenisini oluşturun."
+    ],
+    [
+     "bcaa309968844b38",
+     "Altı hazır tür: malzeme, bakım, satın alma, avans, iş raporu, belge."
+    ],
+    [
+     "733e4a50d6b02ed6",
+     "Alanlar."
+    ],
+    [
+     "ed8a78a9e0f1dfae",
+     "Metin, sayı, tutar, tarih, liste, evet / hayır veya toplamlı kalem tablosu."
+    ],
+    [
+     "6651671caf199a73",
+     "Örnek: Satın alma talebi: tablo، kalem, miktar, fiyat, , toplam otomatik."
+    ],
+    [
+     "b1f0ecfd9ed64ea4",
+     "Yol."
+    ],
+    [
+     "06f0acaefa79abea",
+     "En fazla 8 adım: birim, talep sahibinin sorumlusu, amiri, kurum müdürü, insan kaynakları, bir unvan sahibi veya bir kişi."
+    ],
+    [
+     "a7cc2ca16bfdd65b",
+     "Her adım Denetle ve ilet veya Onaydır."
+    ],
+    [
+     "681be1d1054ddcdf",
+     "Örnek: Depo، denetim, ، ثم kurum müdürü، onay, ، ثم mali işler، uygulama, ."
+    ],
+    [
+     "dffe98d0d6c661b4",
+     "Kayıt, uygulama ve kimin başlatacağı."
+    ],
+    [
+     "43217c8c7d91d1be",
+     "Kayıt birimi ve uygulama birimi, bu türü kimlerin oluşturabileceği ve gizlilik."
+    ]
+   ]
+  },
+  {
+   "id": "admin.import",
+   "lines": [
+    [
+     "451ee638146eab6e",
+     "Çalışanları içe aktarma."
+    ],
+    [
+     "dd4524993f0ade5c",
+     "Çalışanların bulunduğu Excel veya CSV dosyasını yükleyin, önizlemeyi ve her satırın hatalarını inceleyin, sonra içe aktarmayı tamamlayın."
+    ],
+    [
+     "bfd1d66a0e5d126f",
+     "Şablonu indirin."
+    ],
+    [
+     "a426b641f60bdc38",
+     "Gerekli sütunları içerir; herhangi bir sırada olabilirler."
+    ],
+    [
+     "ec7ac4fecd0a2115",
+     "Dosyayı doldurun."
+    ],
+    [
+     "80d0a1b21e379d7d",
+     "Her çalışan için bir satır."
+    ],
+    [
+     "215e838b7cf19866",
+     "Örnek: Ad: Maha El-İbrahim, numara: EMP-120, departman: Evrak."
+    ],
+    [
+     "a88325d8fef61ba2",
+     "Yükleyin ve önizlemeyi inceleyin."
+    ],
+    [
+     "296ca32f27af3564",
+     "Hatalı satırlar düzeltmeniz için nedeniyle gösterilir."
+    ],
+    [
+     "520d93a798a59700",
+     "Tamamlayın."
+    ],
+    [
+     "abbeb0a41e73969e",
+     "Geçici şifreler yalnızca bir kez görünür; hemen yazdırın veya dışa aktarın."
+    ]
+   ]
+  },
+  {
+   "id": "admin.leaves",
+   "lines": [
+    [
+     "b9d8aa02e5fcad3a",
+     "İzinler ve saatlik izin."
+    ],
+    [
+     "1a637e95f0232962",
+     "Tüm izin talepleri durumlarıyla; onaylama veya reddetme ve bir çalışan için doğrudan izin kaydetme."
+    ],
+    [
+     "cacfbcd8d732fd55",
+     "Karar bekleniyor."
+    ],
+    [
+     "15a291d3d8636ed3",
+     "Bekleyen taleplerle başlayın."
+    ],
+    [
+     "60cd2e2e979783dd",
+     "Onaylayın veya reddedin."
+    ],
+    [
+     "97b66e236576a437",
+     "Onay çalışanın bakiyesini günceller, günlerini yeniden hesaplar ve ona bildirim gider."
+    ],
+    [
+     "3b2adb439ad52ed0",
+     "Örnek: Yasir El-Hamud: 25–27 Aralık hastalık izni، bir iş günü, ."
+    ],
+    [
+     "e53ed38ede9d90bb",
+     "Çalışan için izin kaydedin."
+    ],
+    [
+     "d9bdb5500c8d9220",
+     "Kâğıt üzerinde verdiyse İzin kaydetten."
+    ]
+   ]
+  },
+  {
+   "id": "admin.lists",
+   "lines": [
+    [
+     "76c45842cac2862c",
+     "Listeler، departmanlar, unvanlar ve diğerleri, ."
+    ],
+    [
+     "ee18d9223bacc44e",
+     "Verilerin seçildiği listeler: departmanlar, unvanlar, dereceler ve diğerleri."
+    ],
+    [
+     "aee58d7f1be3119b",
+     "Listeyi seçin."
+    ],
+    [
+     "de17dc2824d24b6b",
+     "Departmanlar gibi."
+    ],
+    [
+     "b162e3d41e8c67f4",
+     "Ekleyin, düzenleyin veya sıralayın."
+    ],
+    [
+     "3eb1ec1cefbbc427",
+     "Ve departman sorumlularını belirleyin."
+    ],
+    [
+     "634850f3bcaa55d8",
+     "Örnek: Muhasebe departmanı ve sorumlusu Ahmad El-Halef."
+    ]
+   ]
+  },
+  {
+   "id": "admin.print",
+   "lines": [
+    [
+     "93d40144b9cea864",
+     "Yazdırma şablonları."
+    ],
+    [
+     "e31b297dcabeba84",
+     "Basılı belgelerin görünümü: antet, logo, renkler, yazı tipleri ve imzalar; her belge türü için."
+    ],
+    [
+     "26e580319e13c814",
+     "Bir şablon seçin."
+    ],
+    [
+     "aa1514fa4246a124",
+     "Platformun genel şablonu veya kurumunuza özel bir kopya oluşturun."
+    ],
+    [
+     "201742ec4bb1ea6c",
+     "Düzenleyin ve önizleyin."
+    ],
+    [
+     "ef5d2509ca845ce4",
+     "Önizleme, düzenleyicinin yanında canlıdır."
+    ],
+    [
+     "68fd892a858804c7",
+     "Örnek: Antede Suriye Arap Cumhuriyeti – . Bakanlığı ekleyin."
+    ],
+    [
+     "87f104876d97774f",
+     "Kullanımı belirleyin."
+    ],
+    [
+     "787891a13b47def1",
+     "Hangi belgeler، raporlar, dökümler, yazılar, duyurular, kartlar, ve hangi rol için."
+    ]
+   ]
+  },
+  {
+   "id": "admin.reports",
+   "lines": [
+    [
+     "10ed5c3328143ab3",
+     "Uyum ve saat raporları."
+    ],
+    [
+     "6d4e54032baf2b43",
+     "Departman ve çalışan bazında uyum ve disiplin oranı, en çok geç kalanlar, günlük seyir ve saat raporu."
+    ],
+    [
+     "16afd5b4dc01d944",
+     "Dönemi seçin."
+    ],
+    [
+     "4f5affdc42a8d367",
+     "Bir tarihten bir tarihe ve isterseniz bir departman."
+    ],
+    [
+     "39de359feb18ca0b",
+     "Departmana göre okuyun."
+    ],
+    [
+     "5c07f2bb1ab986d8",
+     "Her departmanın uyum oranı ve ortalama gecikmesi."
+    ],
+    [
+     "0c6b45bdfa41b703",
+     "Örnek: Muhasebe %96, evrak %88."
+    ],
+    [
+     "6fc086fcfad7e55f",
+     "En çok geciken."
+    ],
+    [
+     "27a31312f29daeac",
+     "Kimin takibe ihtiyacı olduğunu bilmek için."
+    ],
+    [
+     "e5af9fb0181ad101",
+     "Saat raporu."
+    ],
+    [
+     "4f2c68ca2f9acdb7",
+     "Her çalışan için fiilî, gereken, fark, gecikme, fazla mesai ve saatlik izin."
+    ],
+    [
+     "9adaae0c208c3e4a",
+     "Dışa aktarın."
+    ],
+    [
+     "63d14749a24fa9f2",
+     "Birkaç sayfalı Excel veya PDF."
+    ]
+   ]
+  },
+  {
+   "id": "admin.review",
+   "lines": [
+    [
+     "0ce3c19cd7b36c04",
+     "Yüz inceleme kuyruğu."
+    ],
+    [
+     "f3384689050c6ffd",
+     "Şüpheli okutmalar: eşleşmeyen yüz, yüz yok, canlılık kontrolü başarısız veya uzak konum."
+    ],
+    [
+     "0a59871f562f374b",
+     "Karşılaştırır ve karar verirsiniz."
+    ],
+    [
+     "9521f0b02fa2ff0b",
+     "İki fotoğrafı karşılaştırın."
+    ],
+    [
+     "725e592c311b31b1",
+     "Okutma anındaki fotoğraf referans fotoğrafın yanında."
+    ],
+    [
+     "7e0882a2d96d7098",
+     "Rozetleri okuyun."
+    ],
+    [
+     "34b3050b7277c819",
+     "Mesafesiyle birlikte Eşleşmiyor, Yüz hareket etmedi veya Konum alan dışında gibi."
+    ],
+    [
+     "2911071d2a9a5d3e",
+     "Örnek: Eşleşmiyor • zayıf eşleşme 0,62."
+    ],
+    [
+     "1c73e2ebca4dde31",
+     "Karar verin."
+    ],
+    [
+     "f9158c1ba065f828",
+     "Onayla okutmayı kabul eder, Reddet başka biriyse iptal eder."
+    ],
+    [
+     "5ef78332da9de83a",
+     "Tümünü onaylayın."
+    ],
+    [
+     "87731234154eb1d9",
+     "Tüm kuyruğu incelediyseniz ve hepsi sorunsuzsa."
+    ]
+   ]
+  },
+  {
+   "id": "admin.roster",
+   "lines": [
+    [
+     "c61d0edf1896e6ae",
+     "Vardiya çizelgesi."
+    ],
+    [
+     "57605efc042e8c78",
+     "Mesaisi değişenler için çalışan ve gün bazında haftalık tablo: otomatik, dinlenme veya belirli bir vardiya."
+    ],
+    [
+     "55330b7c89164e25",
+     "Haftayı ve departmanı seçin."
+    ],
+    [
+     "8f39f5c676be2dbf",
+     "Tablo görünür: çalışanlar satırlarda, günler sütunlarda."
+    ],
+    [
+     "950e52565c1915c7",
+     "Bir hücreyi değiştirin."
+    ],
+    [
+     "2807de97c2838b66",
+     "⟲ Otomatik olağan vardiyasını alır; ya da bir vardiya veya dinlenme seçin."
+    ],
+    [
+     "3b4e24eec6f1bedf",
+     "Örnek: Samer: cuma Akşam mesaisi, cumartesi Dinlenme günü."
+    ],
+    [
+     "d67a25ebb93b17cc",
+     "Toplu doldurma."
+    ],
+    [
+     "4a73fc653f47bed0",
+     "Çalışanları, bir dönemi، 92 güne kadar, , hafta günlerini ve bir vardiyayı seçin; tek seferde doldurulur."
+    ]
+   ]
+  },
+  {
+   "id": "admin.settings",
+   "lines": [
+    [
+     "6f6c0d52fad977f3",
+     "Mesai ayarları."
+    ],
+    [
+     "a988fd2d5ac83d1a",
+     "Kurumunuzun tüm mesai kuralları: günler ve tolerans, yüz ve konum doğrulama, fazla mesai, tatiller, izinler, vardiyalar ve cihazlar."
+    ],
+    [
+     "d13d2634953def03",
+     "İş günleri ve tolerans."
+    ],
+    [
+     "2f1faea5553038ae",
+     "İş günlerini, gecikme toleransını, tablet kodunun yenilenme süresini ve kurum dilini belirleyin."
+    ],
+    [
+     "3b692fa3bdd43e80",
+     "Örnek: Pazar–perşembe, 10 dakika tolerans, 15 saniyede bir yenileme."
+    ],
+    [
+     "36df8d517d75d78f",
+     "Yüz doğrulama ve canlılık."
+    ],
+    [
+     "85ba1415b5024cf6",
+     "Akıllı doğrulama düzeyi, isteğe bağlı canlılık kontrolü، varsayılan kapalı, ve muaf tutulanlar listesi."
+    ],
+    [
+     "0af88fd011a48052",
+     "Konum."
+    ],
+    [
+     "b9d9d3f62669fb3c",
+     "Kurumun konumu ve telefondan okutma için izin verilen yarıçap."
+    ],
+    [
+     "b4f13e36f1c70cd3",
+     "Mevcut konumum düğmesi koordinatları doldurur."
+    ],
+    [
+     "10be12eade2b1b60",
+     "Örnek: Yarıçap 300 metre."
+    ],
+    [
+     "e674bc0d8f8432a3",
+     "Fazla mesai."
+    ],
+    [
+     "f1580e2a6438a6be",
+     "Açılması ve sayılan en kısa süre, erken geliş ve dinlenme günlerinde çalışma."
+    ],
+    [
+     "21876daa4db77588",
+     "Tatiller, izinler ve vardiyalar."
+    ],
+    [
+     "bce9df3b5c70c7e8",
+     "Resmî tatilleri ekleyin; izin türlerini ve bakiyelerini ve güne göre saatleriyle vardiyaları ayarlayın."
+    ],
+    [
+     "7a29583743251ab6",
+     "Cihazlar ve logo."
+    ],
+    [
+     "872944c85e605047",
+     "Çalışan hesabını telefonuna bağlama, bilgisayardan kimin gireceği ve belgelerin logosu."
+    ]
+   ]
+  },
+  {
+   "id": "admin.staff",
+   "lines": [
+    [
+     "4274d772c80bc7e9",
+     "Yöneticiler."
+    ],
+    [
+     "e0e6f6cdd78fa657",
+     "Yönetim hesapları: kurum müdürü, insan kaynakları, devam ve tablet sorumlusu ve rolleri."
+    ],
+    [
+     "a4d6aaa771284bd9",
+     "Yönetici ekleyin."
+    ],
+    [
+     "bb69f34c3440df0e",
+     "Ad, e-posta ve rolle."
+    ],
+    [
+     "c5810033687004f4",
+     "Örnek: İK sorumlusu, hr@., rol İnsan kaynakları."
+    ],
+    [
+     "b670b922557d80f5",
+     "Devre dışı bırakın veya şifreyi sıfırlayın."
+    ],
+    [
+     "123cbc9fb9cc2953",
+     "Gerektiğinde."
+    ]
+   ]
+  },
+  {
+   "id": "admin.statements",
+   "lines": [
+    [
+     "b08826ff9559b536",
+     "Aylık dökümler."
+    ],
+    [
+     "9fe726bd72445e79",
+     "Her çalışan veya departman için resmî aylık döküm: devam, devamsızlık, gecikme, izinler ve fazla mesai."
+    ],
+    [
+     "51911308416af26e",
+     "Ayı ve departmanı seçin."
+    ],
+    [
+     "1dd10abdb84d17a4",
+     "Çalışan listesi görünür."
+    ],
+    [
+     "afa6f5ba1f13c0de",
+     "Bir çalışanın dökümünü açın."
+    ],
+    [
+     "125a73b674f52833",
+     "Günlük ayrıntılarla."
+    ],
+    [
+     "8574258478c2744d",
+     "Yazdırın."
+    ],
+    [
+     "26e176cb28e013fc",
+     "Tek bir dökümü veya tüm departmanı yazdırma şablonuyla."
+    ]
+   ]
+  },
+  {
+   "id": "admin.subscription",
+   "lines": [
+    [
+     "6650b00d4893d588",
+     "Abonelik."
+    ],
+    [
+     "bd80dc96fe31c110",
+     "Kurumun abonelik durumu, bitiş tarihi ve kalan günler, sınırlar ve makbuzlarıyla ödemeler."
+    ],
+    [
+     "9d6711c0f932d7c6",
+     "Durumu kontrol edin."
+    ],
+    [
+     "ff60930153cfc11a",
+     "Aktif, deneme, süresi dolmuş veya dondurulmuş."
+    ],
+    [
+     "0aaff56c2eafd244",
+     "Örnek: 21 Şubat 2027'de bitiyor, 70 gün kaldı."
+    ],
+    [
+     "95f5059715addf38",
+     "Ödemeler."
+    ],
+    [
+     "e328656df893af7d",
+     "Her ödeme yazdırılabilir makbuzuyla."
+    ],
+    [
+     "48d8b2c0d2346468",
+     "Yenileme."
+    ],
+    [
+     "6bae813181e5503d",
+     "Görünen numaralardan teknik destekle iletişime geçin."
+    ]
+   ]
+  },
+  {
+   "id": "admin.tablets",
+   "lines": [
+    [
+     "fe69771745eb1e3e",
+     "Tabletler، devam cihazları, ."
+    ],
+    [
+     "e33d429131cd4b22",
+     "Her giriş için bir tablet ekleyin, kodla eşleştirin, çalışma çizelgesini ayarlayın, durumunu izleyin ve uzaktan kontrol edin."
+    ],
+    [
+     "d5eb114b153b5961",
+     "Tablet ekleyin."
+    ],
+    [
+     "08625a942b506170",
+     "Adı ve yeriyle."
+    ],
+    [
+     "02652151c99040d9",
+     "Örnek: Lobide Ana giriş tableti."
+    ],
+    [
+     "c93b4e49243b56fa",
+     "Eşleştirme kodunu oluşturun."
+    ],
+    [
+     "7412d16b9fe68210",
+     "15 dakika geçerli, yalnızca bir kez görünen 8 karakterli kod."
+    ],
+    [
+     "7ee4909d7b0908ac",
+     "Tablet uygulamasına veya / kiosk sayfasına yazın."
+    ],
+    [
+     "b0513e345e1b96a1",
+     "Çalışma çizelgesi."
+    ],
+    [
+     "203aad659ee4359d",
+     "Açılış ve kapanış saatleri ve günleri; bunların dışında tablet uyur."
+    ],
+    [
+     "d349e7db4ca7b5c6",
+     "Örnek: 06:00 – 18:00, pazardan perşembeye."
+    ],
+    [
+     "ddf791e440b83515",
+     "Cihaz durumu."
+    ],
+    [
+     "825e14fb98851edf",
+     "Son görülme, pil, ağ, kamera ve akıllı doğrulama."
+    ],
+    [
+     "731e572eb5edd543",
+     "Uzaktan kontrol."
+    ],
+    [
+     "f2412bbf14bd643b",
+     "Ayarları yeniden yükleme, ekranı açma veya kapatma, uygulamayı güncelleme veya durum raporu isteme."
+    ]
+   ]
+  },
+  {
+   "id": "admin.tasks",
+   "lines": [
+    [
+     "de84fa47f89b506d",
+     "Görevler."
+    ],
+    [
+     "0ddd5a9e0265f747",
+     "Bir veya daha fazla çalışana son tarihi ve kanıt türü olan bir görev verin ve işi inceleyin."
+    ],
+    [
+     "cc43a7bbcd55a9bb",
+     "Görev oluşturun."
+    ],
+    [
+     "c8e7224934d6a33d",
+     "Başlık, açıklama, son tarih, görevliler ve kanıt türü، metin, fotoğraf, dosya, ."
+    ],
+    [
+     "a46b9c49165468c2",
+     "Örnek: Üç çalışana perşembe 14:00'ten önce İkinci deponun sayımı, kanıt fotoğraf."
+    ],
+    [
+     "c4447f17f94fe78d",
+     "Takip edin."
+    ],
+    [
+     "2441525d8bce2483",
+     "Kim başladı, kim teslim etti, kim gecikti."
+    ],
+    [
+     "6417c8751c2a0b0a",
+     "İşi inceleyin."
+    ],
+    [
+     "c559b28ec270b980",
+     "Kabul edin veya zorunlu bir notla geri gönderin."
+    ]
+   ]
+  },
+  {
+   "id": "admin.titles",
+   "lines": [
+    [
+     "aa423496c3f5912e",
+     "Unvanlar ve yetkileri."
+    ],
+    [
+     "7c07b417fcf54b43",
+     "Her unvanın, sahibine yönetici hesabı olmadan belirli araçlar veren ek yetkileri vardır."
+    ],
+    [
+     "b171edfab8acb1af",
+     "Unvanı açın."
+    ],
+    [
+     "16fde4120eb09c83",
+     "Devam sorumlusu veya Depo sorumlusu gibi."
+    ],
+    [
+     "9e79cf20c7883acd",
+     "Yetkileri seçin."
+    ],
+    [
+     "6a859015b477c85a",
+     "Devam kaydı, yüz incelemesi, izinler, raporlar, dökümler, görevler, duyurular, kartlar, yüz kaydı, bilgisayardan giriş."
+    ],
+    [
+     "8bdf36542a78299a",
+     "Örnek: Devam sorumlusu: devam kaydı + yüz incelemesi + yoklama düzeltmesi."
+    ],
+    [
+     "8416fc77f9793918",
+     "Kaydedin."
+    ],
+    [
+     "ed3765793a725a8d",
+     "Unvan sahiplerine çalışan uygulamasında ve web'de yönetim bölümü görünür."
+    ]
+   ]
+  },
+  {
+   "id": "common.announce_new",
+   "lines": [
+    [
+     "866dc695fbaacba2",
+     "Duyuru yayımlama."
+    ],
+    [
+     "770b2dd67679bbd7",
+     "Duyuruyu yazar, türünü ve kime gideceğini seçersiniz; uygulamaya ve bağlı kanallara ulaşır, okunma oranını takip edersiniz."
+    ],
+    [
+     "1b8467f08dc86668",
+     "Türü seçin."
+    ],
+    [
+     "5aa88c64f70f7571",
+     "Genel, toplantı, resmî tatil veya acil."
+    ],
+    [
+     "92392be44d90de63",
+     "Örnek: Tatil: tarihiyle birlikte Yarın Bağımsızlık Günü nedeniyle resmî tatil; o günün devamı yeniden hesaplanır."
+    ],
+    [
+     "c151bed7299f1004",
+     "Başlığı ve metni yazın."
+    ],
+    [
+     "8f7c46c048377595",
+     "Telefonda kolay okunan kısa ve net bir metin."
+    ],
+    [
+     "698e101d2a2071ad",
+     "Alıcıları belirleyin."
+    ],
+    [
+     "7ca6c957f0bb027f",
+     "Tüm çalışanlar, belirli departmanlar veya belirli kişiler."
+    ],
+    [
+     "3451b778d40249a6",
+     "Gerekirse okundu onayı isteyin, sonra yayımlayın."
+    ],
+    [
+     "fd5510eea563aadb",
+     "Okuyanların oranı görünür; duyuruyu resmî referans numarasıyla yazdırabilirsiniz."
+    ]
+   ]
+  },
+  {
+   "id": "common.announcements",
+   "lines": [
+    [
+     "6a3e4e92ae521eb9",
+     "Duyurular."
+    ],
+    [
+     "a25116b56b5ee867",
+     "Yönetimin yayımladığı her şey: duyurular, toplantılar, tatiller ve acil uyarılar, okundu onayıyla."
+    ],
+    [
+     "c75306f77ff084fb",
+     "Duyuruyu açın."
+    ],
+    [
+     "461035b29d4010be",
+     "Yeniler önce görünür, acil olanlar farklı renktedir."
+    ],
+    [
+     "5b4ecb5e09dd9f2b",
+     "Ayrıntıları okuyun."
+    ],
+    [
+     "0e387af22eb7f970",
+     "Toplantı tarih, saat ve yeri belirtir; tatil takvime otomatik eklenir."
+    ],
+    [
+     "7d1f497f00d3a339",
+     "Örnek: Bölüm başkanları toplantısı pazartesi 10:00'da müdürlük salonunda."
+    ],
+    [
+     "4d18ac15021c748e",
+     "Duyuruyu okuduma dokunun."
+    ],
+    [
+     "62289033233b2525",
+     "Duyuru okundu onayı istiyorsa adınız ve okuma saatiniz kaydedilir."
+    ]
+   ]
+  },
+  {
+   "id": "common.channels",
+   "lines": [
+    [
+     "3961b24172690ee2",
+     "Bildirim ayarları، Telegram ve WhatsApp, ."
+    ],
+    [
+     "b34e8c86e935f2ae",
+     "Hesabınızı Telegram veya WhatsApp'a bağlayın ve oraya gelecek bildirim türlerini seçin."
+    ],
+    [
+     "105f4ee723b39c61",
+     "Telegram'ı bağlayın."
+    ],
+    [
+     "621a53bee818d94e",
+     "Bağla düğmesine dokunun, platform botu açılır; Telegram'da Başlata dokunun, hesabınız otomatik bağlanır."
+    ],
+    [
+     "60c192b4f2f3a4ae",
+     "Ya da WhatsApp'ı bağlayın."
+    ],
+    [
+     "701d1f1b374aea44",
+     "Numaranızı yazın, sonra gelen onay kodunu girin."
+    ],
+    [
+     "ce61677ddb1b67ed",
+     "Örnek: 0944123456 numarası, ardından 6 haneli bir kod."
+    ],
+    [
+     "358cb52b50d1c8ed",
+     "Türleri seçin."
+    ],
+    [
+     "3895f08b14874dc1",
+     "Devam, izinler, görevler, cihazlar, yüz ve sistem."
+    ]
+   ]
+  },
+  {
+   "id": "common.desk",
+   "lines": [
+    [
+     "35284ec599acdc52",
+     "Birim kutusu ve kaydı."
+    ],
+    [
+     "e9a95f6871229433",
+     "Birim، mali işler veya evrak gibi, işlemleri alır, herhangi bir üyesi işlem yapabilir ve onaylananlar yıllık referans numaralarıyla kaydedilir."
+    ],
+    [
+     "42d146eae961149d",
+     "Birimde bekliyor."
+    ],
+    [
+     "30306bd093f85f51",
+     "Birime ulaşan ve herhangi bir üyenin kontrolünü veya onayını bekleyen işlemler."
+    ],
+    [
+     "a23461a633239ca3",
+     "Uygulama bekliyor."
+    ],
+    [
+     "00a0d2ffe15c7ae5",
+     "Yönetimin onayladığı ve birimin uygulamasını bekleyen işlemler."
+    ],
+    [
+     "01bd6e79e40bebb2",
+     "Örnek: Depo malzemeleri teslim eder, sonra Uygulandıya dokunur ve talep sahibine bildirim gider."
+    ],
+    [
+     "555c2762f2255882",
+     "Kayıt."
+    ],
+    [
+     "85dbb6b8b0a8d4eb",
+     "FIN-2026 / 0042 gibi referans numarasıyla kaydedilen tüm işlemler; arama, Excel'e aktarma ve yazdırma ile."
+    ]
+   ]
+  },
+  {
+   "id": "common.mail",
+   "lines": [
+    [
+     "3a718e046d4623b7",
+     "Yazışmalar ve işlemler."
+    ],
+    [
+     "6be5d1af074bf86a",
+     "Çalışanlar ve birimler arasında raporlar, talepler ve notlar; her işlemin net bir onay yolu ve ekleri vardır."
+    ],
+    [
+     "6c321b543756130f",
+     "Gelen ve giden."
+    ],
+    [
+     "e874a764dacad20b",
+     "Gelen, işleminizi bekleyen veya size ulaşandır; giden ise gönderdiğiniz ve şu anki aşamasıdır."
+    ],
+    [
+     "c065fb66bb631aa8",
+     "İşlemi açın."
+    ],
+    [
+     "a656c5d22cd564ae",
+     "Alanları, ekleri ve yolu görürsünüz: kim, ne zaman, hangi notla onayladı."
+    ],
+    [
+     "2fdcf3fbb7257e49",
+     "Size açık olan işlemi yapın."
+    ],
+    [
+     "aa8fb128c533f10a",
+     "Onayla, reddet, düzeltme için iade et, başkasına ilet veya yorum yaz."
+    ],
+    [
+     "57f6a69b3e0c3457",
+     "Düğmeler işlemdeki rolünüze göre görünür."
+    ],
+    [
+     "19fc7a3e3e3de464",
+     "Örnek: Malzeme talebi: depo kontrol eder, müdür onaylar, sonra mali işler uygular."
+    ],
+    [
+     "9a3fed5fd67d7f67",
+     "Resmî yazıyı yazdırın."
+    ],
+    [
+     "6022a90df655c258",
+     "Kurum şablonuyla, karar yolu ve imzalarla birlikte."
+    ]
+   ]
+  },
+  {
+   "id": "common.mail_new",
+   "lines": [
+    [
+     "8c5833a64e2efe97",
+     "Yeni işlem oluşturma."
+    ],
+    [
+     "a0392b111157c733",
+     "İşlem türünü seçin, formu ve yolu görünsün; ya da bir kişiye veya birime serbest yazı gönderin."
+    ],
+    [
+     "1b8467f08dc86668",
+     "Türü seçin."
+    ],
+    [
+     "c3243e61b96a9d5e",
+     "Örneğin malzeme, bakım, satın alma, avans, iş raporu veya serbest yazı."
+    ],
+    [
+     "1da983de39b0dc46",
+     "Alanları doldurun."
+    ],
+    [
+     "d07008dc2bf8cdc6",
+     "Kalemler tablosu toplamı otomatik hesaplar."
+    ],
+    [
+     "4e9ccb0fad5ec3b9",
+     "Örnek: Malzeme talebi: 5 top A4 kâğıt × 25.000 SYP = 125.000 SYP."
+    ],
+    [
+     "73f458806bd1778b",
+     "Gerekenleri ekleyin."
+    ],
+    [
+     "8c50e2a8abbaae46",
+     "Fotoğraflar veya PDF dosyaları."
+    ],
+    [
+     "09ef1420088d13e9",
+     "Gönderin."
+    ],
+    [
+     "d63f2abdef954b1b",
+     "İşlem yolunun ilk adımına gider; Gidenden veya Masamdan takip edersiniz."
+    ]
+   ]
+  },
+  {
+   "id": "common.notifications",
+   "lines": [
+    [
+     "822f89a667fda3f3",
+     "Bildirimler."
+    ],
+    [
+     "23c88df46e7b0a90",
+     "Sizi ilgilendiren her şey: taleplerinizle ilgili kararlar, görevler, cihazlar ve önemli uyarılar."
+    ],
+    [
+     "e76fc14e7cd773d6",
+     "Bildirimi okuyun."
+    ],
+    [
+     "92d3da243777786d",
+     "İlgili sayfayı doğrudan açmak için dokunun."
+    ],
+    [
+     "ca8fa61911e1edb0",
+     "Tümünü okundu işaretleyin."
+    ],
+    [
+     "1ba07894e66d30ce",
+     "Takipten sonra listeyi temizlemek için."
+    ],
+    [
+     "b9917243292c12d2",
+     "Kanallarınızı seçin."
+    ],
+    [
+     "3833aa686795b33f",
+     "Bildirimler ve kanallardan Telegram veya WhatsApp bağlayın; bildirimler oraya da gelsin."
+    ]
+   ]
+  },
+  {
+   "id": "common.team",
+   "lines": [
+    [
+     "6b927cc282aa8ad7",
+     "Ekibim، bölüm sorumlusu, ."
+    ],
+    [
+     "97f89f4b829fdfa1",
+     "Bölümlerinizdeki çalışanların bugünkü devamı ve sizin onaylayacağınız izin ve düzeltme talepleri."
+    ],
+    [
+     "50cf5dcd9caba6b4",
+     "Bugünün devamı."
+    ],
+    [
+     "55949a391809e980",
+     "Kim geldi, kim geç kaldı, kim henüz kayıt yapmadı."
+    ],
+    [
+     "5063a4c718f60090",
+     "Bekleyen talepler."
+    ],
+    [
+     "34318632889df422",
+     "Bölümünüzdeki çalışanların izin ve yoklama düzeltme talepleri."
+    ],
+    [
+     "022d32d2c939db54",
+     "Örnek: Halit bir günlük hastalık izni istedi: notla birlikte Onayla veya Reddete dokunun."
+    ],
+    [
+     "88567e89d4dd5bd2",
+     "Kararınız kesindir."
+    ],
+    [
+     "7e300054d08931b3",
+     "Sorumlunun onayı ek bir adım olmadan hemen uygulanır."
+    ]
+   ]
+  },
+  {
+   "id": "common.work",
+   "lines": [
+    [
+     "9173bc04486745ad",
+     "Masam."
+    ],
+    [
+     "6c7f76a50483a347",
+     "Tüm günlük işiniz tek yerde: işleminizi bekleyenler, size iade edilenler, işlemleriniz ve birimleriniz ile unvan araçlarınız."
+    ],
+    [
+     "b2f87aee07dc94c3",
+     "İşlemimi bekleyenler."
+    ],
+    [
+     "5e71f5e5ef1723fe",
+     "Her güne buradan başlayın: kontrolünüzü, onayınızı veya uygulamanızı bekleyen işlemler."
+    ],
+    [
+     "5a8b551c32c87016",
+     "Bana iade edilenler."
+    ],
+    [
+     "52c8a1f06c6f60ba",
+     "Düzeltmeniz istenen işlemler."
+    ],
+    [
+     "0fabcffa1c16c4c1",
+     "Açın, düzeltin ve yeniden gönderin."
+    ],
+    [
+     "f4840923f673d8c4",
+     "İşlemlerim ve aşamaları."
+    ],
+    [
+     "9d6a1f781337eb91",
+     "Gönderdiğiniz her işlemin nereye vardığını görün."
+    ],
+    [
+     "2c94cad1bd0360cf",
+     "Birimlerim ve iş araçlarım."
+    ],
+    [
+     "493c7c06f41dcadb",
+     "Birimlerinizin kutularına ve kayıtlarına ve unvanınızın izin verdiği sayfalara hızlı bağlantılar."
+    ],
+    [
+     "dea4ce14fb77ecc7",
+     "Örnek: Mali işler üyesi Mali işler kutusu ve Mali işler kaydını görür."
+    ]
+   ]
+  },
+  {
+   "id": "emp.attendance",
+   "lines": [
+    [
+     "9a9d740508a94714",
+     "Devam kaydı."
+    ],
+    [
+     "ca4d51c8c612291c",
+     "Ayın her günü giriş ve çıkış saatleri, gecikme ve çalışma saatleriyle birlikte, ayrıca ayın toplamları."
+    ],
+    [
+     "f674f69380cba3af",
+     "Ayı seçin."
+    ],
+    [
+     "f46acb2eb11d7c8d",
+     "Sayfanın üstünden."
+    ],
+    [
+     "c87c469b3f973318",
+     "Önce içinde bulunulan ay gösterilir."
+    ],
+    [
+     "d2691e64429fd6a7",
+     "Her günün durumunu okuyun."
+    ],
+    [
+     "5113ad6e40f22caa",
+     "Mevcut, geç, devamsız, izin, tatil, dinlenme günü veya çıkış yapmayı unuttuysanız Çıkış yok."
+    ],
+    [
+     "b14bbdf0dbb69308",
+     "Örnek: Pazar: giriş 08:12, çıkış 15:00, 12 dakika geç."
+    ],
+    [
+     "e33393e2a5d09c96",
+     "Toplamları gözden geçirin."
+    ],
+    [
+     "d065b665a2c5a9a8",
+     "Mevcut günler, gecikme dakikaları, erken çıkışlar, fazla mesai ve saatlik izinler."
+    ],
+    [
+     "f7a0d1154b626a5b",
+     "Hata mı var? Düzeltme isteyin."
+    ],
+    [
+     "9625b1ca435e8253",
+     "Toplamların altındaki Yoklama düzeltmesine dokunun ve eksik saati ve nedeni yazın."
+    ]
+   ]
+  },
+  {
+   "id": "emp.card",
+   "lines": [
+    [
+     "86c89164094f175e",
+     "Kimliğim، dijital kart, ."
+    ],
+    [
+     "c6b6de2bade0d2ca",
+     "Adınız, unvanınız, bölümünüz ve herkesin doğrulayabileceği bir QR kod içeren dijital kimlik kartı."
+    ],
+    [
+     "f4b7dc68d5efdda3",
+     "Kartı gösterin."
+    ],
+    [
+     "1e7f88f2c91239f5",
+     "Kimliğimi açın ve gerektiğinde gösterin."
+    ],
+    [
+     "f969f45f5e86f042",
+     "Kodla doğrulama."
+    ],
+    [
+     "4905b57c078acaad",
+     "Kodu telefon kamerasıyla okutan kişi, kartın geçerli ve etkin olduğunu doğrulayan bir sayfa görür."
+    ],
+    [
+     "1120a7d4da07d2b8",
+     "Örnek: Kapı görevlisi kodu okutur ve adınız ve bölümünüzle Geçerli kart görünür."
+    ],
+    [
+     "3496c48f0ca80640",
+     "Kartı yazdırın."
+    ],
+    [
+     "e42cd97d128aef01",
+     "Yazdır düğmesi kartı banka kartı boyutunda çıkarır."
+    ]
+   ]
+  },
+  {
+   "id": "emp.corrections",
+   "lines": [
+    [
+     "ce92d5f0ec4de16c",
+     "Yoklama düzeltme talebi."
+    ],
+    [
+     "7bd14b173dc52c37",
+     "Giriş veya çıkış yapmayı mı unuttunuz, yoksa tablet mi arızalıydı?"
+    ],
+    [
+     "8cb7c82f99a6b14d",
+     "Eksik saatin eklenmesini isteyin; yönetici veya bölüm sorumlunuz karar verir."
+    ],
+    [
+     "bb1eda5cdcdf9776",
+     "Günü seçin."
+    ],
+    [
+     "0b51b4b75805cf61",
+     "31 güne kadar geriye."
+    ],
+    [
+     "6ef4782b920163ec",
+     "Örnek: Dün, 12 Aralık."
+    ],
+    [
+     "f7cbdf1f67547ce9",
+     "Yalnızca eksik saati yazın."
+    ],
+    [
+     "966ae6f835379e7f",
+     "Kaydettiğiniz saati boş bırakın."
+    ],
+    [
+     "b98cb1acc03247c3",
+     "Örnek: Giriş yaptınız ama çıkışı unuttunuz: yalnızca çıkış saatini, 14:00'ü yazın."
+    ],
+    [
+     "ff24a3f8d7d3e30d",
+     "Nedeni yazıp gönderin."
+    ],
+    [
+     "f1ea077526bae626",
+     "Açık bir neden kararı hızlandırır."
+    ],
+    [
+     "173558486f9067d3",
+     "Örnek: Çıkışta tablet arızalıydı."
+    ],
+    [
+     "813171b29b98de7d",
+     "Kararı takip edin."
+    ],
+    [
+     "9eb31c8692b04614",
+     "Talep durumuyla birlikte Taleplerim listesinde görünür; onaylandığında veya reddedildiğinde bildirim alırsınız."
+    ]
+   ]
+  },
+  {
+   "id": "emp.device",
+   "lines": [
+    [
+     "9b0c10969c08eae0",
+     "Cihazlarım ve hesap taşıma."
+    ],
+    [
+     "c43b5b8bab0f5b63",
+     "Bağlı telefonunuz, izin verilen bilgisayarlar, yeni bilgisayardan giriş talepleri ve hesabınızı başka telefona taşıma."
+    ],
+    [
+     "e553393fe1671747",
+     "Yeni bir bilgisayarı onaylayın."
+    ],
+    [
+     "39c2938f365dc9c3",
+     "Bilgisayardan giriş talebi burada bir kodla görünür."
+    ],
+    [
+     "cc52c0c4d2f2bf2b",
+     "Aynı kodun bilgisayar ekranında da göründüğünden emin olup onaylayın."
+    ],
+    [
+     "31c051644379292d",
+     "Örnek: Hem telefonda hem bilgisayarda 4 7 2 1 kodu."
+    ],
+    [
+     "962c12c321131a13",
+     "Bir bilgisayarı kaldırın."
+    ],
+    [
+     "ed995515dc34e850",
+     "Artık kullanmıyorsanız Kaldıra dokunun; hesabınızın oturumu orada hemen kapanır."
+    ],
+    [
+     "55056d29a47d166c",
+     "Hesabınızı yeni telefona taşıyın."
+    ],
+    [
+     "4495f2d0b95069aa",
+     "Yeni telefondan giriş yapıp taşıma isteyin, yönetici onaylar."
+    ]
+   ]
+  },
+  {
+   "id": "emp.face",
+   "lines": [
+    [
+     "4beebc297d1a2ad2",
+     "Yüz doğrulama."
+    ],
+    [
+     "4aaf9d6d1fcb5e25",
+     "Referans yüz fotoğrafınız, yoklamayı sizin kaydettiğinizi doğrulamak için kullanılır."
+    ],
+    [
+     "3f9f5b300191397c",
+     "Kurumda yüz doğrulama zorunludur."
+    ],
+    [
+     "9f56df29d7bc319e",
+     "Bildirimi okuyup Okuduma dokunun."
+    ],
+    [
+     "0e3a7913b125c4cf",
+     "Fotoğrafın neden toplandığını, kimin gördüğünü ve ne kadar saklandığını açıklar."
+    ],
+    [
+     "972365a7a70dc1cc",
+     "Yüzünüzü tablette kaydedin."
+    ],
+    [
+     "75f9c91994cea5c7",
+     "Yönetici yüzünüzün belirli bir tablette kaydedilmesini ister; önünde durursunuz, 3, 2, 1 diye sayar ve en net fotoğrafı alır."
+    ],
+    [
+     "65db328ee1bcd657",
+     "Durumu takip edin."
+    ],
+    [
+     "e28c49457c2f8b2a",
+     "Kayıttan sonra Referans fotoğrafınız kayıtlı görünür ve her okutma yüzünüzle eşleştirilir."
+    ]
+   ]
+  },
+  {
+   "id": "emp.home",
+   "lines": [
+    [
+     "49daf7ba6a956adc",
+     "Çalışan ana sayfası."
+    ],
+    [
+     "2b967eb8a1bbb300",
+     "Günlük sayfanız: bugünkü mesai ve saatleri, okutma düğmesi, uyarılar ve duyurular ve son günlerinizin özeti."
+    ],
+    [
+     "dfcedb4905137b30",
+     "Bugünün kartı."
+    ],
+    [
+     "52752edc8c75a51d",
+     "Vardiyanızı، başlangıç ve bitiş, ve durumunuzu gösterir: kayıt yok, mevcut, geç veya izinli."
+    ],
+    [
+     "d1b73a4fa34220ef",
+     "Örnek: 14:00 – 20:00 akşam mesaisi, durum Kayıt yok."
+    ],
+    [
+     "9d2249fb40083b74",
+     "Tablet kodunu okut düğmesi."
+    ],
+    [
+     "234a03f7480937b1",
+     "Gelişte ve çıkışta dokunun ve kamerayı giriş tabletindeki koda doğrultun."
+    ],
+    [
+     "a6ba6151ce97c609",
+     "Uyarılar."
+    ],
+    [
+     "8a7177af02e9294f",
+     "Örneğin onayınızı bekleyen bir bilgisayar giriş talebi veya okumanız gereken yüz doğrulama bildirimi."
+    ],
+    [
+     "5d1ee3b1efe9e975",
+     "Devam etmek için uyarıya dokunun."
+    ],
+    [
+     "6a3e4e92ae521eb9",
+     "Duyurular."
+    ],
+    [
+     "a0e68a7162d0b8de",
+     "Yönetimin son yayımladıkları."
+    ],
+    [
+     "8a16d6a1d7a66645",
+     "Duyuruyu açın ve istenirse Duyuruyu okuduma dokunun."
+    ],
+    [
+     "a4f7cc275906bfa0",
+     "Son günleriniz."
+    ],
+    [
+     "2202eb0d4830e616",
+     "Son günlerin devam ve gecikme özeti; buradan tam devam kaydınıza geçersiniz."
+    ]
+   ]
+  },
+  {
+   "id": "emp.leaves",
+   "lines": [
+    [
+     "b9d8aa02e5fcad3a",
+     "İzinler ve saatlik izin."
+    ],
+    [
+     "d150335a8c67d7d5",
+     "Günlük izin veya saatlik izin talep edin; yönetimin kararını ve bakiyenizi takip edin."
+    ],
+    [
+     "7a2a13f28801b4f7",
+     "İzin veya saatlik izin talebi göndere dokunun."
+    ],
+    [
+     "3ddb204a72467c1e",
+     "Talep formu açılır."
+    ],
+    [
+     "1b8467f08dc86668",
+     "Türü seçin."
+    ],
+    [
+     "fe3a7f3cecaba094",
+     "Günlük türler başlangıç ve bitiş tarihi ister; saatlik izin ise günü ve başlangıç-bitiş saatini ister."
+    ],
+    [
+     "9b2f37ad1e5e0bf2",
+     "Örnek: 21 – 22 Aralık yıllık izin veya çarşamba 08:00 – 10:30 saatlik izin."
+    ],
+    [
+     "4d9184e389b45d34",
+     "Nedeni yazın."
+    ],
+    [
+     "6d25284dc828c756",
+     "İsteğe bağlıdır ama yöneticinin karar vermesine yardımcı olur."
+    ],
+    [
+     "898ce30b8f9a06dd",
+     "Örnek: Halep'te aile ziyareti veya Doktor randevusu."
+    ],
+    [
+     "6ea1408da50ce477",
+     "Talebi gönderin."
+    ],
+    [
+     "e6e29468ebdd3276",
+     "Listede Karar bekleniyor olarak görünür; onaylandığında veya reddedildiğinde yöneticinin notuyla bildirim alırsınız."
+    ]
+   ]
+  },
+  {
+   "id": "emp.scan",
+   "lines": [
+    [
+     "36c58dd14ed6ea78",
+     "Tablet kodunu okutma، giriş ve çıkış kaydı, ."
+    ],
+    [
+     "8ec6cfc964d492a1",
+     "Giriş ve çıkışınızı bağlı telefonunuzla giriş tabletindeki değişen kodu okutarak kaydeder, sonra tablet kamerasına bakarsınız."
+    ],
+    [
+     "364ef7528e879180",
+     "Okutma sayfasını açın."
+    ],
+    [
+     "5882c1785c79b48d",
+     "Ana sayfadaki veya alt çubuktaki Tablet kodunu okut düğmesinden."
+    ],
+    [
+     "eff15cc32766cfd4",
+     "İlk seferde tarayıcının kamera ve konum kullanmasına izin verin."
+    ],
+    [
+     "71d4e7d17d988be5",
+     "Kamerayı koda doğrultun."
+    ],
+    [
+     "0912c5e0ee6fd4fd",
+     "Kodun tamamı çerçeveye girene kadar telefonu yaklaştırın."
+    ],
+    [
+     "c98a05f616477b20",
+     "Okuma otomatiktir, dokunmaya gerek yok."
+    ],
+    [
+     "67f8e2ddba5832b5",
+     "Örnek: Tablet ekranından yaklaşık bir karış uzaklık yeterlidir."
+    ],
+    [
+     "4bda2737780dcde4",
+     "Tablet kamerasına bakın."
+    ],
+    [
+     "d5d99e1e04762877",
+     "Okutmadan sonra adınız tablette görünür ve doğrulama için yüzünüzün fotoğrafını çeker; iki saniye önünde durun."
+    ],
+    [
+     "ae41ad47a943288f",
+     "Mesajı kontrol edin."
+    ],
+    [
+     "cc34c3eebb2355bb",
+     "Giriş veya çıkışın saatiyle kaydedildiğini bildiren bir mesaj çıkar."
+    ],
+    [
+     "2f89f7d8b7829379",
+     "Yönetici taramanızı inceleyecek. görünürse okutma ulaşmıştır ve incelemeyi bekliyordur."
+    ],
+    [
+     "94ce085acb79cb13",
+     "Örnek: Giriş 08:03'te kaydedildi."
+    ],
+    [
+     "d2fc7f767256819f",
+     "Şimdi tablet kamerasına bakın."
+    ]
+   ]
+  },
+  {
+   "id": "emp.statement",
+   "lines": [
+    [
+     "79eae52e49ae24b9",
+     "Aylık dökümüm."
+    ],
+    [
+     "f58b1823bc4d2a29",
+     "Ayınızın resmî özeti: devam, devamsızlık, gecikme, izinler ve fazla mesai; yazdırmaya hazır."
+    ],
+    [
+     "f674f69380cba3af",
+     "Ayı seçin."
+    ],
+    [
+     "359c2900a4e0b04b",
+     "Döküm hemen görünür."
+    ],
+    [
+     "fe6dd0ed1904866e",
+     "Rakamları gözden geçirin."
+    ],
+    [
+     "2f452728cf1de25c",
+     "Mevcut ve devamsız günler, gecikme dakikaları, türüne göre izinler ve fazla mesai saatleri."
+    ],
+    [
+     "5ecf5b57357ec67b",
+     "Örnek: 20 gün mevcut, 45 dakika gecikme, 2 gün yıllık izin."
+    ],
+    [
+     "bf7563f194b5b43e",
+     "Yazdırın veya PDF olarak kaydedin."
+    ],
+    [
+     "af961714e34ea74c",
+     "Kurumunuzun resmî şablonuyla."
+    ]
+   ]
+  },
+  {
+   "id": "emp.tasks",
+   "lines": [
+    [
+     "1252e25781dd2517",
+     "Görevlerim."
+    ],
+    [
+     "e46846fe9d73ddf3",
+     "Yöneticinin size verdiği görevler ve son tarihleri; işi metin, fotoğraf veya dosyayla teslim etme."
+    ],
+    [
+     "5287b916169dfc3f",
+     "Görevi okuyun."
+    ],
+    [
+     "4ca21c8eb4a6bb62",
+     "Kartında açıklama, son tarih ve istenen kanıt türü görünür."
+    ],
+    [
+     "ac9d53d5713fb902",
+     "Örnek: Perşembe 14:00'ten önce İkinci deponun sayımı, kanıt fotoğraf."
+    ],
+    [
+     "370c986f97632755",
+     "Başlaya dokunun."
+    ],
+    [
+     "f483e0477db0e87e",
+     "Yönetici başladığınızı bilsin diye."
+    ],
+    [
+     "58862f7c7d251500",
+     "İşi teslim edin."
+    ],
+    [
+     "488c59ffaae7e587",
+     "Yaptığınızı açıklayın ve kanıtı ekleyin، 10 MB'a kadar fotoğraf veya PDF, , sonra Tamamlandıya dokunun."
+    ],
+    [
+     "a5418cdf5e5fac78",
+     "İncelemeyi takip edin."
+    ],
+    [
+     "af519a8cf5436a53",
+     "Yönetici işi kabul eder veya tamamlamanız için bir notla geri gönderir."
+    ]
+   ]
+  },
+  {
+   "id": "guest.device",
+   "lines": [
+    [
+     "3b84bfa9b7dd3bcd",
+     "Yeni cihazdan giriş."
+    ],
+    [
+     "9eeee8af0451fb25",
+     "Çalışan hesabı telefonuna bağlıdır."
+    ],
+    [
+     "86c60757424e1439",
+     "Yeni telefon için hesap taşıma, bilgisayar için ise telefonunuzdan veya yöneticiden onay gerekir."
+    ],
+    [
+     "f575ce8e9076803a",
+     "Yeni telefon: hesap taşıma talep edin."
+    ],
+    [
+     "a960fff791a0b134",
+     "Taşıma nedenini yazıp talebi gönderin."
+    ],
+    [
+     "38b38b64275d759a",
+     "Yönetici onaylayınca eski telefonun bağlantısı kesilir ve yenisinden hemen giriş yaparsınız."
+    ],
+    [
+     "0deec05a8e3e79d6",
+     "Örnek: Neden: Eski telefonum bozuldu, yenisini aldım."
+    ],
+    [
+     "7397e48f74533ace",
+     "Bilgisayar: bağlı telefonunuzdan onaylayın."
+    ],
+    [
+     "1e48d15506bf0a53",
+     "Telefonunuzda Cihazlarımı açın, görünen kodun bilgisayardakiyle aynı olduğunu kontrol edin ve onaylayın."
+    ],
+    [
+     "71b411e07a05c111",
+     "Bu sayfada bekleyin."
+    ],
+    [
+     "1d7bb4f0a320ba9a",
+     "Sayfa otomatik olarak kontrol eder ve onay gelir gelmez girişinizi tamamlar; yenilemeye gerek yoktur."
+    ]
+   ]
+  },
+  {
+   "id": "guest.forgot",
+   "lines": [
+    [
+     "1d6b3950d7966403",
+     "Şifreyi kurtarma."
+    ],
+    [
+     "0be5df8ecee35f9c",
+     "Hesabınıza bağlı Telegram veya WhatsApp'a 6 haneli bir kod gelir, ardından yeni bir şifre seçersiniz."
+    ],
+    [
+     "95523e3772fbfe98",
+     "Kullanıcı adınızı veya e-postanızı yazın."
+    ],
+    [
+     "84b71ae3bbca0187",
+     "Girişte yazdığınızın aynısı."
+    ],
+    [
+     "11ca80cdb481b52b",
+     "Kodu Telegram veya WhatsApp'ta bekleyin."
+    ],
+    [
+     "28203d39fc620b0c",
+     "Hesabınız bildirimler sayfasından bunlardan birine bağlıysa saniyeler içinde gelir."
+    ],
+    [
+     "87b2361d846f5768",
+     "Örnek: Platform botundan mesaj: Şifre kurtarma kodu: 615204."
+    ],
+    [
+     "21bfc2a2eb769abe",
+     "Kodu ve yeni şifreyi yazın."
+    ],
+    [
+     "1612ccbdf95de240",
+     "Şifre çalışanlar için en az 8, yöneticiler için en az 12 karakter olmalıdır."
+    ]
+   ]
+  },
+  {
+   "id": "guest.login",
+   "lines": [
+    [
+     "771217b3de2dabce",
+     "Giriş yapma."
+    ],
+    [
+     "2caa01f84a2a2c1d",
+     "Kurumunuzun size verdiği kullanıcı adı veya e-posta ve şifreyle giriş yapın."
+    ],
+    [
+     "95523e3772fbfe98",
+     "Kullanıcı adınızı veya e-postanızı yazın."
+    ],
+    [
+     "f2208a342d57067a",
+     "Hesabınız oluşturulduğunda yöneticinin size verdiği kâğıtta veya mesajda bulunur."
+    ],
+    [
+     "0ee73455876cb939",
+     "Örnek: test.103 veya lina@example.com."
+    ],
+    [
+     "6d5f148afe6586a6",
+     "Şifrenizi yazın."
+    ],
+    [
+     "800476e723384976",
+     "Büyük ve küçük harflere dikkat edin."
+    ],
+    [
+     "e229aaa1d5061ff8",
+     "Yazdığınızı görmek için göz simgesine dokunun."
+    ],
+    [
+     "42289d9873d09918",
+     "Beni hatırlayı yalnızca kendi cihazınızda işaretleyin."
+    ],
+    [
+     "1e07409a1dd4b252",
+     "Haftalarca oturumunuzu açık tutar, her seferinde şifre yazmazsınız."
+    ],
+    [
+     "2ff7a021c30dda00",
+     "Ortak bir cihazda işaretlemeyin."
+    ],
+    [
+     "48619ca9c1b7d2f5",
+     "Panele giriş yapa dokunun."
+    ],
+    [
+     "6d1b0b0c193d5554",
+     "Hesabınız iki adımlı doğrulamayla korunuyorsa telefonunuzdaki doğrulama uygulamasından bir kod istenir."
+    ],
+    [
+     "a0c50ae7d19cbf80",
+     "Örnek: 30 saniyede bir değişen 482913 gibi 6 haneli bir kod."
+    ]
+   ]
+  },
+  {
+   "id": "guest.register",
+   "lines": [
+    [
+     "17dde673db5f8950",
+     "Yeni kurum aktivasyonu talebi."
+    ],
+    [
+     "66043176f11bf911",
+     "Kurum deneme süresi ister; platform sahibi talebi inceler, hesabını oluşturur ve giriş bilgilerini gönderir."
+    ],
+    [
+     "10b049a8319b2696",
+     "Kurum bilgilerini yazın."
+    ],
+    [
+     "19f64c1ce229bec0",
+     "Kurum türü, adı, şehri ve yaklaşık çalışan sayısı."
+    ],
+    [
+     "7281460a6a023a90",
+     "Örnek: Müdürlük • Resulayn bölgesi • Haseke • 60 çalışan."
+    ],
+    [
+     "301f30de9d3bf296",
+     "Sorumlu kişinin bilgilerini yazın."
+    ],
+    [
+     "395fa94228d586eb",
+     "Size ulaşabilmemiz için ad, telefon ve e-posta."
+    ],
+    [
+     "7df50a98da9be9f7",
+     "Talebi gönderin ve iletişimi bekleyin."
+    ],
+    [
+     "171d513e63117511",
+     "Onaydan sonra giriş bilgileriniz gönderilir."
+    ]
+   ]
+  },
+  {
+   "id": "owner.activity",
+   "lines": [
+    [
+     "94cffef39e189a95",
+     "Platform etkinlik kaydı."
+    ],
+    [
+     "66a3e605a36f1e05",
+     "Sahip ve destek işlemleri: kurum oluşturma, ödemeler, dondurma ve kurumları yönetmek için giriş."
+    ],
+    [
+     "756fe2ef4a405da9",
+     "Filtreleyin ve okuyun."
+    ],
+    [
+     "05bcf88637920fdd",
+     "Her işlem saati, yapanı ve ayrıntılarıyla."
+    ]
+   ]
+  },
+  {
+   "id": "owner.admins",
+   "lines": [
+    [
+     "5e661cf94aed04c5",
+     "Müdürler ve yetkiler."
+    ],
+    [
+     "65f53f86ba7d670f",
+     "Tüm kurumların müdürleri: etkinleştirme, devre dışı bırakma, şifre sıfırlama ve destek için giriş."
+    ],
+    [
+     "28541c08fceec579",
+     "Filtreleyin."
+    ],
+    [
+     "4285303387b8da12",
+     "Kurum, rol ve duruma göre."
+    ],
+    [
+     "c03eef3aefda42ed",
+     "İşlemler."
+    ],
+    [
+     "f7ed60112512f07d",
+     "Devre dışı bırakma, etkinleştirme, rol değiştirme, şifre sıfırlama."
+    ]
+   ]
+  },
+  {
+   "id": "owner.appearance",
+   "lines": [
+    [
+     "a3cf2180f2711583",
+     "Platform görünümü."
+    ],
+    [
+     "877ba187208540d1",
+     "Platform sayfalarının ve görünüm seçmemiş kurumların varsayılan görünümü."
+    ],
+    [
+     "3647e49d1d66d246",
+     "Temayı ve rengi seçin."
+    ],
+    [
+     "2328b3528623c8f2",
+     "Önizleme anındadır; sonra kaydedin."
+    ]
+   ]
+  },
+  {
+   "id": "owner.home",
+   "lines": [
+    [
+     "200a884816ad0ba7",
+     "Platform ana sayfası."
+    ],
+    [
+     "1f21788ffbc4b557",
+     "Durumlarına göre kurumlar, çalışanlar, bu ayın ödemeleri, son ödemeler ve bitmek üzere olan abonelikler."
+    ],
+    [
+     "c771c9530c21082a",
+     "Rakamlar."
+    ],
+    [
+     "227f74bfe6d0a52f",
+     "Aktif, deneme, süresi dolmuş ve dondurulmuş kurumlar ve çalışan sayısı."
+    ],
+    [
+     "638e9e08fb1887ce",
+     "Bu ayın ödemeleri."
+    ],
+    [
+     "706b92289e4ade5c",
+     "Her para birimi için toplam."
+    ],
+    [
+     "6c14f2b7115fc277",
+     "Örnek: 450 $ ve 2.000.000 SYP."
+    ],
+    [
+     "5f0608a7646d5c6b",
+     "Yakında bitecekler."
+    ],
+    [
+     "70f76d109bb7b0ab",
+     "Sahipleriyle iletişime geçmeniz için 14 gün içinde bitecek abonelikler."
+    ],
+    [
+     "e39b1a606d5755e0",
+     "Yeni talepler."
+    ],
+    [
+     "bbbff424c4724f97",
+     "Kararınızı bekleyen aktivasyon talepleri."
+    ]
+   ]
+  },
+  {
+   "id": "owner.institution",
+   "lines": [
+    [
+     "7558ccac4913ad62",
+     "Kurum dosyası."
+    ],
+    [
+     "ed952e935ec00709",
+     "Bilgiler, özellikler, müdürler ve ödemeler; yenileme, dondurma ve yönetmek için giriş."
+    ],
+    [
+     "90bf0f033f699ff8",
+     "Aboneliği yenileyin."
+    ],
+    [
+     "8ae560f80c000d14",
+     "Ödemeyi kaydedin: tutar, para birimi, ay ve yöntem; abonelik uzatılır ve müdürlerine bildirilir."
+    ],
+    [
+     "8bd358d32c8aedea",
+     "Örnek: Havaleyle üç ay için 90 $."
+    ],
+    [
+     "273fbee703b22b31",
+     "Ödemeyi iptal edin."
+    ],
+    [
+     "97ec92a0435a67a8",
+     "Bir nedenle; son uzatmaysa önceki bitiş tarihi geri gelir."
+    ],
+    [
+     "f1afa3fcf435fb74",
+     "Geçici dondurma."
+    ],
+    [
+     "757ad1a1fbee229d",
+     "Kullanıcılarının, uygulamalarının ve tabletlerinin girişini dondurma kaldırılana kadar hemen durdurur."
+    ],
+    [
+     "5ae780b687cfb89b",
+     "Kurumu yönetin."
+    ],
+    [
+     "be0ec192d6590523",
+     "Destek için tam yetkiyle girersiniz ve her işlem adınıza kaydedilir."
+    ]
+   ]
+  },
+  {
+   "id": "owner.institutions",
+   "lines": [
+    [
+     "100a5e39c43e3c71",
+     "Kurumlar."
+    ],
+    [
+     "b5517147805419fa",
+     "Tüm kurumlar fiilî durumları ve abonelik bitiş tarihleriyle; arşivlenenler ayrı sekmede."
+    ],
+    [
+     "8613f1ddd0aa3d93",
+     "Listeyi okuyun."
+    ],
+    [
+     "9fbe189e694df071",
+     "Her kurumun türü, çalışan sayısı, abonelik durumu ve bitiş tarihi görünür."
+    ],
+    [
+     "f021679184e37dde",
+     "Bir kurumu açın."
+    ],
+    [
+     "85cd1ca84bd17cc4",
+     "Ödeme kaydetmek, dondurmak veya bilgilerini yönetmek için."
+    ],
+    [
+     "426827157152c633",
+     "Kurum oluşturun."
+    ],
+    [
+     "0067c1ed9eeeaa64",
+     "Türü, adı, müdürü ve sınırlarıyla."
+    ],
+    [
+     "8460c1db4cc8edf8",
+     "Örnek: Resulayn bölgesi müdürlüğü, 60 çalışan, iki tablet."
+    ]
+   ]
+  },
+  {
+   "id": "owner.integrations",
+   "lines": [
+    [
+     "c4095a38e37a4607",
+     "Entegrasyon ve yedekleme."
+    ],
+    [
+     "8a79fb32d4f77b05",
+     "Telegram botu, WhatsApp hizmeti, Telegram'da şifreli yedekleme ve uygulama güncellemelerini yayımlama."
+    ],
+    [
+     "ad55ea79de027ae6",
+     "Telegram."
+    ],
+    [
+     "1f52854d81960c8c",
+     "BotFather'dan aldığınız bot belirtecini yapıştırın."
+    ],
+    [
+     "6b7e490cf961b3f8",
+     "WhatsApp."
+    ],
+    [
+     "5644530c3f56edb3",
+     "Hizmeti kurun, sonra platform numarasından QR kodu okutun."
+    ],
+    [
+     "ef037644c581b2d0",
+     "Yedekleme."
+    ],
+    [
+     "7e56fbebb1001e06",
+     "Yedek sohbetini bağlayın ve yedek şifresini، saklayın; onsuz yedek açılmaz, ve saati seçin."
+    ],
+    [
+     "532029bdc72daa26",
+     "Örnek: Gece saat 3'te günlük yedek."
+    ],
+    [
+     "52a2f91dfb019aa0",
+     "Uygulama güncellemeleri."
+    ],
+    [
+     "2e9c2b8cb8b3e7cc",
+     "Yayın anahtarını oluşturun ve yeni sürümler uygulamalara otomatik ulaşsın diye GitHub gizli anahtarlarına PUBLISH_KEY adıyla ekleyin."
+    ]
+   ]
+  },
+  {
+   "id": "owner.plans",
+   "lines": [
+    [
+     "55be090752758a50",
+     "Paketler."
+    ],
+    [
+     "2cd2b10daec40261",
+     "Abonelik paketleri: çalışan ve tablet sınırları, fiyat ve para birimi, deneme süresi ve özellikler."
+    ],
+    [
+     "61c48e7d6d948b50",
+     "Paket oluşturun."
+    ],
+    [
+     "817d86d4b3badb49",
+     "Ad, sınırlar ve fiyatla."
+    ],
+    [
+     "2ad7e0d251dc6b3a",
+     "Örnek: Temel: 50 çalışan, bir tablet, aylık 30 $."
+    ],
+    [
+     "41fed3bbfd322a9a",
+     "Bir kuruma uygulayın."
+    ],
+    [
+     "02449a8a5384e930",
+     "Kurum dosyasından."
+    ]
+   ]
+  },
+  {
+   "id": "owner.print",
+   "lines": [
+    [
+     "fc44963696e4594b",
+     "Genel yazdırma şablonları."
+    ],
+    [
+     "a094828183e153e5",
+     "Tüm kurumlar için şablonlar; olduğu gibi kullanılır veya kopyalanıp düzenlenir; varsayılanı belirlersiniz."
+    ],
+    [
+     "44aeefb8a0c86f89",
+     "Genel şablon oluşturun."
+    ],
+    [
+     "f6afbd68e1dd27f6",
+     "Bir belge türü ve rol için."
+    ],
+    [
+     "7c011104a537b93d",
+     "Varsayılan yapın."
+    ],
+    [
+     "2c1fb862141771a6",
+     "Başka bir şablon seçmemiş her kurum için kullanılır."
+    ]
+   ]
+  },
+  {
+   "id": "owner.requests",
+   "lines": [
+    [
+     "83bb97e60cbb8e26",
+     "Aktivasyon talepleri."
+    ],
+    [
+     "1d25ef64d34d61cf",
+     "Genel kayıt sayfasından deneme süresi isteyen kurumlar."
+    ],
+    [
+     "50d81ea1843716e6",
+     "Talebi açın."
+    ],
+    [
+     "5f873ff431a6f50c",
+     "Kurumun ve sorumlu kişinin bilgileri."
+    ],
+    [
+     "7372fa41b6e3c6bb",
+     "Kurumu oluşturun."
+    ],
+    [
+     "83b78645e4068b68",
+     "Talepten önceden doldurulmuş bir formla."
+    ],
+    [
+     "4be43937b084c2ef",
+     "Ya da reddedin."
+    ],
+    [
+     "766fb648c45b5922",
+     "Bir nedenle."
+    ]
+   ]
+  },
+  {
+   "id": "owner.settings",
+   "lines": [
+    [
+     "7b0b2f87aa1c4ecb",
+     "Platform ayarları."
+    ],
+    [
+     "5857d192855385df",
+     "Platform adı, varsayılan sınırlar, teknik destek, aktivasyon talepleri ve uygulama içi rehberi herkes için açma veya kapatma."
+    ],
+    [
+     "ca79f1970c00391d",
+     "Varsayılan sınırlar."
+    ],
+    [
+     "e0d09e87b0c6cecf",
+     "Yeni kurumlar için: çalışanlar, tabletler ve deneme günleri."
+    ],
+    [
+     "211ba72876e22901",
+     "Teknik destek."
+    ],
+    [
+     "4561e39f0fa726ea",
+     "Kurumlara gösterilen telefon, WhatsApp, e-posta ve saatler."
+    ],
+    [
+     "b4f7490edd7a5afe",
+     "Örnek: Cumartesi–perşembe 9–5."
+    ],
+    [
+     "83bb97e60cbb8e26",
+     "Aktivasyon talepleri."
+    ],
+    [
+     "185b8475caa94130",
+     "Genel kayıt sayfasını açma veya kapatma."
+    ],
+    [
+     "4d977e97865b886c",
+     "Uygulama içi rehber."
+    ],
+    [
+     "0472ecfd7419542a",
+     "Nasıl kullanılır düğmesini ve yardım merkezini tüm kullanıcılara gösterme veya gizleme; siz yine de inceleyebilirsiniz."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+name: Voice
+on:
+  workflow_dispatch:
+    inputs:
+      langs:
+        description: 'اللغات (مثل ar أو ar,tr) — فارغ = langs.txt'
+        default: ''
+      topics:
+        description: 'مواضيع محددة (فارغ = الكل)'
+        default: ''
+  schedule:
+    - cron: '17 * * * *'   # يكمل الناقص كل ساعة (حسب langs.txt)
+
+concurrency:
+  group: voice
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: langs
+        id: l
+        run: |
+          L="${{ github.event.inputs.langs }}"
+          [ -z "$L" ] && L="$(tr -s ' \n' ',' < langs.txt | sed 's/^,//;s/,$//')"
+          echo "langs=$L" >> "$GITHUB_OUTPUT"
+          echo "اللغات: ${L:-لا شيء}"
+      - name: ffmpeg
+        if: steps.l.outputs.langs != ''
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: generate
+        if: steps.l.outputs.langs != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          for lang in $(echo "${{ steps.l.outputs.langs }}" | tr ',' ' '); do
+            python3 gen.py "$lang" --topics "${{ github.event.inputs.topics }}" --minutes 45 || echo "::warning::$lang فشل"
+          done
+      - name: commit
+        if: steps.l.outputs.langs != ''
+        run: |
+          git config user.name "dawami-voice-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A out
+          if git diff --cached --quiet; then echo "لا جديد"; exit 0; fi
+          git commit -qm "صوت: $(git diff --cached --name-only | grep -c '\.ogg$') ملف [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
